@@ -3,40 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Limpieza Total Muebles | Limpieza de Sofás y Tapicería a Domicilio en Valencia</title>
-  <meta name="description" content="Limpieza y desinfección profunda de sofás, colchones, sillas y tapicería a domicilio en Valencia. Quitamos manchas y olores de mascotas sin mojar en exceso. Manda 1 foto por WhatsApp al +34 642 480 593 y recibe precio en 5 minutos." />
+  <title>Limpieza Total Muebles | Limpieza que se ve, limpieza que se siente · Valencia</title>
+  <meta name="description" content="¡Agenda tu servicio hoy en Valencia! Limpieza y desinfección profunda de sofás, alfombras, colchones y tapicería a domicilio. Resultados que sí se notan. WhatsApp +34 642 480 593." />
   <link rel="canonical" href="https://limpiezatotalmuebles.es/" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;0,900;1,800&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      /* Concept A: Warm Interior Atelier Palette */
-      --bg-linen: #F6F3EE;
-      --bg-sand: #ECE6DD;
-      --bg-card: #FFFFFF;
-      --bg-navy: #0D1F33;
-      --bg-navy-soft: #152C47;
-      --text-ink: #121D2B;
-      --text-body: #3D4A5C;
-      --text-muted: #647284;
-      --brand-blue: #006BA6;
-      --brand-blue-soft: #E3F1FA;
-      --gold-warm: #C8963E;
-      --gold-soft: #FDF6E7;
-      --whatsapp: #148344;
-      --whatsapp-bright: #199E52;
-      --whatsapp-soft: #E6F6EC;
-      --border-warm: #DFD8CE;
-      --border-strong: #C9C0B3;
-      --radius-sm: 14px;
-      --radius-md: 20px;
-      --radius-lg: 28px;
-      --shadow-card: 0 10px 30px -8px rgba(18, 29, 43, 0.07), 0 2px 8px rgba(18, 29, 43, 0.04);
-      --shadow-float: 0 22px 48px -12px rgba(13, 31, 51, 0.16);
-      --max-w: 1180px;
+      /* Palette extraída directamente de las 3 imágenes de Instagram */
+      --ig-navy-dark: #041434;
+      --ig-navy: #072152;
+      --ig-royal: #0047BA;
+      --ig-blue-bright: #0A66FF;
+      --ig-cyan: #38B6FF;
+      --ig-ice-bg: #E6F4FF;
+      --ig-ice-mid: #CCE8FF;
+      --ig-yellow: #FFD400;
+      --ig-yellow-dark: #F5B800;
+      --ig-lime: #76FF03;
+      --ig-green-wa: #25D366;
+      --ig-green-dark: #128C4B;
+      --ig-white: #FFFFFF;
+      --text-dark: #061A40;
+      --text-body: #253B63;
+      --radius-card: 22px;
+      --radius-pill: 999px;
+      --shadow-blue: 0 14px 34px -6px rgba(4, 20, 52, 0.22);
+      --shadow-glow: 0 0 22px rgba(56, 182, 255, 0.45);
+      --max-w: 1140px;
     }
 
     * {
@@ -52,12 +49,12 @@
     }
 
     body {
-      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--bg-linen);
-      color: var(--text-ink);
-      line-height: 1.5;
+      font-family: "Montserrat", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(180deg, #D8EEFF 0%, #F2F9FF 45%, #E3F2FF 100%);
+      color: var(--text-dark);
+      line-height: 1.45;
       -webkit-font-smoothing: antialiased;
-      padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+      padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
       overflow-x: hidden;
     }
 
@@ -72,317 +69,498 @@
       text-decoration: none;
     }
 
-    a:focus-visible,
-    button:focus-visible,
-    input:focus-visible,
-    summary:focus-visible {
-      outline: 3px solid var(--brand-blue);
-      outline-offset: 3px;
-    }
-
     .container {
       width: 100%;
       max-width: var(--max-w);
       margin: 0 auto;
-      padding: 0 1rem;
+      padding: 0 0.95rem;
     }
 
-    /* TIPOGRAFÍA EDITORIAL + HUMANA */
-    .serif-accent {
-      font-family: "Fraunces", Georgia, serif;
-      font-style: italic;
-      font-weight: 600;
-      color: var(--brand-blue);
+    .script-font {
+      font-family: "Kaushan Script", cursive;
+      font-weight: 400;
     }
 
-    /* BOTONES TÁCTILES (THUMB-FRIENDLY) */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.6rem;
-      font-family: inherit;
-      font-size: 1rem;
-      font-weight: 800;
-      padding: 0.95rem 1.35rem;
-      border-radius: 16px;
-      border: 2px solid transparent;
-      cursor: pointer;
-      transition: transform 0.16s ease, box-shadow 0.2s ease, background-color 0.2s ease;
-      text-align: center;
-      line-height: 1.25;
+    /* BURBUJAS Y DESTELLOS DECORATIVOS ESTILO INSTAGRAM */
+    .bubble-bg {
+      position: relative;
+      overflow: hidden;
     }
 
-    .btn:active {
-      transform: scale(0.985);
+    .bubble {
+      position: absolute;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.85), rgba(56, 182, 255, 0.25) 60%, rgba(10, 102, 255, 0.4) 100%);
+      box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.8), 0 4px 12px rgba(0, 71, 186, 0.12);
+      pointer-events: none;
+      z-index: 1;
     }
 
-    .btn-wa {
-      background: linear-gradient(135deg, var(--whatsapp-bright) 0%, var(--whatsapp) 100%);
-      color: #FFFFFF !important;
-      box-shadow: 0 12px 26px -6px rgba(20, 131, 68, 0.38);
-    }
-
-    .btn-wa:hover {
-      background: linear-gradient(135deg, var(--whatsapp) 0%, #0F6A36 100%);
-      box-shadow: 0 16px 32px -6px rgba(20, 131, 68, 0.48);
-    }
-
-    .btn-wa-full {
-      width: 100%;
-      padding: 1.05rem 1.25rem;
-      font-size: 1.03rem;
-    }
-
-    .btn-ghost {
-      background-color: var(--bg-card);
-      color: var(--text-ink) !important;
-      border-color: var(--border-strong);
-    }
-
-    .btn-ghost:hover {
-      border-color: var(--brand-blue);
-      background-color: var(--brand-blue-soft);
-    }
-
-    .wa-svg {
-      width: 1.35em;
-      height: 1.35em;
-      flex-shrink: 0;
-    }
-
-    /* MICRO TOPBAR */
-    .topbar {
-      background-color: var(--bg-navy);
-      color: #F8FAFC;
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 0.48rem 0;
-      text-align: center;
-    }
-
-    .topbar-flex {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.45rem;
-      flex-wrap: wrap;
-    }
-
-    .promo-pill {
-      background-color: var(--gold-warm);
+    /* TOPBAR NAVY CON ESLOGAN INSTAGRAM */
+    .ig-topbar {
+      background: linear-gradient(90deg, var(--ig-navy-dark) 0%, var(--ig-royal) 50%, var(--ig-navy-dark) 100%);
       color: #FFFFFF;
-      font-weight: 800;
-      font-size: 0.7rem;
-      padding: 0.12rem 0.55rem;
-      border-radius: 999px;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
+      padding: 0.45rem 0;
+      text-align: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      border-bottom: 2px solid var(--ig-cyan);
     }
 
-    /* 1. HEADER FLOTANTE ESTILO APP */
+    .ig-topbar span.script-font {
+      color: var(--ig-cyan);
+      font-size: 1.05rem;
+      margin-left: 0.3rem;
+    }
+
+    /* 1. HEADER COMPACTO CON LOGO OFICIAL Y BOTÓN WHATSAPP */
     .site-header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background-color: rgba(246, 243, 238, 0.92);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--border-warm);
+      background: rgba(7, 33, 82, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 2px solid rgba(56, 182, 255, 0.35);
       padding: 0.55rem 0;
+      box-shadow: 0 6px 20px rgba(4, 20, 52, 0.25);
     }
 
-    .header-row {
+    .header-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 0.5rem;
     }
 
-    .brand-logo {
-      height: 40px;
-      max-width: 142px;
+    .brand-logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .header-logo {
+      height: 42px;
       width: auto;
+      max-width: 150px;
       object-fit: contain;
+      filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.3));
     }
 
     .desktop-nav {
       display: none;
       list-style: none;
-      gap: 1.75rem;
-      font-size: 0.92rem;
-      font-weight: 700;
-      color: var(--text-body);
+      gap: 1.4rem;
+    }
+
+    .desktop-nav a {
+      color: #E2F1FF;
+      font-size: 0.88rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
     }
 
     .desktop-nav a:hover {
-      color: var(--brand-blue);
+      color: var(--ig-yellow);
     }
 
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    .live-pill {
+    .header-wa-pill {
       display: inline-flex;
       align-items: center;
-      gap: 0.35rem;
-      background-color: #FFFFFF;
-      border: 1px solid var(--border-warm);
-      padding: 0.32rem 0.65rem;
-      border-radius: 999px;
-      font-size: 0.75rem;
-      font-weight: 700;
-      color: var(--text-ink);
+      gap: 0.45rem;
+      background: linear-gradient(135deg, #25D366 0%, #128C4B 100%);
+      color: #FFFFFF;
+      font-weight: 900;
+      font-size: 0.82rem;
+      padding: 0.5rem 0.9rem;
+      border-radius: var(--radius-pill);
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 4px 14px rgba(37, 211, 102, 0.45);
+      text-transform: uppercase;
     }
 
-    .pulse-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background-color: #16A34A;
-      box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.22);
+    /* 2. HERO ESTILO POST 1 DE INSTAGRAM ("¡Esta semana Aprovecha!") */
+    .ig-hero {
+      position: relative;
+      padding: 1.25rem 0 2rem;
+      background:
+        radial-gradient(circle at 85% 15%, rgba(255, 255, 255, 0.95) 0%, transparent 45%),
+        linear-gradient(160deg, #00379B 0%, #0A66FF 42%, #BCE0FF 100%);
+      border-bottom: 4px solid var(--ig-yellow);
+      overflow: hidden;
     }
 
-    .header-wa {
-      padding: 0.52rem 0.85rem;
-      font-size: 0.84rem;
-      border-radius: 12px;
-    }
-
-    /* 2. HERO MOBILE-FIRST (VISUAL PRIMERO, CERO MURO DE TEXTO) */
-    .hero {
-      padding: 1.15rem 0 2rem;
-    }
-
-    .hero-layout {
+    .hero-grid {
+      position: relative;
+      z-index: 2;
       display: grid;
       grid-template-columns: 1fr;
       gap: 1.25rem;
       align-items: center;
     }
 
-    .hero-eyebrow {
+    /* Cabecera estilo brush "Esta semana Aprovecha!" */
+    .promo-header-box {
+      text-align: center;
+      color: #FFFFFF;
+    }
+
+    .location-ribbon {
       display: inline-flex;
       align-items: center;
-      gap: 0.45rem;
-      background-color: var(--gold-soft);
-      border: 1px solid #F0D9A8;
-      color: #6E4B11;
-      padding: 0.32rem 0.75rem;
-      border-radius: 999px;
-      font-size: 0.78rem;
+      gap: 0.35rem;
+      background-color: rgba(4, 20, 52, 0.78);
+      border: 1.5px solid var(--ig-cyan);
+      color: #FFFFFF;
+      font-size: 0.75rem;
       font-weight: 800;
-      margin-bottom: 0.7rem;
+      padding: 0.28rem 0.85rem;
+      border-radius: var(--radius-pill);
+      margin-bottom: 0.55rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
     }
 
-    .hero h1 {
-      font-size: clamp(1.68rem, 6.4vw, 2.95rem);
-      font-weight: 800;
-      line-height: 1.12;
-      letter-spacing: -0.025em;
-      color: var(--text-ink);
-      margin-bottom: 0.65rem;
+    .script-kicker {
+      font-family: "Kaushan Script", cursive;
+      font-size: clamp(1.75rem, 7vw, 2.5rem);
+      color: #FFFFFF;
+      text-shadow: 0 3px 10px rgba(4, 20, 52, 0.45);
+      line-height: 1.1;
     }
 
-    .hero-short-lead {
-      font-size: 0.98rem;
-      color: var(--text-body);
-      margin-bottom: 0.9rem;
-      max-width: 54ch;
+    .brush-banner {
+      display: inline-block;
+      background: linear-gradient(90deg, #041B4D 0%, #0047BA 85%, #FFD400 100%);
+      color: #FFFFFF;
+      font-family: "Kaushan Script", cursive;
+      font-size: clamp(1.9rem, 7.5vw, 2.75rem);
+      padding: 0.15rem 1.4rem 0.3rem;
+      border-radius: 16px 4px 16px 4px;
+      transform: rotate(-2deg);
+      box-shadow: 0 6px 0 var(--ig-yellow), 0 12px 24px rgba(4, 20, 52, 0.35);
+      margin: 0.25rem 0 0.7rem;
     }
 
-    /* CHIPS ESCANEABLES EN 1 SEGUNDO (En vez de párrafos largos) */
-    .chip-strip {
+    .hero-main-title {
+      font-size: clamp(1.35rem, 5.4vw, 2.2rem);
+      font-weight: 900;
+      text-transform: uppercase;
+      color: #FFFFFF;
+      text-shadow: 0 3px 12px rgba(4, 20, 52, 0.5);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-main-title span {
+      display: block;
+      color: var(--ig-yellow);
+      font-size: clamp(1.6rem, 6.5vw, 2.65rem);
+    }
+
+    /* BLOQUE 3D DESCUENTO + TARJETA BLANCA DE 4 ICONOS (Exacto a Foto 1 y 2) */
+    .hero-promo-composition {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.9rem;
+      margin-top: 0.85rem;
+    }
+
+    .discount-3d-badge {
       display: flex;
-      flex-wrap: wrap;
-      gap: 0.42rem;
-      margin-bottom: 1.1rem;
-    }
-
-    .v-chip {
-      display: inline-flex;
       align-items: center;
-      gap: 0.32rem;
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-warm);
-      padding: 0.38rem 0.72rem;
-      border-radius: 999px;
-      font-size: 0.8rem;
+      justify-content: center;
+      gap: 0.65rem;
+      background: radial-gradient(circle at 50% 20%, #0A66FF, #041B4D);
+      border: 3px solid #FFFFFF;
+      border-radius: 24px;
+      padding: 0.75rem 1.1rem;
+      box-shadow: var(--shadow-blue);
+      position: relative;
+    }
+
+    .big-percent {
+      font-size: clamp(2.8rem, 12vw, 4.2rem);
+      font-weight: 900;
+      color: #FFFFFF;
+      line-height: 0.95;
+      letter-spacing: -0.04em;
+      text-shadow:
+        0 4px 0 #00379B,
+        0 8px 16px rgba(0, 0, 0, 0.45);
+    }
+
+    .discount-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.25rem;
+    }
+
+    .yellow-tag-tilted {
+      background: linear-gradient(180deg, #FFE135 0%, #F5B800 100%);
+      color: var(--ig-navy-dark);
+      font-weight: 900;
+      font-size: 0.95rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 8px;
+      transform: rotate(-2deg);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    .discount-note {
+      color: #E2F1FF;
+      font-size: 0.76rem;
       font-weight: 700;
-      color: var(--text-ink);
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
     }
 
-    /* COMPARADOR ANTES/DESPUÉS INTEGRADO COMO PIEZA CENTRAL */
-    .comparator-frame {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-warm);
-      border-radius: var(--radius-lg);
-      padding: 0.8rem;
-      box-shadow: var(--shadow-float);
+    /* TARJETA BLANCA CON 4 ICONOS REDONDOS AZULES (Idéntica a Foto 1 y 2) */
+    .ig-white-feature-card {
+      background: rgba(255, 255, 255, 0.96);
+      border: 2px solid #FFFFFF;
+      border-radius: 22px;
+      padding: 0.75rem 0.95rem;
+      box-shadow: var(--shadow-blue);
     }
 
-    .comp-bar {
+    .ig-feature-row {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.52rem 0;
+      border-bottom: 1.5px solid #E2EEFF;
+    }
+
+    .ig-feature-row:last-child {
+      border-bottom: 0;
+    }
+
+    .ig-blue-circle-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #2684FF 0%, #003A9B 100%);
+      border: 2px solid #80C2FF;
+      box-shadow: 0 4px 10px rgba(0, 71, 186, 0.28);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      flex-shrink: 0;
+    }
+
+    .ig-feature-text strong {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 900;
+      color: var(--ig-navy-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+    }
+
+    .ig-feature-text span {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-body);
+    }
+
+    /* SELLO VERDE "¡RESULTADOS QUE SÍ SE NOTAN!" (Foto 1) */
+    .results-sticker-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      margin-top: 0.25rem;
+    }
+
+    .green-check-orb {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #A3FF33 0%, #2E9E00 100%);
+      border: 2.5px solid #FFFFFF;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .results-navy-pill {
+      background: linear-gradient(180deg, #0D3580 0%, #041434 100%);
+      border: 2px solid #52A8FF;
+      border-bottom: 3.5px solid var(--ig-lime);
+      color: #FFFFFF;
+      padding: 0.4rem 1rem;
+      border-radius: 14px;
+      font-weight: 900;
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      box-shadow: 0 6px 16px rgba(4, 20, 52, 0.35);
+      transform: rotate(-1deg);
+    }
+
+    /* BARRA CTA ESTILO INSTAGRAM ("¡AGENDA TU SERVICIO! + WhatsApp Orb") */
+    .ig-cta-banner {
+      display: flex;
+      align-items: center;
+      background: linear-gradient(90deg, #FFFFFF 0%, #F0F7FF 100%);
+      border: 3px solid var(--ig-blue-bright);
+      border-radius: var(--radius-pill);
+      padding: 0.35rem 0.5rem 0.35rem 0.35rem;
+      box-shadow: 0 10px 26px rgba(4, 20, 52, 0.28);
+      gap: 0.65rem;
+      margin-top: 0.4rem;
+      transition: transform 0.15s ease;
+    }
+
+    .ig-cta-banner:active {
+      transform: scale(0.98);
+    }
+
+    .wa-big-orb {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #47F07E 0%, #159942 100%);
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 4px 12px rgba(21, 153, 66, 0.45);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .wa-big-orb svg {
+      width: 30px;
+      height: 30px;
+    }
+
+    .ig-cta-texts {
+      flex: 1;
+      text-align: left;
+    }
+
+    .ig-cta-texts strong {
+      display: block;
+      font-size: 0.95rem;
+      font-weight: 900;
+      color: var(--ig-navy-dark);
+      text-transform: uppercase;
+      line-height: 1.15;
+    }
+
+    .ig-cta-texts span {
+      display: inline-block;
+      background-color: var(--ig-blue-bright);
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 0.12rem 0.6rem;
+      border-radius: 999px;
+      margin-top: 0.18rem;
+      font-style: italic;
+    }
+
+    .ig-cta-arrow {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background-color: var(--ig-yellow);
+      color: var(--ig-navy-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    /* 3. BLOQUE COMPARADOR "ANTES / DESPUÉS" IDÉNTICO AL POST 3 DE INSTAGRAM */
+    .ig-post-comparator {
+      background: #FFFFFF;
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow: 0 18px 42px rgba(4, 20, 52, 0.3);
+      border: 3px solid #FFFFFF;
+    }
+
+    .post3-top-header {
+      background: linear-gradient(180deg, #F0F7FF 0%, #D9ECFF 100%);
+      padding: 0.75rem 0.75rem 0.6rem;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 0.4rem;
-      margin-bottom: 0.6rem;
+      border-bottom: 2px solid #BCE0FF;
     }
 
-    .comp-tabs {
-      display: inline-flex;
-      background-color: var(--bg-linen);
-      padding: 0.22rem;
-      border-radius: 12px;
-      border: 1px solid var(--border-warm);
-      gap: 0.2rem;
-    }
-
-    .comp-tab {
-      border: 0;
-      background: transparent;
-      font-family: inherit;
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: var(--text-body);
-      padding: 0.4rem 0.7rem;
-      border-radius: 9px;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .comp-tab.is-active {
-      background-color: var(--bg-navy);
+    .pill-antes {
+      background-color: var(--ig-navy);
       color: #FFFFFF;
-      box-shadow: 0 2px 8px rgba(13, 31, 51, 0.2);
+      font-weight: 900;
+      font-size: 0.85rem;
+      padding: 0.38rem 1rem;
+      border-radius: var(--radius-pill);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      box-shadow: 0 4px 10px rgba(7, 33, 82, 0.3);
     }
 
-    .comp-hint {
-      font-size: 0.74rem;
+    .pill-despues {
+      background: linear-gradient(135deg, #1E88E5 0%, #0047BA 100%);
+      color: #FFFFFF;
+      font-weight: 900;
+      font-size: 0.85rem;
+      padding: 0.38rem 1rem;
+      border-radius: var(--radius-pill);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      box-shadow: 0 4px 10px rgba(10, 102, 255, 0.35);
+    }
+
+    .comp-switch-pills {
+      display: flex;
+      gap: 0.3rem;
+    }
+
+    .comp-switch-btn {
+      border: 1.5px solid var(--ig-royal);
+      background-color: #FFFFFF;
+      color: var(--ig-navy);
+      font-family: inherit;
+      font-size: 0.72rem;
       font-weight: 800;
-      color: var(--brand-blue);
-      background-color: var(--brand-blue-soft);
       padding: 0.28rem 0.6rem;
       border-radius: 999px;
-      white-space: nowrap;
+      cursor: pointer;
+    }
+
+    .comp-switch-btn.is-active {
+      background-color: var(--ig-royal);
+      color: #FFFFFF;
     }
 
     .ba-stage {
       position: relative;
       width: 100%;
-      aspect-ratio: 4 / 4.1;
+      aspect-ratio: 4 / 3.9;
       max-height: 410px;
-      border-radius: 18px;
       overflow: hidden;
       user-select: none;
       -webkit-user-select: none;
       touch-action: pan-y;
       cursor: ew-resize;
-      background-color: var(--bg-navy);
+      background-color: var(--ig-navy-dark);
     }
 
     .ba-layer {
@@ -396,7 +574,6 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center;
       pointer-events: none;
     }
 
@@ -409,54 +586,22 @@
       z-index: 1;
     }
 
-    .ba-pill {
+    /* Flecha curva azul estilo Post 3 */
+    .ig-curved-arrow {
       position: absolute;
       top: 12px;
-      z-index: 4;
-      padding: 0.3rem 0.72rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 6;
+      background-color: rgba(4, 20, 52, 0.82);
+      color: #FFFFFF;
+      border: 1.5px solid var(--ig-cyan);
+      padding: 0.22rem 0.7rem;
       border-radius: 999px;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 800;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
       pointer-events: none;
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-    }
-
-    .ba-pill-before {
-      left: 12px;
-      background-color: rgba(18, 29, 43, 0.82);
-      color: #F8FAFC;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-    }
-
-    .ba-pill-after {
-      right: 12px;
-      background-color: rgba(20, 131, 68, 0.92);
-      color: #FFFFFF;
-      border: 1px solid rgba(255, 255, 255, 0.3);
-    }
-
-    .ba-caption-float {
-      position: absolute;
-      bottom: 10px;
-      left: 10px;
-      right: 10px;
-      z-index: 4;
-      background-color: rgba(13, 31, 51, 0.78);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      color: #FFFFFF;
-      padding: 0.45rem 0.75rem;
-      border-radius: 12px;
-      font-size: 0.76rem;
-      font-weight: 600;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-      pointer-events: none;
+      white-space: nowrap;
     }
 
     .ba-line {
@@ -464,9 +609,9 @@
       top: 0;
       bottom: 0;
       left: var(--pos, 50%);
-      width: 2.5px;
+      width: 3.5px;
       background-color: #FFFFFF;
-      box-shadow: 0 0 12px rgba(0, 0, 0, 0.6);
+      box-shadow: 0 0 14px rgba(0, 0, 0, 0.7);
       transform: translateX(-50%);
       z-index: 5;
       pointer-events: none;
@@ -477,749 +622,656 @@
       top: 50%;
       left: var(--pos, 50%);
       transform: translate(-50%, -50%);
-      width: 48px;
-      height: 48px;
+      width: 50px;
+      height: 50px;
       border-radius: 50%;
-      background-color: #FFFFFF;
-      color: var(--bg-navy);
-      border: 3px solid var(--bg-navy);
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+      background: radial-gradient(circle at 30% 30%, #2684FF 0%, #003A9B 100%);
+      color: #FFFFFF;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
       display: flex;
       align-items: center;
       justify-content: center;
       z-index: 6;
       pointer-events: none;
-      transition: transform 0.15s ease;
     }
 
-    .ba-stage:active .ba-knob {
-      transform: translate(-50%, -50%) scale(1.1);
+    /* Faldón Navy inferior idéntico al Post 3: "DEJAMOS TU SOFÁ COMO NUEVO ✨" */
+    .post3-navy-footer {
+      background: linear-gradient(180deg, #072152 0%, #041434 100%);
+      color: #FFFFFF;
+      padding: 0.95rem 0.85rem 1.05rem;
+      border-top: 3px solid var(--ig-cyan);
     }
 
-    .ba-subbar {
-      margin-top: 0.65rem;
+    .post3-headline {
+      text-align: center;
+      font-size: clamp(1.02rem, 4.2vw, 1.35rem);
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.75rem;
+    }
+
+    .post3-headline span {
+      color: var(--ig-cyan);
+    }
+
+    .post3-3cols {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.45rem;
+    }
+
+    .post3-mini-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.3rem;
+    }
+
+    .post3-mini-orb {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #38B6FF 0%, #0047BA 100%);
+      border: 1.5px solid #80D4FF;
+      box-shadow: var(--shadow-glow);
       display: flex;
       align-items: center;
-      gap: 0.6rem;
+      justify-content: center;
+      font-size: 0.95rem;
+    }
+
+    .post3-mini-col strong {
+      font-size: 0.7rem;
+      font-weight: 900;
+      color: #FFFFFF;
+      text-transform: uppercase;
+      line-height: 1.15;
+    }
+
+    .post3-mini-col span {
+      font-size: 0.66rem;
+      color: #BCE0FF;
+      line-height: 1.2;
+    }
+
+    .ba-range-wrap {
+      margin-top: 0.7rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
     }
 
     .ba-range {
       flex: 1;
-      accent-color: var(--bg-navy);
+      accent-color: var(--ig-cyan);
       height: 6px;
-      cursor: pointer;
     }
 
-    .ba-mini-btns {
-      display: flex;
-      gap: 0.25rem;
+    /* SECCIONES GENERALES */
+    .ig-section {
+      padding: 2.2rem 0;
     }
 
-    .ba-mini-btn {
-      background-color: var(--bg-linen);
-      border: 1px solid var(--border-warm);
-      color: var(--text-ink);
-      font-family: inherit;
-      font-size: 0.72rem;
-      font-weight: 800;
-      padding: 0.28rem 0.55rem;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-
-    /* CTA BOX COMPACTO DEBAJO DEL VISUAL */
-    .hero-cta-Dock {
-      background-color: var(--bg-card);
-      border: 1.5px solid var(--border-warm);
-      border-radius: var(--radius-md);
-      padding: 0.95rem;
-      box-shadow: var(--shadow-card);
-      margin-top: 0.95rem;
-    }
-
-    .cta-micro-proof {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.4rem;
-      margin-top: 0.55rem;
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--text-body);
+    .ig-sec-header {
       text-align: center;
+      margin-bottom: 1.35rem;
     }
 
-    /* 3. BENTO GRID 2x2: NÚMEROS Y HECHOS EN VEZ DE TEXTO */
-    .bento-section {
-      padding: 1rem 0 2.25rem;
-    }
-
-    .bento-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 0.7rem;
-    }
-
-    .bento-box {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-warm);
-      border-radius: var(--radius-md);
-      padding: 1rem;
-      box-shadow: var(--shadow-card);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .bento-num {
-      font-family: "Fraunces", Georgia, serif;
-      font-size: 1.65rem;
-      font-weight: 700;
-      color: var(--bg-navy);
-      line-height: 1.1;
-      margin-bottom: 0.25rem;
-    }
-
-    .bento-title {
-      font-size: 0.86rem;
-      font-weight: 800;
-      color: var(--text-ink);
-      margin-bottom: 0.15rem;
-    }
-
-    .bento-sub {
-      font-size: 0.76rem;
-      color: var(--text-muted);
-      line-height: 1.3;
-    }
-
-    .bento-wide {
-      grid-column: span 2;
-      background: linear-gradient(135deg, var(--bg-navy) 0%, var(--bg-navy-soft) 100%);
-      color: #FFFFFF;
-      display: grid;
-      grid-template-columns: 88px 1fr;
-      gap: 0.9rem;
-      align-items: center;
-      padding: 1rem;
-    }
-
-    .bento-machine-thumb {
-      background-color: #FFFFFF;
-      border-radius: 14px;
-      padding: 0.4rem;
-      height: 88px;
-      width: 88px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .bento-machine-thumb img {
-      max-height: 76px;
-      width: auto;
-      object-fit: contain;
-    }
-
-    .bento-wide h3 {
-      font-size: 0.98rem;
-      font-weight: 800;
-      margin-bottom: 0.2rem;
-      color: #FFFFFF;
-    }
-
-    .bento-wide p {
-      font-size: 0.8rem;
-      color: #CBD5E1;
-      line-height: 1.38;
-    }
-
-    /* CABECERAS DE SECCIÓN COMPACTAS */
-    .sec-pad {
-      padding: 2.25rem 0;
-    }
-
-    .sec-header-row {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 0.75rem;
-      margin-bottom: 1.15rem;
-      flex-wrap: wrap;
-    }
-
-    .sec-kicker {
+    .ig-pill-kicker {
       display: inline-block;
+      background-color: #167A2E;
+      color: #FFFFFF;
       font-size: 0.74rem;
-      font-weight: 800;
+      font-weight: 900;
+      padding: 0.25rem 0.85rem;
+      border-radius: var(--radius-pill);
       text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--brand-blue);
-      margin-bottom: 0.25rem;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.35rem;
     }
 
-    .sec-title {
-      font-size: clamp(1.38rem, 5vw, 2.15rem);
-      font-weight: 800;
-      line-height: 1.18;
-      letter-spacing: -0.02em;
-      color: var(--text-ink);
+    .ig-sec-title {
+      font-size: clamp(1.45rem, 5.5vw, 2.25rem);
+      font-weight: 900;
+      color: var(--ig-navy-dark);
+      text-transform: uppercase;
+      line-height: 1.12;
     }
 
-    .swipe-indicator {
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--text-muted);
-      display: inline-flex;
-      align-items: center;
-      gap: 0.3rem;
+    .ig-sec-title span {
+      color: var(--ig-royal);
     }
 
-    /* 4. CARRUSEL TÁCTil HORIZONTAL: TRABAJOS REALES (ADIÓS SCROLL INFINITO) */
-    .snap-carousel {
+    .ig-sec-script {
+      font-family: "Kaushan Script", cursive;
+      font-size: 1.35rem;
+      color: var(--ig-navy);
+      margin-top: 0.15rem;
+    }
+
+    /* 4. CARRUSEL DE POSTS DE INSTAGRAM (TRABAJOS REALES EN VALENCIA) */
+    .ig-feed-carousel {
       display: flex;
-      gap: 0.85rem;
+      gap: 0.9rem;
       overflow-x: auto;
       scroll-snap-type: x mandatory;
-      scroll-padding-left: 1rem;
-      padding: 0.2rem 0 0.75rem;
+      padding: 0.25rem 0 0.85rem;
       scrollbar-width: none;
-      -ms-overflow-style: none;
     }
 
-    .snap-carousel::-webkit-scrollbar {
+    .ig-feed-carousel::-webkit-scrollbar {
       display: none;
     }
 
-    .snap-card {
-      flex: 0 0 82%;
-      max-width: 340px;
+    .ig-post-card {
+      flex: 0 0 85%;
+      max-width: 350px;
       scroll-snap-align: start;
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-warm);
-      border-radius: var(--radius-md);
+      background: #FFFFFF;
+      border-radius: 22px;
+      border: 2.5px solid #FFFFFF;
+      box-shadow: var(--shadow-blue);
       overflow: hidden;
-      box-shadow: var(--shadow-card);
       display: flex;
       flex-direction: column;
     }
 
-    .snap-photo {
+    .ig-post-top {
+      background: linear-gradient(90deg, var(--ig-navy-dark) 0%, var(--ig-royal) 100%);
+      color: #FFFFFF;
+      padding: 0.55rem 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.76rem;
+      font-weight: 800;
+    }
+
+    .ig-post-top span.yellow-pill {
+      background-color: var(--ig-yellow);
+      color: var(--ig-navy-dark);
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      font-weight: 900;
+      font-size: 0.7rem;
+    }
+
+    .ig-post-img {
       position: relative;
-      aspect-ratio: 4 / 3.3;
-      background-color: var(--bg-navy);
+      aspect-ratio: 4 / 3.4;
+      background-color: var(--ig-navy);
       overflow: hidden;
     }
 
-    .snap-photo img {
+    .ig-post-img img {
       width: 100%;
       height: 100%;
       object-fit: cover;
     }
 
-    .snap-tag {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background-color: rgba(13, 31, 51, 0.84);
-      backdrop-filter: blur(6px);
-      -webkit-backdrop-filter: blur(6px);
-      color: #FFFFFF;
-      font-size: 0.72rem;
-      font-weight: 800;
-      padding: 0.28rem 0.65rem;
-      border-radius: 999px;
-    }
-
-    .snap-info {
-      padding: 0.95rem 1rem 1.05rem;
+    .ig-post-body {
+      padding: 0.95rem;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       flex: 1;
-      gap: 0.65rem;
+      gap: 0.75rem;
+      background: linear-gradient(180deg, #FFFFFF 0%, #F0F8FF 100%);
     }
 
-    .snap-info h3 {
-      font-size: 1.02rem;
-      font-weight: 800;
-      color: var(--text-ink);
-      margin-bottom: 0.2rem;
+    .ig-post-body h3 {
+      font-size: 1rem;
+      font-weight: 900;
+      color: var(--ig-navy-dark);
+      text-transform: uppercase;
+      margin-bottom: 0.25rem;
     }
 
-    .snap-info p {
-      font-size: 0.84rem;
+    .ig-post-body p {
+      font-size: 0.83rem;
+      font-weight: 600;
       color: var(--text-body);
-      line-height: 1.42;
     }
 
-    .snap-cta {
-      display: inline-flex;
+    .ig-post-btn {
+      display: flex;
       align-items: center;
       justify-content: space-between;
-      background-color: var(--whatsapp-soft);
-      color: var(--whatsapp);
+      background: linear-gradient(90deg, var(--ig-royal) 0%, var(--ig-blue-bright) 100%);
+      color: #FFFFFF;
+      font-weight: 900;
       font-size: 0.82rem;
-      font-weight: 800;
-      padding: 0.55rem 0.8rem;
-      border-radius: 10px;
+      padding: 0.6rem 0.9rem;
+      border-radius: 999px;
+      text-transform: uppercase;
     }
 
-    /* 5. QUÉ LIMPIAMOS: TARJETAS COMPACTAS INTERACTIVAS */
-    .services-stack {
+    /* 5. SECCIÓN ESTILO POST 2 ("DEJA TODO LIMPIO, BRILLANTE Y CON UN AROMA INCREÍBLE ✨") */
+    .ig-services-section {
+      background: linear-gradient(165deg, #041434 0%, #072152 55%, #003A9B 100%);
+      color: #FFFFFF;
+      padding: 2.35rem 0;
+      border-top: 4px solid var(--ig-cyan);
+      border-bottom: 4px solid var(--ig-yellow);
+    }
+
+    .ig-dark-badge-box {
+      background: rgba(4, 20, 52, 0.75);
+      border: 2px solid var(--ig-cyan);
+      border-radius: 24px;
+      padding: 1.15rem;
+      text-align: center;
+      box-shadow: var(--shadow-glow);
+      margin-bottom: 1.35rem;
+    }
+
+    .ig-dark-badge-box .top-line {
+      font-size: 0.95rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .ig-dark-badge-box .lime-script {
+      font-family: "Kaushan Script", cursive;
+      font-size: clamp(2.1rem, 8vw, 3rem);
+      color: var(--ig-lime);
+      line-height: 1.05;
+      margin: 0.1rem 0 0.25rem;
+      text-shadow: 0 4px 14px rgba(118, 255, 3, 0.35);
+    }
+
+    .ig-dark-badge-box .bottom-line {
+      font-size: 0.92rem;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .ig-dark-badge-box .bottom-line span {
+      color: var(--ig-lime);
+    }
+
+    .ig-services-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 0.75rem;
-    }
-
-    .srv-tile {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-warm);
-      border-radius: var(--radius-md);
-      padding: 1.05rem;
-      box-shadow: var(--shadow-card);
-      display: grid;
-      grid-template-columns: 52px 1fr auto;
       gap: 0.85rem;
+    }
+
+    .ig-service-card {
+      background: #FFFFFF;
+      color: var(--ig-navy-dark);
+      border-radius: 20px;
+      padding: 1rem;
+      display: grid;
+      grid-template-columns: 54px 1fr auto;
       align-items: center;
-      transition: border-color 0.2s ease, transform 0.15s ease;
+      gap: 0.8rem;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+      border: 2px solid var(--ig-cyan);
     }
 
-    .srv-tile:hover {
-      border-color: var(--brand-blue);
-      transform: translateY(-2px);
-    }
-
-    .srv-emoji {
-      width: 52px;
-      height: 52px;
-      border-radius: 14px;
-      background-color: var(--bg-linen);
-      border: 1px solid var(--border-warm);
+    .ig-srv-orb {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #2684FF 0%, #003A9B 100%);
+      border: 2px solid #80C2FF;
+      color: #FFFFFF;
       display: flex;
       align-items: center;
       justify-content: center;
       font-size: 1.5rem;
+      flex-shrink: 0;
     }
 
-    .srv-content h3 {
-      font-size: 1rem;
-      font-weight: 800;
-      color: var(--text-ink);
-      margin-bottom: 0.18rem;
+    .ig-srv-info h3 {
+      font-size: 0.96rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: var(--ig-navy-dark);
+      margin-bottom: 0.15rem;
     }
 
-    .srv-content p {
-      font-size: 0.82rem;
+    .ig-srv-info p {
+      font-size: 0.8rem;
+      font-weight: 600;
       color: var(--text-body);
-      line-height: 1.35;
-      margin-bottom: 0.4rem;
+      line-height: 1.3;
     }
 
-    .srv-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.3rem;
-    }
-
-    .srv-mini-tag {
-      font-size: 0.7rem;
-      font-weight: 700;
-      background-color: var(--bg-linen);
-      color: var(--text-body);
-      padding: 0.15rem 0.5rem;
-      border-radius: 6px;
-    }
-
-    .srv-arrow {
+    .ig-srv-go {
       width: 38px;
       height: 38px;
       border-radius: 50%;
-      background-color: var(--whatsapp-soft);
-      color: var(--whatsapp);
+      background-color: var(--ig-green-wa);
+      color: #FFFFFF;
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 900;
       font-size: 1.05rem;
-      flex-shrink: 0;
     }
 
-    /* 6. CÓMO FUNCIONA EN 3 PASOS ULTRA CORTOS */
-    .steps-strip {
-      background-color: var(--bg-sand);
-      border-top: 1px solid var(--border-warm);
-      border-bottom: 1px solid var(--border-warm);
-    }
-
-    .steps-row {
+    /* Bloque Maquinaria Real dentro de la sección Navy */
+    .ig-machine-highlight {
+      margin-top: 1.15rem;
+      background: linear-gradient(135deg, #0A66FF 0%, #00379B 100%);
+      border: 2px solid #FFFFFF;
+      border-radius: 22px;
+      padding: 1rem;
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 0.65rem;
-    }
-
-    .step-pill-card {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-warm);
-      border-radius: 16px;
-      padding: 0.9rem 1rem;
-      display: flex;
+      grid-template-columns: 84px 1fr;
+      gap: 0.9rem;
       align-items: center;
-      gap: 0.85rem;
     }
 
-    .step-number {
-      width: 38px;
-      height: 38px;
-      border-radius: 12px;
-      background-color: var(--bg-navy);
-      color: #FFFFFF;
-      font-family: "Fraunces", Georgia, serif;
-      font-weight: 700;
-      font-size: 1.05rem;
+    .ig-machine-box {
+      background: #FFFFFF;
+      border-radius: 16px;
+      padding: 0.4rem;
+      width: 84px;
+      height: 84px;
       display: flex;
       align-items: center;
       justify-content: center;
-      flex-shrink: 0;
     }
 
-    .step-text strong {
-      display: block;
-      font-size: 0.95rem;
-      color: var(--text-ink);
+    .ig-machine-box img {
+      max-height: 72px;
+      width: auto;
+      object-fit: contain;
     }
 
-    .step-text span {
-      font-size: 0.82rem;
-      color: var(--text-body);
-    }
-
-    /* 7. RESEÑAS GOOGLE VERIFICADAS EN CARRUSEL TÁCTIL */
-    .google-badge-bar {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-warm);
-      border-radius: 16px;
-      padding: 0.85rem 1rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-      margin-bottom: 1rem;
-      box-shadow: var(--shadow-card);
-    }
-
-    .g-left {
-      display: flex;
-      align-items: center;
-      gap: 0.7rem;
-    }
-
-    .g-icon-box {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
-      background-color: var(--bg-linen);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .g-stars {
-      color: #F59E0B;
-      letter-spacing: 1px;
-      font-size: 0.95rem;
-    }
-
-    .review-snap-card {
+    /* 6. RESEÑAS VERIFICADAS DE GOOGLE */
+    .ig-review-card {
       flex: 0 0 84%;
       max-width: 340px;
       scroll-snap-align: start;
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-warm);
-      border-radius: var(--radius-md);
-      padding: 1.1rem;
-      box-shadow: var(--shadow-card);
+      background: #FFFFFF;
+      border: 2px solid #BCE0FF;
+      border-radius: 22px;
+      padding: 1.05rem;
+      box-shadow: var(--shadow-blue);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 0.8rem;
+      gap: 0.75rem;
     }
 
-    .rev-head {
+    .rev-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 0.5rem;
     }
 
-    .rev-author {
+    .rev-user {
       display: flex;
       align-items: center;
       gap: 0.6rem;
     }
 
-    .rev-avatar {
-      width: 38px;
-      height: 38px;
+    .rev-orb {
+      width: 40px;
+      height: 40px;
       border-radius: 50%;
-      background-color: var(--bg-navy);
+      background: linear-gradient(135deg, var(--ig-blue-bright), var(--ig-navy));
       color: #FFFFFF;
+      font-weight: 900;
       font-size: 0.82rem;
-      font-weight: 800;
       display: flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
     }
 
-    .rev-name {
-      font-size: 0.9rem;
-      font-weight: 800;
-      color: var(--text-ink);
+    .rev-stars {
+      color: #FFB800;
+      font-size: 0.95rem;
+      letter-spacing: 1px;
     }
 
-    .rev-check {
-      font-size: 0.72rem;
-      color: var(--whatsapp);
-      font-weight: 700;
-    }
-
-    .rev-body {
-      font-size: 0.88rem;
+    .rev-quote {
+      font-size: 0.85rem;
+      font-weight: 600;
       color: var(--text-body);
-      line-height: 1.48;
+      line-height: 1.45;
     }
 
-    .rev-body strong {
-      color: var(--text-ink);
-      background-color: var(--gold-soft);
+    .rev-quote strong {
+      color: var(--ig-navy-dark);
+      background-color: #FFF4B8;
       padding: 0 0.2rem;
       border-radius: 4px;
     }
 
-    .rev-pill {
+    .rev-badge {
       align-self: flex-start;
-      background-color: var(--whatsapp-soft);
-      color: var(--whatsapp);
-      font-size: 0.74rem;
-      font-weight: 800;
-      padding: 0.22rem 0.6rem;
+      background-color: #E6F9ED;
+      color: var(--ig-green-dark);
+      border: 1px solid #A3E8BC;
+      font-size: 0.72rem;
+      font-weight: 900;
+      padding: 0.22rem 0.65rem;
       border-radius: 999px;
+      text-transform: uppercase;
     }
 
-    /* 8. FAQ RÁPIDAS EN ACORDEÓN (CERO TEXTO DESPLEGADO) */
-    .faq-list {
+    /* 7. PREGUNTAS RÁPIDAS Y MAPA VALENCIA */
+    .ig-faq-stack {
       display: grid;
-      gap: 0.55rem;
+      gap: 0.6rem;
+      margin-bottom: 1.5rem;
     }
 
-    .faq-item {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-warm);
-      border-radius: 16px;
+    .ig-faq-item {
+      background: #FFFFFF;
+      border: 2px solid #BCE0FF;
+      border-radius: 18px;
       overflow: hidden;
+      box-shadow: 0 6px 16px rgba(0, 71, 186, 0.08);
     }
 
-    .faq-item summary {
+    .ig-faq-item summary {
       list-style: none;
-      padding: 0.95rem 1.05rem;
-      font-size: 0.94rem;
-      font-weight: 800;
-      color: var(--text-ink);
+      padding: 0.9rem 1rem;
+      font-size: 0.88rem;
+      font-weight: 900;
+      color: var(--ig-navy-dark);
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 0.75rem;
+      gap: 0.7rem;
+      text-transform: uppercase;
     }
 
-    .faq-item summary::-webkit-details-marker {
+    .ig-faq-item summary::-webkit-details-marker {
       display: none;
     }
 
-    .faq-plus {
+    .ig-faq-icon {
       width: 28px;
       height: 28px;
       border-radius: 50%;
-      background-color: var(--bg-linen);
-      color: var(--text-ink);
+      background-color: var(--ig-royal);
+      color: #FFFFFF;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-weight: 800;
+      font-weight: 900;
       flex-shrink: 0;
-      transition: transform 0.2s ease;
     }
 
-    .faq-item[open] .faq-plus {
-      transform: rotate(45deg);
-      background-color: var(--bg-navy);
-      color: #FFFFFF;
-    }
-
-    .faq-answer {
-      padding: 0 1.05rem 1rem;
-      font-size: 0.88rem;
+    .ig-faq-ans {
+      padding: 0 1rem 0.95rem;
+      font-size: 0.84rem;
+      font-weight: 600;
       color: var(--text-body);
-      line-height: 1.5;
-      border-top: 1px solid var(--bg-linen);
-      padding-top: 0.7rem;
+      border-top: 1px solid #E6F4FF;
+      padding-top: 0.65rem;
     }
 
-    /* 9. UBICACIÓN Y CONTACTO COMPACTO */
-    .loc-grid {
+    /* BANNER CONTACTO ESTILO FOOTER INSTAGRAM (Foto 2 y 3) */
+    .ig-contact-box {
+      background: linear-gradient(135deg, #072152 0%, #0047BA 100%);
+      border: 3px solid #FFFFFF;
+      border-radius: 26px;
+      padding: 1.25rem;
+      color: #FFFFFF;
+      box-shadow: var(--shadow-blue);
       display: grid;
       grid-template-columns: 1fr;
       gap: 1rem;
     }
 
-    .loc-card {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-warm);
-      border-radius: var(--radius-md);
-      padding: 1.15rem;
-      box-shadow: var(--shadow-card);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 1rem;
+    .phone-white-pill {
+      background-color: #FFFFFF;
+      color: var(--ig-navy-dark);
+      font-size: clamp(1.25rem, 5.5vw, 1.65rem);
+      font-weight: 900;
+      padding: 0.55rem 1.2rem;
+      border-radius: var(--radius-pill);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
     }
 
-    .city-pills {
+    .zone-chips {
       display: flex;
       flex-wrap: wrap;
       gap: 0.35rem;
-      margin-top: 0.55rem;
+      margin-top: 0.5rem;
     }
 
-    .city-pill {
-      background-color: var(--bg-linen);
-      border: 1px solid var(--border-warm);
-      padding: 0.24rem 0.6rem;
+    .zone-chip {
+      background-color: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 0.22rem 0.65rem;
       border-radius: 999px;
-      font-size: 0.76rem;
-      font-weight: 700;
-      color: var(--text-body);
     }
 
-    .map-box {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-warm);
-      border-radius: var(--radius-md);
+    .map-frame-wrap {
+      border-radius: 18px;
       overflow: hidden;
-      box-shadow: var(--shadow-card);
-      display: flex;
-      flex-direction: column;
+      border: 2px solid var(--ig-cyan);
+      background: #FFFFFF;
     }
 
-    .map-iframe {
+    .map-frame-wrap iframe {
       width: 100%;
-      height: 240px;
+      height: 230px;
       border: 0;
-    }
-
-    .map-foot {
-      padding: 0.75rem 1rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 0.82rem;
-      background-color: var(--bg-card);
+      display: block;
     }
 
     /* FOOTER */
-    .site-footer {
-      background-color: var(--bg-navy);
-      color: #CBD5E1;
-      padding: 2rem 0;
-      font-size: 0.84rem;
+    .ig-footer {
+      background-color: var(--ig-navy-dark);
+      color: #BCE0FF;
+      padding: 1.8rem 0;
+      font-size: 0.8rem;
+      text-align: center;
     }
 
-    .footer-top {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-      padding-bottom: 1.15rem;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .footer-logo {
-      height: 42px;
+    .ig-footer-logo {
+      height: 44px;
       width: auto;
+      margin: 0 auto 0.5rem;
     }
 
-    .footer-bottom {
-      padding-top: 1rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-      font-size: 0.78rem;
-    }
-
-    .cookie-trigger {
-      background-color: rgba(255, 255, 255, 0.08);
-      color: #FFFFFF;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      padding: 0.4rem 0.8rem;
-      border-radius: 8px;
-      font-family: inherit;
-      font-size: 0.78rem;
-      font-weight: 700;
-      cursor: pointer;
-      align-self: flex-start;
-    }
-
-    /* BARRA FIJA INFERIOR MOBILE-FIRST */
-    .sticky-bottom-bar {
+    /* BARRA FIJA INFERIOR IDÉNTICA AL FALDÓN DEL POST 3 DE INSTAGRAM */
+    .ig-sticky-bottom {
       position: fixed;
       bottom: 0;
       left: 0;
       right: 0;
-      z-index: 95;
-      background-color: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-top: 1px solid var(--border-warm);
-      padding: 0.55rem 0.85rem calc(0.55rem + env(safe-area-inset-bottom, 0px));
-      box-shadow: 0 -10px 28px rgba(13, 31, 51, 0.12);
+      z-index: 98;
+      background: linear-gradient(90deg, #041434 0%, #003A9B 100%);
+      border-top: 2.5px solid var(--ig-cyan);
+      padding: 0.45rem 0.75rem calc(0.45rem + env(safe-area-inset-bottom, 0px));
+      box-shadow: 0 -10px 28px rgba(4, 20, 52, 0.45);
     }
 
-    .sticky-inner {
+    .ig-sticky-pill {
       display: flex;
       align-items: center;
-      gap: 0.55rem;
-      max-width: 560px;
+      justify-content: space-between;
+      max-width: 540px;
       margin: 0 auto;
+      background: linear-gradient(90deg, #0047BA 0%, #0A66FF 100%);
+      border: 2px solid var(--ig-cyan);
+      border-radius: var(--radius-pill);
+      padding: 0.25rem 0.35rem 0.25rem 0.25rem;
+      gap: 0.5rem;
     }
 
-    .call-square-btn {
-      width: 48px;
-      height: 48px;
-      border-radius: 14px;
-      background-color: var(--bg-linen);
-      border: 1.5px solid var(--border-strong);
-      color: var(--text-ink);
-      display: inline-flex;
+    .ig-sticky-left {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .ig-sticky-wa {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #47F07E 0%, #159942 100%);
+      border: 2px solid #FFFFFF;
+      color: #FFFFFF;
+      display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.2rem;
       flex-shrink: 0;
     }
 
-    .sticky-inner .btn-wa {
-      flex: 1;
-      padding: 0.82rem 1rem;
-      font-size: 0.95rem;
-      border-radius: 14px;
+    .ig-sticky-wa svg {
+      width: 24px;
+      height: 24px;
     }
 
-    /* BANNER DE COOKIES (GDPR / LSSI) */
+    .ig-sticky-text strong {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 900;
+      color: #FFFFFF;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .ig-sticky-text span {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 800;
+      color: var(--ig-cyan);
+      text-transform: uppercase;
+    }
+
+    .ig-sticky-number {
+      background-color: #FFFFFF;
+      color: var(--ig-navy-dark);
+      font-weight: 900;
+      font-size: 0.88rem;
+      padding: 0.48rem 0.85rem;
+      border-radius: var(--radius-pill);
+      white-space: nowrap;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+    }
+
+    /* BANNER COOKIES */
     .cookie-overlay {
       position: fixed;
       inset: 0;
-      background-color: rgba(13, 31, 51, 0.7);
+      background-color: rgba(4, 20, 52, 0.78);
       backdrop-filter: blur(4px);
       z-index: 999;
       display: flex;
@@ -1232,133 +1284,87 @@
       display: none !important;
     }
 
-    .cookie-sheet {
-      background-color: var(--bg-card);
-      border: 2px solid var(--bg-navy);
-      border-radius: var(--radius-md);
-      max-width: 640px;
+    .cookie-card {
+      background: #FFFFFF;
+      border: 3px solid var(--ig-blue-bright);
+      border-radius: 22px;
+      max-width: 600px;
       width: 100%;
       padding: 1.15rem;
-      box-shadow: var(--shadow-float);
+      box-shadow: var(--shadow-blue);
     }
 
-    .cookie-sheet h2 {
-      font-size: 1.02rem;
-      font-weight: 800;
-      margin-bottom: 0.35rem;
-    }
-
-    .cookie-sheet p {
-      font-size: 0.84rem;
-      color: var(--text-body);
-      margin-bottom: 0.85rem;
-    }
-
-    .cookie-config {
-      background-color: var(--bg-linen);
-      border: 1px solid var(--border-warm);
-      border-radius: 12px;
-      padding: 0.75rem;
-      margin-bottom: 0.85rem;
-      display: none;
-    }
-
-    .cookie-config.is-open {
-      display: block;
-    }
-
-    .cookie-opt {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      padding: 0.45rem 0;
-      border-bottom: 1px solid var(--border-warm);
-      font-size: 0.82rem;
-    }
-
-    .cookie-opt:last-child {
-      border-bottom: 0;
-    }
-
-    .cookie-actions {
+    .cookie-btns {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 0.45rem;
+      margin-top: 0.8rem;
     }
 
-    .cookie-actions .btn-wa {
+    .btn-cookie-accept {
       grid-column: span 2;
+      background: linear-gradient(90deg, #159942, #25D366);
+      color: #FFFFFF;
+      border: 0;
       padding: 0.75rem;
-      font-size: 0.92rem;
+      border-radius: 999px;
+      font-family: inherit;
+      font-weight: 900;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      cursor: pointer;
     }
 
-    .cookie-actions .btn-ghost {
-      padding: 0.65rem;
-      font-size: 0.84rem;
+    .btn-cookie-sec {
+      background: #E6F4FF;
+      color: var(--ig-navy-dark);
+      border: 1.5px solid #BCE0FF;
+      padding: 0.55rem;
+      border-radius: 999px;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.78rem;
+      cursor: pointer;
     }
 
-    /* ADAPTACIÓN TABLET Y DESKTOP */
-    @media (min-width: 720px) {
-      html {
-        font-size: 17px;
+    /* DESKTOP BREAKPOINTS */
+    @media (min-width: 760px) {
+      .hero-promo-composition {
+        grid-template-columns: 0.85fr 1.15fr;
+        align-items: stretch;
       }
 
-      .container {
-        padding: 0 1.5rem;
+      .discount-3d-badge {
+        flex-direction: column;
+        text-align: center;
       }
 
-      .bento-grid {
-        grid-template-columns: repeat(4, 1fr);
+      .discount-right {
+        align-items: center;
       }
 
-      .bento-wide {
-        grid-column: span 2;
-      }
-
-      .services-stack {
+      .ig-services-grid {
         grid-template-columns: repeat(3, 1fr);
       }
 
-      .srv-tile {
+      .ig-service-card {
         grid-template-columns: 1fr;
-        align-items: flex-start;
-        padding: 1.35rem;
+        text-align: center;
+        justify-items: center;
       }
 
-      .srv-arrow {
-        display: none;
-      }
-
-      .steps-row {
-        grid-template-columns: repeat(3, 1fr);
-      }
-
-      .snap-card,
-      .review-snap-card {
-        flex: 0 0 46%;
-      }
-
-      .loc-grid {
-        grid-template-columns: 1fr 1.15fr;
-      }
-
-      .map-iframe {
-        height: 100%;
-        min-height: 290px;
+      .ig-contact-box {
+        grid-template-columns: 1.1fr 0.9fr;
+        align-items: center;
       }
     }
 
     @media (min-width: 1024px) {
-      html {
-        font-size: 17.5px;
-      }
-
       body {
         padding-bottom: 0;
       }
 
-      .sticky-bottom-bar {
+      .ig-sticky-bottom {
         display: none;
       }
 
@@ -1366,169 +1372,200 @@
         display: flex;
       }
 
-      .brand-logo {
-        height: 54px;
+      .header-logo {
+        height: 52px;
         max-width: none;
       }
 
-      .hero {
-        padding: 2.5rem 0 3.25rem;
+      .ig-hero {
+        padding: 2.25rem 0 3rem;
       }
 
-      .hero-layout {
-        grid-template-columns: 1.02fr 0.98fr;
-        gap: 2.75rem;
+      .hero-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 2.25rem;
       }
 
-      .ba-stage {
-        max-height: 470px;
+      .promo-header-box {
+        text-align: left;
       }
 
-      .snap-carousel {
+      .ig-feed-carousel {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         overflow: visible;
-        padding-bottom: 0;
       }
 
-      .snap-card,
-      .review-snap-card {
+      .ig-post-card,
+      .ig-review-card {
         max-width: none;
-      }
-
-      .swipe-indicator {
-        display: none;
-      }
-
-      .footer-top,
-      .footer-bottom {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- TOPBAR DIRECTA -->
-  <div class="topbar">
-    <div class="container topbar-flex">
-      <span class="promo-pill">-15% DTO</span>
-      <span>En tu 1ª limpieza a domicilio en Valencia · Presupuesto por foto en 5 min</span>
+  <!-- TOPBAR ESLOGAN INSTAGRAM -->
+  <div class="ig-topbar">
+    <div class="container">
+      ✨ LIMPIEZA TOTAL VALENCIA · <span class="script-font">Limpieza que se ve, limpieza que se siente</span>
     </div>
   </div>
 
-  <!-- 1. HEADER FLOTANTE CON LOGO ORIGINAL -->
+  <!-- 1. HEADER -->
   <header class="site-header">
-    <div class="container header-row">
-      <a href="#inicio" aria-label="Limpieza Total Muebles Valencia">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo-wrap" aria-label="Limpieza Total Muebles">
         <img
-          src="assets/logo02.png"
-          alt="Limpieza Total Muebles"
-          class="brand-logo"
-          width="200"
-          height="76"
+          src="assets/logo01.png"
+          alt="Limpieza Total Muebles Valencia"
+          class="header-logo"
+          width="190"
+          height="72"
         />
       </a>
 
       <nav aria-label="Navegación principal">
         <ul class="desktop-nav">
-          <li><a href="#trabajos">Trabajos Reales</a></li>
-          <li><a href="#servicios">Qué limpiamos</a></li>
-          <li><a href="#opiniones">Reseñas Google</a></li>
-          <li><a href="#faq">Dudas</a></li>
-          <li><a href="#ubicacion">Valencia</a></li>
+          <li><a href="#antes-despues">Antes y Después</a></li>
+          <li><a href="#trabajos">Resultados</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#opiniones">Reseñas</a></li>
+          <li><a href="#contacto">Valencia</a></li>
         </ul>
       </nav>
 
-      <div class="header-actions">
-        <span class="live-pill">
-          <span class="pulse-dot" aria-hidden="true"></span>
-          Valencia
-        </span>
-        <a
-          href="https://wa.me/34642480593?text=Hola%2C%20os%20mando%20una%20foto%20de%20mi%20sof%C3%A1%20para%20saber%20precio%20en%20Valencia%3A"
-          class="btn btn-wa header-wa"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <svg class="wa-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2Z"/>
-          </svg>
-          WhatsApp
-        </a>
-      </div>
+      <a
+        href="https://wa.me/34642480593?text=Hola%21%20Quiero%20aprovechar%20la%20oferta%20y%20pedir%20presupuesto%20para%20limpiar%20mi%20sof%C3%A1%20en%20Valencia.%20Os%20mando%20foto%3A"
+        class="header-wa-pill"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span>💬 ¡Agenda hoy!</span>
+      </a>
     </div>
   </header>
 
   <main id="inicio">
-    <!-- 2. HERO MOBILE-FIRST: DIRECTO, HUMANO Y VISUAL -->
-    <section class="hero" aria-labelledby="hero-h1">
-      <div class="container hero-layout">
-        <!-- Bloque izquierdo: Promesa clara + Chips rápidas -->
+    <!-- 2. HERO ESTILO POST 1 DE INSTAGRAM + COMPARADOR POST 3 -->
+    <section class="ig-hero bubble-bg" aria-labelledby="hero-title">
+      <!-- Burbujas decorativas como en los posts de Instagram -->
+      <div class="bubble" style="width: 64px; height: 64px; top: 18px; left: -16px;"></div>
+      <div class="bubble" style="width: 42px; height: 42px; top: 140px; right: 12px;"></div>
+      <div class="bubble" style="width: 52px; height: 52px; bottom: 40px; left: 10%;"></div>
+
+      <div class="container hero-grid">
+        <!-- COLUMNA 1: COMPOSICIÓN PROMOCIONAL ESTILO POST 1 DE INSTAGRAM -->
         <div>
-          <div class="hero-eyebrow">
-            ★★★★★ 5.0 en Google · Aleksandr y equipo en Valencia
+          <div class="promo-header-box">
+            <div class="location-ribbon">
+              📍 Servicio a Domicilio en Valencia y Alrededores
+            </div>
+            <div class="script-kicker">¡Esta semana</div>
+            <div class="brush-banner">Aprovecha!</div>
+            <h1 class="hero-main-title" id="hero-title">
+              En lavado y desinfección de
+              <span>Sofás, Colchones y Alfombras</span>
+            </h1>
           </div>
 
-          <h1 id="hero-h1">
-            Vuelve a estrenar tu sofá sin manchas ni olores. <span class="serif-accent">Hoy mismo y sin moverlo de tu salón.</span>
-          </h1>
+          <div class="hero-promo-composition">
+            <!-- Badge 3D Descuento estilo Post 1 -->
+            <div class="discount-3d-badge">
+              <div class="big-percent">15%</div>
+              <div class="discount-right">
+                <span class="yellow-tag-tilted">DESCUENTO</span>
+                <span class="discount-note">En tu 1er servicio · Precio cerrado por foto en 5 min</span>
+              </div>
+            </div>
 
-          <p class="hero-short-lead">
-            ¿Manchas de los niños, olor de tu mascota o roce del día a día? Venimos a tu casa en Valencia, extraemos la suciedad desde dentro de la espuma y dejamos tu salón limpio y recogido.
-          </p>
+            <!-- Tarjeta Blanca con 4 Iconos Redondos Azules (Exacta a Foto 1 y 2) -->
+            <div class="ig-white-feature-card">
+              <div class="ig-feature-row">
+                <div class="ig-blue-circle-icon" aria-hidden="true">✨</div>
+                <div class="ig-feature-text">
+                  <strong>Limpieza Profunda</strong>
+                  <span>Elimina manchas, grasa y ácaros.</span>
+                </div>
+              </div>
 
-          <div class="chip-strip" aria-label="Ventajas principales">
-            <span class="v-chip">⚡ Seco en 2-4 horas</span>
-            <span class="v-chip">🐾 Quita olor perro/gato</span>
-            <span class="v-chip">👶 Eco · Seguro bebés</span>
-            <span class="v-chip">🛡️ Protegemos tu parquet</span>
+              <div class="ig-feature-row">
+                <div class="ig-blue-circle-icon" aria-hidden="true">♨️</div>
+                <div class="ig-feature-text">
+                  <strong>Aroma Fresco</strong>
+                  <span>Adiós olor a mascotas y humedad.</span>
+                </div>
+              </div>
+
+              <div class="ig-feature-row">
+                <div class="ig-blue-circle-icon" aria-hidden="true">🛡️</div>
+                <div class="ig-feature-text">
+                  <strong>Cuida tus Muebles</strong>
+                  <span>Sin empapar · Secado en 2-4 horas.</span>
+                </div>
+              </div>
+
+              <div class="ig-feature-row">
+                <div class="ig-blue-circle-icon" aria-hidden="true">🏠</div>
+                <div class="ig-feature-text">
+                  <strong>Hogar más Saludable</strong>
+                  <span>100% ecológico para niños y mascotas.</span>
+                </div>
+              </div>
+            </div>
           </div>
 
-          <div class="hero-cta-Dock">
-            <a
-              href="https://wa.me/34642480593?text=Hola%2C%20os%20env%C3%ADo%20una%20foto%20para%20saber%20el%20precio%20cerrado%20para%20limpiar%20mi%20sof%C3%A1%20en%20Valencia%3A"
-              class="btn btn-wa btn-wa-full"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <svg class="wa-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <!-- Sello Verde "¡RESULTADOS QUE SÍ SE NOTAN!" -->
+          <div class="results-sticker-bar">
+            <div class="green-check-orb" aria-hidden="true">✓</div>
+            <div class="results-navy-pill">¡Resultados que sí se notan!</div>
+          </div>
+
+          <!-- Barra CTA WhatsApp idéntica a la parte inferior del Post 1 -->
+          <a
+            href="https://wa.me/34642480593?text=Hola%21%20Quiero%20aprovechar%20el%20descuento%20y%20saber%20precio%20para%20limpiar%20mi%20sof%C3%A1%20en%20Valencia.%20Os%20mando%20foto%3A"
+            class="ig-cta-banner"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="wa-big-orb" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2Z"/>
               </svg>
-              Mandar 1 foto por WhatsApp · Precio en 5 min
-            </a>
-            <div class="cta-micro-proof">
-              <span>🔒 Precio cerrado antes de ir · Sin compromiso ni llamadas molestas</span>
             </div>
-          </div>
+            <div class="ig-cta-texts">
+              <strong>¡Agenda tu servicio!</strong>
+              <span>Manda 1 foto · No dejes pasar esta oferta</span>
+            </div>
+            <div class="ig-cta-arrow" aria-hidden="true">➔</div>
+          </a>
         </div>
 
-        <!-- Bloque derecho: Comparador Táctil con Fotos Reales -->
-        <div class="comparator-frame">
-          <div class="comp-bar">
-            <div class="comp-tabs" role="tablist" aria-label="Elegir caso real">
+        <!-- COLUMNA 2: COMPARADOR INTERACTIVO CON EL DISEÑO EXACTO DEL POST 3 ("ANTES / DESPUÉS") -->
+        <div class="ig-post-comparator" id="antes-despues">
+          <div class="post3-top-header">
+            <span class="pill-antes">ANTES</span>
+            <div class="comp-switch-pills" role="tablist">
               <button
                 type="button"
-                class="comp-tab is-active"
+                class="comp-switch-btn is-active"
                 data-before="assets/sofa-antes.jpg"
                 data-after="assets/sofa-despues.jpg"
-                data-caption="Sofá chaise longue en Valencia · Extracción de manchas"
+                data-headline="DEJAMOS TU SOFÁ <span>COMO NUEVO ✨</span>"
               >
-                🛋️ Sofá Real
+                🛋️ Sofá
               </button>
               <button
                 type="button"
-                class="comp-tab"
+                class="comp-switch-btn"
                 data-before="assets/colchon-antes.jpg"
                 data-after="assets/colchon-despues.jpg"
-                data-caption="Colchón matrimonio · Desinfección anti-ácaros y cercos"
+                data-headline="DEJAMOS TU COLCHÓN <span>COMO NUEVO ✨</span>"
               >
-                🛏️ Colchón Real
+                🛏️ Colchón
               </button>
             </div>
-            <span class="comp-hint">↔ Desliza la foto</span>
+            <span class="pill-despues">DESPUÉS</span>
           </div>
 
           <div
@@ -1536,13 +1573,13 @@
             id="baSlider"
             style="--pos: 50%;"
             role="group"
-            aria-label="Comparador interactivo antes y después"
+            aria-label="Deslizador interactivo Antes y Después"
           >
             <div class="ba-layer ba-after">
               <img
                 id="baImgAfter"
                 src="assets/sofa-despues.jpg"
-                alt="Después de la limpieza: tejido limpio, luminoso y desinfectado"
+                alt="Después: Sofá limpio, desinfectado y como nuevo"
               />
             </div>
 
@@ -1550,177 +1587,161 @@
               <img
                 id="baImgBefore"
                 src="assets/sofa-antes.jpg"
-                alt="Antes de la limpieza: manchas oscuras y roces de uso"
+                alt="Antes: Sofá con manchas y suciedad acumulada"
               />
             </div>
 
-            <span class="ba-pill ba-pill-before">Antes</span>
-            <span class="ba-pill ba-pill-after">Después</span>
-
-            <div class="ba-caption-float">
-              <span id="baCaptionText">Sofá chaise longue en Valencia · Extracción de manchas</span>
-              <strong>100% Real</strong>
-            </div>
+            <div class="ig-curved-arrow">↔ Desliza con el dedo</div>
 
             <div class="ba-line" aria-hidden="true"></div>
             <div class="ba-knob" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
                 <polyline points="15 18 9 12 15 6" transform="translate(-4, 0)"></polyline>
                 <polyline points="9 18 15 12 9 6" transform="translate(4, 0)"></polyline>
               </svg>
             </div>
           </div>
 
-          <div class="ba-subbar">
-            <input
-              type="range"
-              id="baRange"
-              class="ba-range"
-              min="0"
-              max="100"
-              value="50"
-              aria-label="Mover comparador antes y después"
-            />
-            <div class="ba-mini-btns">
-              <button type="button" class="ba-mini-btn" data-ba-set="88">Antes</button>
-              <button type="button" class="ba-mini-btn" data-ba-set="50">50/50</button>
-              <button type="button" class="ba-mini-btn" data-ba-set="12">Después</button>
+          <!-- Faldón Navy idéntico a la Foto 3 de Instagram -->
+          <div class="post3-navy-footer">
+            <div class="post3-headline" id="baHeadlineText">
+              DEJAMOS TU SOFÁ <span>COMO NUEVO ✨</span>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- 3. BENTO GRID 2x2: DATOS CONCRETOS EN LUGAR DE PÁRRAFOS -->
-    <section class="bento-section" aria-label="Garantías y datos clave del servicio">
-      <div class="container">
-        <div class="bento-grid">
-          <div class="bento-box">
-            <div class="bento-num">0€ sorpresa</div>
-            <div>
-              <div class="bento-title">Precio cerrado por foto</div>
-              <div class="bento-sub">Lo que te decimos por WhatsApp es lo que pagas en casa.</div>
+            <div class="post3-3cols">
+              <div class="post3-mini-col">
+                <div class="post3-mini-orb" aria-hidden="true">✨</div>
+                <strong>Eliminamos</strong>
+                <span>manchas, grasa y ácaros a fondo.</span>
+              </div>
+
+              <div class="post3-mini-col">
+                <div class="post3-mini-orb" aria-hidden="true">🛡️</div>
+                <strong>Sin Olores</strong>
+                <span>y casi seco al terminar en casa.</span>
+              </div>
+
+              <div class="post3-mini-col">
+                <div class="post3-mini-orb" aria-hidden="true">👍</div>
+                <strong>Como Nuevo</strong>
+                <span>y mayor vida útil para tu tapicería.</span>
+              </div>
             </div>
-          </div>
 
-          <div class="bento-box">
-            <div class="bento-num">90%</div>
-            <div>
-              <div class="bento-title">Humedad extraída</div>
-              <div class="bento-sub">Doble aspiración: limpiamos a fondo sin dejar charcos.</div>
-            </div>
-          </div>
-
-          <div class="bento-box bento-wide">
-            <div class="bento-machine-thumb">
-              <img
-                src="assets/006_3.png"
-                alt="Maquinaria profesional de inyección y extracción"
-                loading="lazy"
+            <div class="ba-range-wrap">
+              <input
+                type="range"
+                id="baRange"
+                class="ba-range"
+                min="0"
+                max="100"
+                value="50"
+                aria-label="Mover línea antes y después"
               />
             </div>
-            <div>
-              <h3>Inyección y extracción desde dentro de la espuma</h3>
-              <p>
-                No frotamos la mancha por encima: disolvemos grasa, sudor y bacterias a 5 cm de profundidad y los aspiramos fuera de tu sofá.
-              </p>
-            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 4. CARRUSEL TÁCTIL DE TRABAJOS REALES EN VALENCIA -->
-    <section id="trabajos" class="sec-pad" aria-labelledby="trabajos-title">
+    <!-- 3. CARRUSEL DE POSTS DE TRABAJOS REALES EN VALENCIA -->
+    <section id="trabajos" class="ig-section" aria-labelledby="trabajos-title">
       <div class="container">
-        <div class="sec-header-row">
-          <div>
-            <span class="sec-kicker">Resultados reales · Sin filtros</span>
-            <h2 class="sec-title" id="trabajos-title">
-              Últimos trabajos en <span class="serif-accent">casas de Valencia</span>
-            </h2>
-          </div>
-          <span class="swipe-indicator">Desliza para ver más →</span>
+        <div class="ig-sec-header">
+          <span class="ig-pill-kicker">Poderosa Limpieza a Domicilio</span>
+          <h2 class="ig-sec-title" id="trabajos-title">
+            Trabajos Reales <span>en Valencia</span>
+          </h2>
+          <div class="ig-sec-script">Frescura que se siente en tu salón ✨</div>
         </div>
 
-        <div class="snap-carousel">
-          <!-- Slide 1 -->
-          <article class="snap-card">
-            <div class="snap-photo">
+        <div class="ig-feed-carousel">
+          <!-- Post Card 1 -->
+          <article class="ig-post-card">
+            <div class="ig-post-top">
+              <span>📍 VALENCIA · SALÓN</span>
+              <span class="yellow-pill">ANTES / DESPUÉS</span>
+            </div>
+            <div class="ig-post-img">
               <img
                 src="assets/sofa-beige-comparativa.png"
-                alt="Limpieza de sofá beige en salón de Valencia"
+                alt="Limpieza de sofá beige en Valencia"
                 loading="lazy"
               />
-              <span class="snap-tag">📍 Sofá 3 plazas en salón</span>
             </div>
-            <div class="snap-info">
+            <div class="ig-post-body">
               <div>
-                <h3>Sofá beige con manchas de uso</h3>
-                <p>Limpieza completa en el salón del cliente protegiendo el suelo con manta impermeable.</p>
+                <h3>Sofá 3 plazas como nuevo ✨</h3>
+                <p>Eliminamos manchas oscuras en respaldo y asientos protegiendo el suelo de tu casa.</p>
               </div>
               <a
-                href="https://wa.me/34642480593?text=Hola%2C%20quiero%20limpiar%20un%20sof%C3%A1%20como%20el%20de%20la%20foto%20en%20Valencia.%20Os%20mando%20foto%3A"
-                class="snap-cta"
+                href="https://wa.me/34642480593?text=Hola%21%20He%20visto%20el%20sof%C3%A1%20beige%20y%20quiero%20pedir%20precio%20para%20el%20m%C3%ADo%20en%20Valencia.%20Os%20mando%20foto%3A"
+                class="ig-post-btn"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <span>Tengo un sofá parecido</span>
-                <span>WhatsApp →</span>
+                <span>¡Cotizar mi sofá!</span>
+                <span>WhatsApp ➔</span>
               </a>
             </div>
           </article>
 
-          <!-- Slide 2 -->
-          <article class="snap-card">
-            <div class="snap-photo">
+          <!-- Post Card 2 -->
+          <article class="ig-post-card">
+            <div class="ig-post-top">
+              <span>📍 TAPICERÍA Y SILLONES</span>
+              <span class="yellow-pill">SIN MANCHAS</span>
+            </div>
+            <div class="ig-post-img">
               <img
                 src="assets/sillon-antes-despues.png"
-                alt="Antes y después de sillón amarillo tapizado"
+                alt="Sillón amarillo antes y después"
                 loading="lazy"
               />
-              <span class="snap-tag">📍 Sillón tapizado</span>
             </div>
-            <div class="snap-info">
+            <div class="ig-post-body">
               <div>
-                <h3>Cercos de líquidos y roce en brazos</h3>
-                <p>Recuperación total del color amarillo original sin dañar la textura del tejido.</p>
+                <h3>Adiós cercos y roces difíciles ✨</h3>
+                <p>Recuperamos el color vivo original en brazos y cojines sin dañar la tela.</p>
               </div>
               <a
-                href="https://wa.me/34642480593?text=Hola%2C%20necesito%20quitar%20manchas%20de%20un%20sill%C3%B3n%20o%20sof%C3%A1.%20Os%20env%C3%ADo%20foto%3A"
-                class="snap-cta"
+                href="https://wa.me/34642480593?text=Hola%21%20Necesito%20quitar%20manchas%20de%20un%20sill%C3%B3n%20o%20sof%C3%A1%20en%20Valencia.%20Os%20mando%20foto%3A"
+                class="ig-post-btn"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <span>Consultar por manchas</span>
-                <span>WhatsApp →</span>
+                <span>¡Quitar manchas hoy!</span>
+                <span>WhatsApp ➔</span>
               </a>
             </div>
           </article>
 
-          <!-- Slide 3 -->
-          <article class="snap-card">
-            <div class="snap-photo">
+          <!-- Post Card 3 -->
+          <article class="ig-post-card">
+            <div class="ig-post-top">
+              <span>📍 SILLAS Y COMEDOR</span>
+              <span class="yellow-pill">SECADO RÁPIDO</span>
+            </div>
+            <div class="ig-post-img">
               <img
                 src="assets/sillas-amarillas.png"
-                alt="Comparativa silla sucia vs silla limpia"
+                alt="Comparativa sillas tapizadas antes y después"
                 loading="lazy"
               />
-              <span class="snap-tag">📍 Sillas de comedor</span>
             </div>
-            <div class="snap-info">
+            <div class="ig-post-body">
               <div>
-                <h3>Silla sin limpiar vs. recién higienizada</h3>
-                <p>Mira la diferencia entre la silla izquierda y la derecha: limpia y casi seca al terminar.</p>
+                <h3>Diferencia que se ve al instante ✨</h3>
+                <p>Izquierda sucia vs. derecha recién limpia y desinfectada sin exceso de agua.</p>
               </div>
               <a
-                href="https://wa.me/34642480593?text=Hola%2C%20quiero%20pedir%20precio%20para%20limpiar%20sillas%20tapizadas%20en%20Valencia."
-                class="snap-cta"
+                href="https://wa.me/34642480593?text=Hola%21%20Quiero%20pedir%20presupuesto%20para%20limpiar%20sillas%20tapizadas%20en%20Valencia."
+                class="ig-post-btn"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <span>Pedir precio sillas</span>
-                <span>WhatsApp →</span>
+                <span>¡Pedir pack sillas!</span>
+                <span>WhatsApp ➔</span>
               </a>
             </div>
           </article>
@@ -1728,449 +1749,313 @@
       </div>
     </section>
 
-    <!-- 5. QUÉ LIMPIAMOS (TARJETAS VISUALES COMPACTAS CLICABLES) -->
-    <section id="servicios" class="sec-pad" aria-labelledby="servicios-title">
+    <!-- 4. SECCIÓN NAVY ESTILO POST 2 ("DEJA TODO LIMPIO, BRILLANTE Y CON UN AROMA INCREÍBLE ✨") -->
+    <section id="servicios" class="ig-services-section" aria-labelledby="servicios-title">
       <div class="container">
-        <div class="sec-header-row">
-          <div>
-            <span class="sec-kicker">Especialistas a domicilio</span>
-            <h2 class="sec-title" id="servicios-title">
-              ¿Qué necesitas <span class="serif-accent">dejar como nuevo?</span>
-            </h2>
+        <!-- Sello Navy + Verde Lima exacto a la Foto 2 -->
+        <div class="ig-dark-badge-box">
+          <div class="top-line">✨ Deja tu sofá y tus muebles</div>
+          <div class="lime-script" id="servicios-title">limpios,</div>
+          <div class="bottom-line">
+            desinfectados y con un aroma <span>✨ INCREÍBLE ✨</span>
           </div>
         </div>
 
-        <div class="services-stack">
-          <!-- Tile 1 -->
+        <div class="ig-services-grid">
+          <!-- Servicio 1 -->
           <a
-            href="https://wa.me/34642480593?text=Hola%2C%20quiero%20presupuesto%20para%20limpiar%20sof%C3%A1%20o%20colch%C3%B3n%20en%20casa.%20Os%20mando%20fotos%3A"
-            class="srv-tile"
+            href="https://wa.me/34642480593?text=Hola%21%20Quiero%20agendar%20limpieza%20de%20sof%C3%A1%2C%20colch%C3%B3n%20o%20alfombra%20en%20Valencia.%20Os%20mando%20foto%3A"
+            class="ig-service-card"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <div class="srv-emoji" aria-hidden="true">🛋️</div>
-            <div class="srv-content">
-              <h3>Sofás, Chaise Longue y Colchones</h3>
-              <p>Quitamos manchas de comida, sudor, ácaros y pis u olor de mascotas en tu salón.</p>
-              <div class="srv-tags">
-                <span class="srv-mini-tag">Sofás 2-5 plazas</span>
-                <span class="srv-mini-tag">Colchones</span>
-                <span class="srv-mini-tag">Sillones</span>
-              </div>
+            <div class="ig-srv-orb" aria-hidden="true">🛋️</div>
+            <div class="ig-srv-info">
+              <h3>Sofás, Colchones y Alfombras</h3>
+              <p>Eliminamos manchas, ácaros y pis u olor de mascotas en tu propio salón.</p>
             </div>
-            <div class="srv-arrow" aria-hidden="true">→</div>
+            <div class="ig-srv-go" aria-hidden="true">➔</div>
           </a>
 
-          <!-- Tile 2 -->
+          <!-- Servicio 2 -->
           <a
-            href="https://wa.me/34642480593?text=Hola%2C%20quiero%20presupuesto%20para%20sillas%2C%20alfombras%20o%20tapicer%C3%ADa%20de%20oficina%20en%20Valencia."
-            class="srv-tile"
+            href="https://wa.me/34642480593?text=Hola%21%20Quiero%20presupuesto%20para%20sillas%20de%20comedor%20o%20tapicer%C3%ADa%20de%20oficina%20en%20Valencia."
+            class="ig-service-card"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <div class="srv-emoji" aria-hidden="true">🪑</div>
-            <div class="srv-content">
-              <h3>Sillas, Alfombras y Oficinas</h3>
-              <p>Packs para sillas de comedor, moquetas, clínicas, restaurantes y salas de espera.</p>
-              <div class="srv-tags">
-                <span class="srv-mini-tag">Sillas comedor</span>
-                <span class="srv-mini-tag">Alfombras</span>
-                <span class="srv-mini-tag">Negocios</span>
-              </div>
+            <div class="ig-srv-orb" aria-hidden="true">🪑</div>
+            <div class="ig-srv-info">
+              <h3>Sillas, Locales y Oficinas</h3>
+              <p>Packs con descuento para sillas tapizadas, clínicas, restaurantes y negocios.</p>
             </div>
-            <div class="srv-arrow" aria-hidden="true">→</div>
+            <div class="ig-srv-go" aria-hidden="true">➔</div>
           </a>
 
-          <!-- Tile 3 -->
+          <!-- Servicio 3 -->
           <a
-            href="https://wa.me/34642480593?text=Hola%2C%20me%20interesa%20la%20limpieza%20de%20tapicer%C3%ADa%20de%20coche%2C%20caravana%20o%20yate%20en%20Valencia."
-            class="srv-tile"
+            href="https://wa.me/34642480593?text=Hola%21%20Quiero%20presupuesto%20para%20tapicer%C3%ADa%20de%20coche%2C%20caravana%20o%20yate%20en%20Valencia."
+            class="ig-service-card"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <div class="srv-emoji" aria-hidden="true">⛵</div>
-            <div class="srv-content">
+            <div class="ig-srv-orb" aria-hidden="true">⛵</div>
+            <div class="ig-srv-info">
               <h3>Coches, Caravanas y Yates</h3>
-              <p>Asientos textiles o de piel e interiores náuticos impecables y libres de humedad.</p>
-              <div class="srv-tags">
-                <span class="srv-mini-tag">Asientos coche</span>
-                <span class="srv-mini-tag">Autocaravanas</span>
-                <span class="srv-mini-tag">Náutica</span>
-              </div>
+              <p>Asientos de tela o piel e interiores náuticos impecables como el primer día.</p>
             </div>
-            <div class="srv-arrow" aria-hidden="true">→</div>
+            <div class="ig-srv-go" aria-hidden="true">➔</div>
           </a>
         </div>
-      </div>
-    </section>
 
-    <!-- 6. CÓMO FUNCIONA EN 3 PASOS CORTOS -->
-    <section class="sec-pad steps-strip" aria-labelledby="pasos-title">
-      <div class="container">
-        <div class="sec-header-row">
+        <!-- Maquinaria Profesional Real -->
+        <div class="ig-machine-highlight">
+          <div class="ig-machine-box">
+            <img
+              src="assets/006_3.png"
+              alt="Máquina profesional de inyección y extracción"
+              loading="lazy"
+            />
+          </div>
           <div>
-            <span class="sec-kicker">Sin formularios ni esperas</span>
-            <h2 class="sec-title" id="pasos-title">
-              Así de fácil <span class="serif-accent">trabajamos</span>
-            </h2>
-          </div>
-        </div>
-
-        <div class="steps-row">
-          <div class="step-pill-card">
-            <div class="step-number">1</div>
-            <div class="step-text">
-              <strong>Mándanos 1 foto por WhatsApp</strong>
-              <span>Al +34 642 480 593 indicando tu zona en Valencia.</span>
-            </div>
-          </div>
-
-          <div class="step-pill-card">
-            <div class="step-number">2</div>
-            <div class="step-text">
-              <strong>Precio cerrado en 5 minutos</strong>
-              <span>Sin sorpresas al llegar a casa y con -15% si es tu 1ª vez.</span>
-            </div>
-          </div>
-
-          <div class="step-pill-card">
-            <div class="step-number">3</div>
-            <div class="step-text">
-              <strong>Vamos y lo dejamos impecable</strong>
-              <span>Puntuales, cuidadosos con tu suelo y todo limpio al acabar.</span>
-            </div>
+            <strong style="font-size: 0.92rem; text-transform: uppercase; color: var(--ig-yellow); display: block;">
+              ⚡ Maquinaria de Inyección-Extracción · 0€ Sorpresa
+            </strong>
+            <p style="font-size: 0.8rem; color: #E2F1FF; margin-top: 0.15rem;">
+              Mandas 1 foto por WhatsApp, te damos <strong>precio cerrado en 5 minutos</strong> y extraemos el 90% de la humedad para que seque rápido en casa.
+            </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 7. RESEÑAS VERIFICADAS DE GOOGLE (CARRUSEL HORIZONTAL EN MÓVIL) -->
-    <section id="opiniones" class="sec-pad" aria-labelledby="opiniones-title">
+    <!-- 5. RESEÑAS VERIFICADAS DE GOOGLE -->
+    <section id="opiniones" class="ig-section" aria-labelledby="opiniones-title">
       <div class="container">
-        <div class="sec-header-row">
-          <div>
-            <span class="sec-kicker">Opiniones reales en Valencia</span>
-            <h2 class="sec-title" id="opiniones-title">
-              Lo que dicen en <span class="serif-accent">Google Reviews</span>
-            </h2>
-          </div>
-          <span class="swipe-indicator">Desliza reseñas →</span>
+        <div class="ig-sec-header">
+          <span class="ig-pill-kicker">★★★★★ 5.0 en Google Reviews</span>
+          <h2 class="ig-sec-title" id="opiniones-title">
+            Clientes Felices <span>en Valencia</span>
+          </h2>
+          <div class="ig-sec-script">Aleksandr y equipo · Puntualidad y orden garantizados</div>
         </div>
 
-        <div class="google-badge-bar">
-          <div class="g-left">
-            <div class="g-icon-box" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24">
-                <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
-                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/>
-                <path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/>
-                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/>
-              </svg>
-            </div>
-            <div>
-              <div style="font-weight: 800; font-size: 0.95rem;">Aleksandr y equipo · Valencia</div>
-              <div>
-                <span class="g-stars" aria-label="5 de 5 estrellas">★★★★★</span>
-                <strong style="font-size: 0.86rem;">5.0 / 5</strong>
-                <span style="font-size: 0.78rem; color: var(--text-muted);">· Verificado por Trustindex</span>
-              </div>
-            </div>
-          </div>
-          <a
-            href="https://maps.app.goo.gl/DXBi4efDQigNRE5PA"
-            class="btn btn-ghost"
-            target="_blank"
-            rel="noopener noreferrer"
-            style="padding: 0.5rem 0.85rem; font-size: 0.8rem; border-radius: 10px;"
-          >
-            Ver en Google Maps ↗
-          </a>
-        </div>
-
-        <div class="snap-carousel">
+        <div class="ig-feed-carousel">
           <!-- Reseña 1 -->
-          <article class="review-snap-card">
+          <article class="ig-review-card">
             <div>
-              <div class="rev-head">
-                <div class="rev-author">
-                  <div class="rev-avatar" aria-hidden="true">АП</div>
+              <div class="rev-top">
+                <div class="rev-user">
+                  <div class="rev-orb" aria-hidden="true">АП</div>
                   <div>
-                    <div class="rev-name">Арсентий Пономаренко</div>
-                    <div class="rev-check">✓ Cliente verificado en Google</div>
+                    <strong style="font-size: 0.88rem; display: block;">Арсентий Пономаренко</strong>
+                    <span style="font-size: 0.72rem; color: var(--ig-green-dark); font-weight: 800;">✓ Verificado en Google</span>
                   </div>
                 </div>
-                <span class="g-stars" aria-hidden="true">★★★★★</span>
+                <span class="rev-stars" aria-hidden="true">★★★★★</span>
               </div>
-              <p class="rev-body" style="margin-top: 0.7rem;">
-                “Mi perro lo había estropeado mucho y tenía un olor horrible. <strong>El olor desapareció y el sofá parece nuevo.</strong> En la casa quedó todo limpio y en orden, apenas hubo agua.”
+              <p class="rev-quote" style="margin-top: 0.65rem;">
+                “Mi perro lo había estropeado mucho y tenía un olor horrible. <strong>El olor desapareció y el sofá parece nuevo.</strong> En la casa quedó todo limpio y apenas hubo agua.”
               </p>
             </div>
-            <span class="rev-pill">🐾 Olor de mascota eliminado</span>
+            <span class="rev-badge">✅ Olor de mascota eliminado</span>
           </article>
 
           <!-- Reseña 2 -->
-          <article class="review-snap-card">
+          <article class="ig-review-card">
             <div>
-              <div class="rev-head">
-                <div class="rev-author">
-                  <div class="rev-avatar" aria-hidden="true">ИШ</div>
+              <div class="rev-top">
+                <div class="rev-user">
+                  <div class="rev-orb" aria-hidden="true">ИШ</div>
                   <div>
-                    <div class="rev-name">Игор Шовгеля</div>
-                    <div class="rev-check">✓ Cliente verificado en Google</div>
+                    <strong style="font-size: 0.88rem; display: block;">Игор Шовгеля</strong>
+                    <span style="font-size: 0.72rem; color: var(--ig-green-dark); font-weight: 800;">✓ Verificado en Google</span>
                   </div>
                 </div>
-                <span class="g-stars" aria-hidden="true">★★★★★</span>
+                <span class="rev-stars" aria-hidden="true">★★★★★</span>
               </div>
-              <p class="rev-body" style="margin-top: 0.7rem;">
-                “Muchísimas gracias a Aleksandr y a su equipo. Ya es la segunda vez que recurro a vosotros. <strong>La casa queda limpia y el sofá parece nuevo.</strong> Le habéis dado una segunda vida.”
+              <p class="rev-quote" style="margin-top: 0.65rem;">
+                “Muchísimas gracias a Aleksandr y a su equipo. Ya es la segunda vez que los llamo. <strong>La casa queda limpia y el sofá parece nuevo.</strong> Le dieron una segunda vida.”
               </p>
             </div>
-            <span class="rev-pill">✨ Repite por 2ª vez</span>
+            <span class="rev-badge">✅ Casa limpia y sofá nuevo</span>
           </article>
 
           <!-- Reseña 3 -->
-          <article class="review-snap-card">
+          <article class="ig-review-card">
             <div>
-              <div class="rev-head">
-                <div class="rev-author">
-                  <div class="rev-avatar" aria-hidden="true">NV</div>
+              <div class="rev-top">
+                <div class="rev-user">
+                  <div class="rev-orb" aria-hidden="true">NV</div>
                   <div>
-                    <div class="rev-name">Nunzia Vino</div>
-                    <div class="rev-check">✓ Cliente verificada en Google</div>
+                    <strong style="font-size: 0.88rem; display: block;">Nunzia Vino</strong>
+                    <span style="font-size: 0.72rem; color: var(--ig-green-dark); font-weight: 800;">✓ Verificada en Google</span>
                   </div>
                 </div>
-                <span class="g-stars" aria-hidden="true">★★★★★</span>
+                <span class="rev-stars" aria-hidden="true">★★★★★</span>
               </div>
-              <p class="rev-body" style="margin-top: 0.7rem;">
-                “Súper eficientes. Contacté con ellos por un imprevisto, <strong>me contestaron con rapidez y pronto me dieron una cita.</strong> ¡Precio correcto y óptimo servicio!”
+              <p class="rev-quote" style="margin-top: 0.65rem;">
+                “Súper eficientes. Contacté por un imprevisto, <strong>me contestaron con rapidez y pronto me dieron cita.</strong> ¡Precio correcto y óptimo servicio!”
               </p>
             </div>
-            <span class="rev-pill">⚡ Cita rápida y puntual</span>
+            <span class="rev-badge">✅ Cita rápida y precio justo</span>
           </article>
 
           <!-- Reseña 4 -->
-          <article class="review-snap-card">
+          <article class="ig-review-card">
             <div>
-              <div class="rev-head">
-                <div class="rev-author">
-                  <div class="rev-avatar" aria-hidden="true">CL</div>
+              <div class="rev-top">
+                <div class="rev-user">
+                  <div class="rev-orb" aria-hidden="true">CL</div>
                   <div>
-                    <div class="rev-name">Coral Lavara Rodriguez</div>
-                    <div class="rev-check">✓ Cliente verificada en Google</div>
+                    <strong style="font-size: 0.88rem; display: block;">Coral Lavara Rodriguez</strong>
+                    <span style="font-size: 0.72rem; color: var(--ig-green-dark); font-weight: 800;">✓ Verificada en Google</span>
                   </div>
                 </div>
-                <span class="g-stars" aria-hidden="true">★★★★★</span>
+                <span class="rev-stars" aria-hidden="true">★★★★★</span>
               </div>
-              <p class="rev-body" style="margin-top: 0.7rem;">
-                “Muy buen servicio, <strong>mi sofá quedó impecable y como nuevo.</strong> Trato muy amable y cuidadoso en casa. ¡Gracias!”
+              <p class="rev-quote" style="margin-top: 0.65rem;">
+                “Muy buen servicio, <strong>mi sofá quedó impecable y como nuevo.</strong> ¡Muchas gracias!”
               </p>
             </div>
-            <span class="rev-pill">🛋️ Sofá como nuevo</span>
+            <span class="rev-badge">✅ Resultado impecable</span>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 8. DUDAS FRECUENTES EN ACORDEÓN (COMPACTO Y HUMANO) -->
-    <section id="faq" class="sec-pad" aria-labelledby="faq-title" style="padding-top: 0.5rem;">
+    <!-- 6. PREGUNTAS RÁPIDAS + CONTACTO ESTILO BANNER INSTAGRAM -->
+    <section id="contacto" class="ig-section" style="padding-top: 0.5rem;" aria-labelledby="contacto-title">
       <div class="container">
-        <div class="sec-header-row">
-          <div>
-            <span class="sec-kicker">Respuestas claras</span>
-            <h2 class="sec-title" id="faq-title">
-              Preguntas <span class="serif-accent">habituales</span>
-            </h2>
-          </div>
-        </div>
-
-        <div class="faq-list">
-          <details class="faq-item">
+        <div class="ig-faq-stack">
+          <details class="ig-faq-item">
             <summary>
-              <span>¿El precio que me dais por WhatsApp es definitivo?</span>
-              <span class="faq-plus" aria-hidden="true">+</span>
+              <span>¿El precio por foto de WhatsApp es cerrado?</span>
+              <span class="ig-faq-icon">+</span>
             </summary>
-            <div class="faq-answer">
-              <strong>Sí, 100% cerrado.</strong> Viendo la foto de tu sofá o colchón te damos el importe exacto con desplazamiento incluido en Valencia. No cobramos suplementos sorpresa al llegar a tu casa.
+            <div class="ig-faq-ans">
+              <strong>Sí, 100% definitivo.</strong> Viendo la foto de tu sofá o alfombra te damos el precio exacto con desplazamiento incluido en Valencia. Sin sorpresas al llegar.
             </div>
           </details>
 
-          <details class="faq-item">
+          <details class="ig-faq-item">
             <summary>
               <span>¿Cuánto tarda en secarse el sofá?</span>
-              <span class="faq-plus" aria-hidden="true">+</span>
+              <span class="ig-faq-icon">+</span>
             </summary>
-            <div class="faq-answer">
-              Entre <strong>2 y 4 horas</strong> de media según la ventilación de tu salón. Nuestra máquina de inyección-extracción aspira al momento el 90% del agua junto con la suciedad, dejando la tela solo ligeramente fresca.
+            <div class="ig-faq-ans">
+              Entre <strong>2 y 4 horas</strong>. Nuestra máquina profesional aspira al instante el 90% de la humedad junto con la suciedad.
             </div>
           </details>
 
-          <details class="faq-item">
+          <details class="ig-faq-item">
             <summary>
               <span>¿Tengo que mover el sofá o cubrir el suelo?</span>
-              <span class="faq-plus" aria-hidden="true">+</span>
+              <span class="ig-faq-icon">+</span>
             </summary>
-            <div class="faq-answer">
-              <strong>No tienes que hacer nada.</strong> Llevamos mantas impermeables para proteger tu parquet o suelo (como ves en nuestras fotos reales), limpiamos el sofá en su sitio y dejamos tu salón recogido al terminar.
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary>
-              <span>¿Se quita de verdad el olor a perro, gato o pis?</span>
-              <span class="faq-plus" aria-hidden="true">+</span>
-            </summary>
-            <div class="faq-answer">
-              <strong>Sí, de raíz.</strong> Aplicamos neutralizadores enzimáticos específicos que destruyen las bacterias que causan el mal olor dentro de la espuma, no solo perfumamos por encima. Además son 100% inocuos para mascotas y bebés.
+            <div class="ig-faq-ans">
+              <strong>Nosotros nos ocupamos de todo.</strong> Colocamos manta impermeable bajo el sofá y dejamos tu salón limpio y ordenado al terminar.
             </div>
           </details>
         </div>
-      </div>
-    </section>
 
-    <!-- 9. UBICACIÓN (GOOGLE MAPS) Y CONTACTO EN VALENCIA -->
-    <section id="ubicacion" class="sec-pad" aria-labelledby="ubicacion-title">
-      <div class="container">
-        <div class="sec-header-row">
+        <!-- Banner final estilo faldón de Instagram -->
+        <div class="ig-contact-box">
           <div>
-            <span class="sec-kicker">Cobertura a domicilio</span>
-            <h2 class="sec-title" id="ubicacion-title">
-              Nos movemos por toda <span class="serif-accent">Valencia</span>
+            <span class="yellow-tag-tilted" style="display: inline-block; margin-bottom: 0.55rem;">
+              ¡PIDE EL TUYO HOY!
+            </span>
+            <h2 id="contacto-title" style="font-size: clamp(1.35rem, 5vw, 1.9rem); font-weight: 900; text-transform: uppercase; line-height: 1.15;">
+              Vamos a tu casa en <span style="color: var(--ig-cyan);">Valencia y alrededores</span>
             </h2>
-          </div>
-        </div>
-
-        <div class="loc-grid">
-          <div class="loc-card">
-            <div>
-              <div style="font-size: 0.84rem; font-weight: 700; color: var(--text-muted); margin-bottom: 0.25rem;">
-                WhatsApp y Teléfono directo
-              </div>
-              <a
-                href="https://wa.me/34642480593?text=Hola%2C%20quiero%20pedir%20presupuesto%20para%20limpiar%20mi%20sof%C3%A1%20en%20Valencia."
-                target="_blank"
-                rel="noopener noreferrer"
-                style="font-size: 1.45rem; font-weight: 800; color: var(--whatsapp); display: inline-block; margin-bottom: 0.75rem;"
-              >
-                +34 642 480 593
-              </a>
-
-              <p style="font-size: 0.88rem; color: var(--text-body);">
-                Desplazamiento a domicilio en Valencia capital, Xirivella y toda el área metropolitana:
-              </p>
-
-              <div class="city-pills">
-                <span class="city-pill">Valencia Capital</span>
-                <span class="city-pill">Xirivella</span>
-                <span class="city-pill">Mislata</span>
-                <span class="city-pill">Torrent</span>
-                <span class="city-pill">Paterna</span>
-                <span class="city-pill">Alboraya</span>
-                <span class="city-pill">Aldaia</span>
-                <span class="city-pill">Burjassot</span>
-              </div>
+            <div class="script-font" style="font-size: 1.35rem; color: var(--ig-lime); margin: 0.2rem 0 0.75rem;">
+              Mándanos 1 foto y recibe precio en 5 minutos
             </div>
 
             <a
-              href="https://wa.me/34642480593?text=Hola%2C%20estoy%20en%20Valencia%20y%20quiero%20reservar%20limpieza%20a%20domicilio.%20Os%20mando%20foto%3A"
-              class="btn btn-wa btn-wa-full"
+              href="https://wa.me/34642480593?text=Hola%21%20Quiero%20agendar%20una%20limpieza%20a%20domicilio%20en%20Valencia.%20Os%20mando%20foto%3A"
+              class="phone-white-pill"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Hablar por WhatsApp ahora
+              <span>💬</span>
+              <span>+34 642 480 593</span>
             </a>
+
+            <div class="zone-chips">
+              <span class="zone-chip">📍 Valencia Capital</span>
+              <span class="zone-chip">📍 Xirivella</span>
+              <span class="zone-chip">📍 Mislata</span>
+              <span class="zone-chip">📍 Torrent</span>
+              <span class="zone-chip">📍 Paterna</span>
+              <span class="zone-chip">📍 Alboraya</span>
+            </div>
           </div>
 
-          <div class="map-box">
+          <div class="map-frame-wrap">
             <iframe
-              class="map-iframe"
-              title="Mapa oficial de cobertura en Valencia"
+              title="Ubicación en Google Maps Valencia"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3080.320498705353!2d-0.3705368!3d39.4623722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd604924c803f773%3A0xc3f6089f28a49c90!2sPluma%20Dorada%20Cleaning%20Services!5e0!3m2!1ses!2ses!4v1741130000000!5m2!1ses!2ses"
               allowfullscreen=""
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
             ></iframe>
-            <div class="map-foot">
-              <strong>📍 Ficha Google Maps · Valencia</strong>
-              <a
-                href="https://maps.app.goo.gl/DXBi4efDQigNRE5PA"
-                target="_blank"
-                rel="noopener noreferrer"
-                style="color: var(--brand-blue); font-weight: 800;"
-              >
-                Abrir en Maps →
-              </a>
-            </div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- FOOTER CON LOGO ORIGINAL BLANCO -->
-  <footer class="site-footer">
+  <!-- FOOTER -->
+  <footer class="ig-footer">
     <div class="container">
-      <div class="footer-top">
-        <div>
-          <img
-            src="assets/logo01.png"
-            alt="Limpieza Total Muebles"
-            class="footer-logo"
-            width="180"
-            height="68"
-          />
-          <p style="margin-top: 0.4rem; max-width: 42ch;">
-            Limpieza y desinfección a domicilio de sofás, colchones y tapicería en Valencia y alrededores.
-          </p>
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 0.3rem;">
-          <a href="https://wa.me/34642480593" target="_blank" rel="noopener noreferrer" style="color: #4ADE80; font-weight: 800; font-size: 1.05rem;">
-            WhatsApp: +34 642 480 593
-          </a>
-          <a href="https://limpiezatotalmuebles.es/" target="_blank" rel="noopener noreferrer" style="color: #94A3B8;">
-            limpiezatotalmuebles.es
-          </a>
-        </div>
+      <img
+        src="assets/logo01.png"
+        alt="Limpieza Total Muebles"
+        class="ig-footer-logo"
+        width="170"
+        height="64"
+      />
+      <div class="script-font" style="color: var(--ig-cyan); font-size: 1.15rem; margin-bottom: 0.4rem;">
+        Limpieza que se ve, limpieza que se siente ✨
       </div>
-
-      <div class="footer-bottom">
-        <span>© Limpieza Total Muebles · Valencia.</span>
-        <div style="display: flex; align-items: center; gap: 0.85rem; flex-wrap: wrap;">
-          <a href="https://limpiezatotalmuebles.es/cookie-policy-eu" target="_blank" rel="noopener noreferrer" style="color: #7DD3FC;">
-            Privacidad y Cookies
-          </a>
-          <button type="button" class="cookie-trigger" id="reopenCookiesBtn">
-            🍪 Configurar Cookies
-          </button>
-        </div>
-      </div>
+      <p style="margin-bottom: 0.65rem;">
+        © Limpieza Total Muebles · Valencia · <a href="https://limpiezatotalmuebles.es/" target="_blank" rel="noopener noreferrer" style="color: #FFFFFF; text-decoration: underline;">limpiezatotalmuebles.es</a>
+      </p>
+      <button
+        type="button"
+        id="reopenCookiesBtn"
+        style="background: rgba(255,255,255,0.1); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.25); padding: 0.35rem 0.8rem; border-radius: 999px; font-family: inherit; font-size: 0.75rem; font-weight: 700; cursor: pointer;"
+      >
+        🍪 Configurar Cookies
+      </button>
     </div>
   </footer>
 
-  <!-- BARRA FIJA INFERIOR MOBILE-FIRST -->
-  <div class="sticky-bottom-bar">
-    <div class="sticky-inner">
-      <a
-        href="tel:+34642480593"
-        class="call-square-btn"
-        aria-label="Llamar por teléfono al +34 642 480 593"
-      >
-        📞
-      </a>
-      <a
-        href="https://wa.me/34642480593?text=Hola%2C%20os%20mando%20una%20foto%20de%20mi%20sof%C3%A1%20para%20calcular%20el%20precio%20en%20Valencia%3A"
-        class="btn btn-wa"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <svg class="wa-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2Z"/>
-        </svg>
-        Mandar foto · Precio en 5 min
-      </a>
-    </div>
+  <!-- BARRA FIJA INFERIOR IDÉNTICA AL FALDÓN DEL POST 3 ("¡AGENDA TU LIMPIEZA HOY! + PÍLDORA BLANCA CON NÚMERO") -->
+  <div class="ig-sticky-bottom">
+    <a
+      href="https://wa.me/34642480593?text=Hola%21%20Quiero%20agendar%20mi%20limpieza%20en%20Valencia.%20Os%20mando%20foto%20del%20sof%C3%A1%3A"
+      class="ig-sticky-pill"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <div class="ig-sticky-left">
+        <div class="ig-sticky-wa" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2Z"/>
+          </svg>
+        </div>
+        <div class="ig-sticky-text">
+          <strong>¡Agenda tu</strong>
+          <span>limpieza hoy!</span>
+        </div>
+      </div>
+      <div class="ig-sticky-number">642 480 593</div>
+    </a>
   </div>
 
-  <!-- BANNER DE COOKIES (RGPD / LSSI) -->
+  <!-- BANNER DE COOKIES -->
   <div
     class="cookie-overlay"
     id="cookieModal"
@@ -2179,36 +2064,22 @@
     aria-labelledby="cookieTitle"
     hidden
   >
-    <div class="cookie-sheet">
-      <h2 id="cookieTitle">🍪 Privacidad y uso de cookies</h2>
-      <p>
-        Usamos cookies técnicas necesarias y, si aceptas, cookies de análisis y Google Maps para mostrarte nuestra zona de servicio en Valencia.
+    <div class="cookie-card">
+      <h2 id="cookieTitle" style="font-size: 1rem; font-weight: 900; text-transform: uppercase;">
+        🍪 Privacidad y Cookies
+      </h2>
+      <p style="font-size: 0.82rem; color: var(--text-body); margin-top: 0.3rem;">
+        Usamos cookies técnicas necesarias y, con tu permiso, analíticas y Google Maps para ofrecerte el mejor servicio en Valencia.
       </p>
-
-      <div class="cookie-config" id="cookieSettingsPanel">
-        <div class="cookie-opt">
-          <label for="chkNecessary"><strong>Técnicas necesarias</strong> (Siempre activas)</label>
-          <input type="checkbox" id="chkNecessary" checked disabled />
-        </div>
-        <div class="cookie-opt">
-          <label for="chkAnalytics"><strong>Medición y análisis</strong></label>
-          <input type="checkbox" id="chkAnalytics" />
-        </div>
-        <div class="cookie-opt">
-          <label for="chkExternal"><strong>Mapa Google Maps</strong></label>
-          <input type="checkbox" id="chkExternal" checked />
-        </div>
-      </div>
-
-      <div class="cookie-actions">
-        <button type="button" class="btn btn-wa" id="btnAcceptAllCookies">
-          Aceptar cookies
+      <div class="cookie-btns">
+        <button type="button" class="btn-cookie-accept" id="btnAcceptAllCookies">
+          ✓ Aceptar cookies
         </button>
-        <button type="button" class="btn btn-ghost" id="btnNecessaryCookies">
+        <button type="button" class="btn-cookie-sec" id="btnNecessaryCookies">
           Solo necesarias
         </button>
-        <button type="button" class="btn btn-ghost" id="btnToggleConfigCookies">
-          Configurar
+        <button type="button" class="btn-cookie-sec" id="btnConfigCookies">
+          Guardar selección
         </button>
       </div>
     </div>
@@ -2218,14 +2089,13 @@
     (function () {
       "use strict";
 
-      /* 1. COMPARADOR INTERACTIVO ANTES / DESPUÉS */
+      /* 1. SLIDER INTERACTIVO ANTES / DESPUÉS */
       const baSlider = document.getElementById("baSlider");
       const baRange = document.getElementById("baRange");
       const baImgBefore = document.getElementById("baImgBefore");
       const baImgAfter = document.getElementById("baImgAfter");
-      const baCaptionText = document.getElementById("baCaptionText");
-      const quickBtns = document.querySelectorAll("[data-ba-set]");
-      const tabBtns = document.querySelectorAll(".comp-tab");
+      const baHeadlineText = document.getElementById("baHeadlineText");
+      const switchBtns = document.querySelectorAll(".comp-switch-btn");
       let isDragging = false;
 
       function setPos(pct) {
@@ -2270,90 +2140,45 @@
         });
       }
 
-      quickBtns.forEach(function (btn) {
+      switchBtns.forEach(function (btn) {
         btn.addEventListener("click", function () {
-          setPos(btn.getAttribute("data-ba-set"));
-        });
-      });
-
-      tabBtns.forEach(function (tab) {
-        tab.addEventListener("click", function () {
-          tabBtns.forEach(function (t) { t.classList.remove("is-active"); });
-          tab.classList.add("is-active");
+          switchBtns.forEach(function (b) { b.classList.remove("is-active"); });
+          btn.classList.add("is-active");
           if (baImgBefore && baImgAfter) {
-            baImgBefore.src = tab.getAttribute("data-before");
-            baImgAfter.src = tab.getAttribute("data-after");
-            if (baCaptionText) {
-              baCaptionText.textContent = tab.getAttribute("data-caption") || "";
+            baImgBefore.src = btn.getAttribute("data-before");
+            baImgAfter.src = btn.getAttribute("data-after");
+            if (baHeadlineText) {
+              baHeadlineText.innerHTML = btn.getAttribute("data-headline");
             }
             setPos(50);
           }
         });
       });
 
-      /* 2. COOKIES (RGPD / LSSI) */
-      const STORAGE_KEY = "ltm_valencia_consent_v3";
+      /* 2. GESTIÓN DE COOKIES */
+      const STORAGE_KEY = "ltm_valencia_ig_consent_v1";
       const cookieModal = document.getElementById("cookieModal");
-      const settingsPanel = document.getElementById("cookieSettingsPanel");
-      const btnAcceptAll = document.getElementById("btnAcceptAllCookies");
-      const btnNecessary = document.getElementById("btnNecessaryCookies");
-      const btnToggleConfig = document.getElementById("btnToggleConfigCookies");
+      const btnAccept = document.getElementById("btnAcceptAllCookies");
+      const btnNec = document.getElementById("btnNecessaryCookies");
+      const btnCfg = document.getElementById("btnConfigCookies");
       const reopenBtn = document.getElementById("reopenCookiesBtn");
-      const chkAnalytics = document.getElementById("chkAnalytics");
-      const chkExternal = document.getElementById("chkExternal");
 
-      function getConsent() {
+      function saveConsent(mode) {
         try {
-          const raw = localStorage.getItem(STORAGE_KEY);
-          return raw ? JSON.parse(raw) : null;
-        } catch (_) {
-          return null;
-        }
-      }
-
-      function saveConsent(prefs) {
-        try {
-          localStorage.setItem(STORAGE_KEY, JSON.stringify({
-            necessary: true,
-            analytics: Boolean(prefs.analytics),
-            external: Boolean(prefs.external),
-            updatedAt: new Date().toISOString()
-          }));
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({ mode: mode, ts: Date.now() }));
         } catch (_) {}
         if (cookieModal) cookieModal.setAttribute("hidden", "");
       }
 
-      if (!getConsent() && cookieModal) {
-        cookieModal.removeAttribute("hidden");
-      }
+      try {
+        if (!localStorage.getItem(STORAGE_KEY) && cookieModal) {
+          cookieModal.removeAttribute("hidden");
+        }
+      } catch (_) {}
 
-      if (btnAcceptAll) {
-        btnAcceptAll.addEventListener("click", function () {
-          saveConsent({ analytics: true, external: true });
-        });
-      }
-
-      if (btnNecessary) {
-        btnNecessary.addEventListener("click", function () {
-          saveConsent({ analytics: false, external: false });
-        });
-      }
-
-      if (btnToggleConfig && settingsPanel) {
-        btnToggleConfig.addEventListener("click", function () {
-          const isOpen = settingsPanel.classList.toggle("is-open");
-          if (isOpen) {
-            btnToggleConfig.textContent = "Guardar selección";
-          } else {
-            saveConsent({
-              analytics: chkAnalytics ? chkAnalytics.checked : false,
-              external: chkExternal ? chkExternal.checked : false
-            });
-            btnToggleConfig.textContent = "Configurar";
-          }
-        });
-      }
-
+      if (btnAccept) btnAccept.addEventListener("click", function () { saveConsent("all"); });
+      if (btnNec) btnNec.addEventListener("click", function () { saveConsent("necessary"); });
+      if (btnCfg) btnCfg.addEventListener("click", function () { saveConsent("custom"); });
       if (reopenBtn && cookieModal) {
         reopenBtn.addEventListener("click", function () {
           cookieModal.removeAttribute("hidden");
