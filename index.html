@@ -243,6 +243,398 @@
       }
     }
 
+    /* ==============================================================
+     * ULTRA-DYNAMIC MOBILE-FIRST ANIMATIONS & INTERACTIVE COMPONENTS
+     * ============================================================== */
+    @keyframes marqueeScroll {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+
+    @keyframes ambientBlob1 {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(25px, -18px, 0) scale(1.12); }
+    }
+
+    @keyframes ambientBlob2 {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(-22px, 20px, 0) scale(1.08); }
+    }
+
+    @keyframes rippleWave {
+      0% { transform: translate(-50%, -50%) scale(0); opacity: 0.55; }
+      100% { transform: translate(-50%, -50%) scale(3.4); opacity: 0; }
+    }
+
+    /* Fondos de luz ambiental animada en Hero */
+    .hero-section {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-ambient-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(55px);
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.35;
+    }
+
+    .hero-ambient-orb-1 {
+      width: 280px;
+      height: 280px;
+      top: -60px;
+      right: -60px;
+      background: radial-gradient(circle, var(--gold) 0%, transparent 70%);
+      animation: ambientBlob1 9s ease-in-out infinite;
+    }
+
+    .hero-ambient-orb-2 {
+      width: 320px;
+      height: 320px;
+      bottom: -90px;
+      left: -80px;
+      background: radial-gradient(circle, #38BDF8 0%, transparent 70%);
+      animation: ambientBlob2 11s ease-in-out infinite;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Palabra dinámica rotativa en el título Hero */
+    .dynamic-word-wrap {
+      display: inline-block;
+      color: #FDE68A;
+      border-bottom: 2px solid var(--gold);
+      padding-bottom: 2px;
+      transition: opacity 0.32s ease, transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .dynamic-word-wrap.is-switching {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+
+    /* Navegación móvil rápida horizontal (Quick Nav Strip) */
+    .mobile-quick-nav {
+      background-color: var(--primary-dark);
+      border-bottom: 1px solid rgba(200, 162, 74, 0.3);
+      padding: 0.45rem 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .mobile-quick-nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    .mobile-quick-nav-inner {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0 1rem;
+      width: max-content;
+    }
+
+    .quick-nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      min-height: 36px;
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-on-dark-muted);
+      background-color: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .quick-nav-pill.is-active,
+    .quick-nav-pill:active {
+      background-color: var(--gold);
+      color: #FFFFFF;
+      border-color: #FDE68A;
+      transform: scale(0.97);
+    }
+
+    @media (min-width: 1024px) {
+      .mobile-quick-nav {
+        display: none;
+      }
+    }
+
+    /* Marquee Ticker Infinito de Zonas de Valencia y Ventajas */
+    .marquee-strip {
+      background-color: var(--primary-dark);
+      color: #FFFFFF;
+      border-bottom: 1.5px solid var(--gold-border);
+      padding: 0.65rem 0;
+      overflow: hidden;
+      position: relative;
+      user-select: none;
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 28s linear infinite;
+      will-change: transform;
+    }
+
+    .marquee-strip:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    .marquee-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0 1.35rem;
+      font-size: 0.84rem;
+      font-weight: 700;
+      white-space: nowrap;
+      color: var(--text-on-dark-muted);
+    }
+
+    .marquee-item strong {
+      color: #FDE68A;
+    }
+
+    .marquee-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--gold);
+      display: inline-block;
+    }
+
+    /* Slider interactivo continuo en la Calculadora de Regalo */
+    .calc-live-slider-box {
+      margin: 0.6rem 0 0.35rem;
+    }
+
+    .calc-live-range {
+      width: 100%;
+      accent-color: var(--gold);
+      height: 8px;
+      cursor: pointer;
+    }
+
+    .calc-scale-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-top: 0.25rem;
+    }
+
+    /* Filtros interactivos del Catálogo */
+    .catalog-filters {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+    }
+
+    .filter-chip {
+      min-height: 42px;
+      padding: 0.45rem 1rem;
+      border-radius: 999px;
+      border: 1.5px solid var(--border-light);
+      background-color: var(--bg-surface);
+      color: var(--text-muted);
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .filter-chip.is-active {
+      background-color: var(--primary);
+      color: #FFFFFF;
+      border-color: var(--primary);
+      box-shadow: 0 6px 16px rgba(27, 107, 122, 0.24);
+      transform: translateY(-1px);
+    }
+
+    .service-card.is-filtered-out {
+      display: none;
+    }
+
+    /* Timeline interactiva de 4 pasos con línea animada */
+    .timeline-section {
+      background-color: var(--bg-page);
+      padding: 2.75rem 0;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.9rem;
+      position: relative;
+    }
+
+    .timeline-step-card {
+      background-color: var(--bg-surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.15rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.95rem;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .timeline-step-card.is-active-step,
+    .timeline-step-card:hover {
+      border-color: var(--gold-border);
+      background-color: var(--gold-subtle);
+      transform: translateX(4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .timeline-num-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background-color: var(--primary-subtle);
+      color: var(--primary);
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 1.5px solid var(--border-light);
+      transition: all 0.25s ease;
+    }
+
+    .timeline-step-card.is-active-step .timeline-num-badge {
+      background-color: var(--primary);
+      color: #FFFFFF;
+      border-color: var(--gold);
+      transform: scale(1.08);
+    }
+
+    .timeline-step-body h3 {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 0.2rem;
+    }
+
+    .timeline-step-body p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    @media (min-width: 900px) {
+      .timeline-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+      .timeline-step-card {
+        flex-direction: column;
+      }
+      .timeline-step-card.is-active-step,
+      .timeline-step-card:hover {
+        transform: translateY(-4px);
+      }
+    }
+
+    /* Ondas táctiles (Touch Ripple) en botones */
+    .touch-ripple {
+      position: absolute;
+      width: 80px;
+      height: 80px;
+      background-color: rgba(255, 255, 255, 0.42);
+      border-radius: 50%;
+      pointer-events: none;
+      animation: rippleWave 0.55s ease-out forwards;
+    }
+
+    /* Toast Flotante de Prueba Social / Estado en Vivo */
+    .live-activity-toast {
+      position: fixed;
+      bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+      left: 0.85rem;
+      z-index: 88;
+      background-color: rgba(17, 70, 82, 0.96);
+      color: #FFFFFF;
+      border: 1px solid var(--gold-border);
+      border-radius: 14px;
+      padding: 0.65rem 0.9rem;
+      box-shadow: 0 12px 28px rgba(17, 70, 82, 0.28);
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      max-width: calc(100vw - 1.7rem);
+      width: 330px;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      transform: translate3d(0, 130%, 0);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+    }
+
+    .live-activity-toast.is-shown {
+      transform: translate3d(0, 0, 0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .toast-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: #4ADE80;
+      box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.22);
+      flex-shrink: 0;
+    }
+
+    .toast-content {
+      flex: 1;
+      font-size: 0.78rem;
+      line-height: 1.35;
+    }
+
+    .toast-content strong {
+      display: block;
+      color: #FDE68A;
+      font-size: 0.8rem;
+    }
+
+    .toast-close {
+      background: none;
+      border: 0;
+      color: var(--text-on-dark-muted);
+      font-size: 1rem;
+      cursor: pointer;
+      padding: 0.2rem;
+      line-height: 1;
+    }
+
+    @media (min-width: 1024px) {
+      .live-activity-toast {
+        bottom: 1.25rem;
+        left: 1.25rem;
+      }
+    }
+
     /* TOUCH TARGETS >= 44x44px & BUTTONS */
     .btn {
       position: relative;
@@ -1512,11 +1904,26 @@
         </a>
       </div>
     </div>
+
+    <!-- Barra rápida horizontal Mobile-First (Thumb-Friendly) -->
+    <div class="mobile-quick-nav" aria-label="Accesos rápidos en móvil">
+      <div class="mobile-quick-nav-inner">
+        <a href="#regalos" class="quick-nav-pill">🎁 Regalos &gt;50€ / &gt;100€</a>
+        <a href="#servicios" class="quick-nav-pill">🛋️ Catálogo</a>
+        <a href="#pasos" class="quick-nav-pill">⚡ 4 Pasos</a>
+        <a href="#metodo" class="quick-nav-pill">★ 27 Reseñas</a>
+        <a href="#presupuesto" class="quick-nav-pill">📍 Valencia</a>
+      </div>
+    </div>
   </header>
 
   <main id="inicio">
     <!-- 2. HERO SECTION -->
     <section class="hero-section" aria-labelledby="hero-heading">
+      <!-- Esferas de luz ambiental animadas (60fps GPU) -->
+      <div class="hero-ambient-orb hero-ambient-orb-1" aria-hidden="true"></div>
+      <div class="hero-ambient-orb hero-ambient-orb-2" aria-hidden="true"></div>
+
       <div class="container hero-grid">
         <div class="reveal is-visible">
           <div class="eyebrow-badge">
@@ -1524,7 +1931,7 @@
           </div>
 
           <h1 class="hero-title" id="hero-heading">
-            Limpieza e higienización profunda de sofás, sillones y alfombras en tu propio hogar
+            Limpieza e higienización profunda de <span class="dynamic-word-wrap" id="dynamicHeroWord">sofás y chaise longue</span> en tu propio hogar
           </h1>
 
           <p class="hero-subtitle">
@@ -1661,6 +2068,23 @@
       </div>
     </section>
 
+    <!-- MARQUEE TICKER CONTINUO DE COBERTURA EN VALENCIA Y REGALOS -->
+    <div class="marquee-strip" aria-label="Zonas de servicio en Valencia y regalos por pedido">
+      <div class="marquee-track">
+        <div class="marquee-item"><span class="marquee-dot"></span> <strong>Pedidos &gt; 50 €:</strong> Limpieza + 2 sillas de regalo</div>
+        <div class="marquee-item"><span class="marquee-dot"></span> <strong>Pedidos &gt; 100 €:</strong> 1 sillón o 1 mini-alfombra de regalo</div>
+        <div class="marquee-item"><span class="marquee-dot"></span> Servicio a domicilio en <strong>Valencia Capital · Xirivella · Mislata · Torrent · Paterna · Alboraya</strong></div>
+        <div class="marquee-item"><span class="marquee-dot"></span> Horario todos los días de <strong>08:00 a 21:00 h</strong></div>
+        <div class="marquee-item"><span class="marquee-dot"></span> Maquinaria profesional alemana · <strong>Secado rápido en 2-4 horas</strong></div>
+        <!-- Duplicado para scroll infinito perfecto -->
+        <div class="marquee-item" aria-hidden="true"><span class="marquee-dot"></span> <strong>Pedidos &gt; 50 €:</strong> Limpieza + 2 sillas de regalo</div>
+        <div class="marquee-item" aria-hidden="true"><span class="marquee-dot"></span> <strong>Pedidos &gt; 100 €:</strong> 1 sillón o 1 mini-alfombra de regalo</div>
+        <div class="marquee-item" aria-hidden="true"><span class="marquee-dot"></span> Servicio a domicilio en <strong>Valencia Capital · Xirivella · Mislata · Torrent · Paterna · Alboraya</strong></div>
+        <div class="marquee-item" aria-hidden="true"><span class="marquee-dot"></span> Horario todos los días de <strong>08:00 a 21:00 h</strong></div>
+        <div class="marquee-item" aria-hidden="true"><span class="marquee-dot"></span> Maquinaria profesional alemana · <strong>Secado rápido en 2-4 horas</strong></div>
+      </div>
+    </div>
+
     <!-- 3. SECCIÓN VENTAJAS Y CALCULADORA INTERACTIVA DE REGALOS -->
     <section id="regalos" class="section-block section-block-alt" aria-labelledby="regalos-title">
       <div class="container">
@@ -1721,6 +2145,25 @@
               <button type="button" class="preset-btn" data-amount="150">150 €</button>
             </div>
 
+            <!-- Deslizador continuo en tiempo real -->
+            <div class="calc-live-slider-box">
+              <input
+                type="range"
+                id="calcLiveRange"
+                class="calc-live-range"
+                min="30"
+                max="160"
+                step="5"
+                value="80"
+                aria-label="Deslizar importe estimado en euros"
+              />
+              <div class="calc-scale-labels" aria-hidden="true">
+                <span>30 €</span>
+                <span>&gt;50 € (+2 sillas)</span>
+                <span>&gt;100 € (+1 sillón / alfombra)</span>
+              </div>
+            </div>
+
             <div class="calc-progress-wrap">
               <div class="calc-amount-row">
                 <span>Importe estimado seleccionado:</span>
@@ -1743,7 +2186,7 @@
       </div>
     </section>
 
-    <!-- 4. SERVICIOS / CATÁLOGO DE LIMPIEZA -->
+    <!-- 4. SERVICIOS / CATÁLOGO DE LIMPIEZA CON FILTROS DINÁMICOS -->
     <section id="servicios" class="section-block" aria-labelledby="servicios-title">
       <div class="container">
         <div class="section-header reveal">
@@ -1752,13 +2195,21 @@
             Especialistas en tapicería del hogar y empresas
           </h2>
           <p class="section-desc">
-            Trabajos reales documentados en domicilios de Valencia. Cuidamos cada fibra con extracción controlada sin empapar el relleno.
+            Trabajos reales documentados en domicilios de Valencia. Filtra o selecciona el tipo de pieza que deseas higienizar:
           </p>
+        </div>
+
+        <!-- Chips de filtrado dinámico instantáneo -->
+        <div class="catalog-filters reveal" role="tablist" aria-label="Filtrar servicios por categoría">
+          <button type="button" class="filter-chip is-active" data-filter="all">Todos los servicios</button>
+          <button type="button" class="filter-chip" data-filter="sofas">Sofás y Salón</button>
+          <button type="button" class="filter-chip" data-filter="sillones">Sillones y Alfombras</button>
+          <button type="button" class="filter-chip" data-filter="colchones">Colchones y Sillas</button>
         </div>
 
         <div class="catalog-grid">
           <!-- Servicio 1 -->
-          <article class="service-card reveal">
+          <article class="service-card reveal" data-category="sofas">
             <div class="service-photo">
               <img
                 src="assets/sofa-beige-comparativa.png"
@@ -1786,7 +2237,7 @@
           </article>
 
           <!-- Servicio 2 -->
-          <article class="service-card reveal">
+          <article class="service-card reveal" data-category="sillones">
             <div class="service-photo">
               <img
                 src="assets/sillon-antes-despues.png"
@@ -1807,14 +2258,14 @@
                   <li>✓ Pedido &gt; 100 € incluye 1 sillón o mini-alfombra gratis</li>
                 </ul>
               </div>
-              <a href="#presupuesto" class="btn btn-outline" data-select-service="Sillones y Alfombras">
+              <a href="#presupuesto" class="btn btn-outline" data-select-service="Sillones, Butacas y Alfombras">
                 Solicitar presupuesto sillón/alfombra
               </a>
             </div>
           </article>
 
           <!-- Servicio 3 -->
-          <article class="service-card reveal">
+          <article class="service-card reveal" data-category="colchones">
             <div class="service-photo">
               <img
                 src="assets/sillas-amarillas.png"
@@ -1838,6 +2289,55 @@
               <a href="#presupuesto" class="btn btn-outline" data-select-service="Colchones y Sillas">
                 Solicitar presupuesto colchón/sillas
               </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4B. TIMELINE INTERACTIVA DE 4 PASOS (Extraída de /links-entrada/) -->
+    <section id="pasos" class="timeline-section" aria-labelledby="pasos-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Proceso Transparente</span>
+          <h2 class="section-title" id="pasos-heading">
+            Tu mueble impecable en 4 pasos
+          </h2>
+          <p class="section-desc">
+            Toca cada paso para ver cómo trabajamos a domicilio en Valencia todos los días de 08:00 a 21:00 h.
+          </p>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="timeline-step-card is-active-step reveal" data-step-index="0">
+            <div class="timeline-num-badge">01</div>
+            <div class="timeline-step-body">
+              <h3>Envía foto por WhatsApp</h3>
+              <p>Fotografía el sofá, colchón, alfombra o vehículo y mándala al +34 642 480 593 sin llamadas ni esperas.</p>
+            </div>
+          </article>
+
+          <article class="timeline-step-card reveal" data-step-index="1">
+            <div class="timeline-num-badge">02</div>
+            <div class="timeline-step-body">
+              <h3>Presupuesto cerrado</h3>
+              <p>Te confirmamos el precio exacto según lo que vemos y tu regalo (&gt;50 € o &gt;100 €). Sin letra pequeña ni sorpresas.</p>
+            </div>
+          </article>
+
+          <article class="timeline-step-card reveal" data-step-index="2">
+            <div class="timeline-num-badge">03</div>
+            <div class="timeline-step-body">
+              <h3>Eliges día y hora</h3>
+              <p>Nos adaptamos a tu agenda de lunes a domingo (08:00 a 21:00 h) y llegamos puntuales con todo el equipo.</p>
+            </div>
+          </article>
+
+          <article class="timeline-step-card reveal" data-step-index="3">
+            <div class="timeline-num-badge">04</div>
+            <div class="timeline-step-body">
+              <h3>Resultado como nuevo</h3>
+              <p>Aplicamos maquinaria profesional alemana de inyección-extracción y productos ecológicos. Tu espacio queda limpio y recogido.</p>
             </div>
           </article>
         </div>
@@ -2179,6 +2679,16 @@
     </div>
   </div>
 
+  <!-- TOAST DINÁMICO DE ACTIVIDAD Y REGALOS EN VALENCIA -->
+  <div class="live-activity-toast" id="liveActivityToast" role="status" aria-live="polite">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <div class="toast-content" id="liveToastText">
+      <strong>📍 Servicio en Valencia hoy (08:00 - 21:00 h)</strong>
+      <span>Pedido &gt;50 € desbloquea 2 sillas de regalo</span>
+    </div>
+    <button type="button" class="toast-close" id="closeToastBtn" aria-label="Cerrar notificación">✕</button>
+  </div>
+
   <!-- COOKIE BANNER REAL GDPR (3 ACCIONES PARITARIAS: ACEPTAR TODAS, RECHAZAR TODAS, PERSONALIZAR) -->
   <div
     class="modal-backdrop"
@@ -2508,9 +3018,187 @@
         btn.addEventListener("click", function () {
           presetBtns.forEach(function (b) { b.classList.remove("is-selected"); });
           btn.classList.add("is-selected");
-          updateGiftCalculator(btn.getAttribute("data-amount"));
+          const amt = btn.getAttribute("data-amount");
+          const liveRange = document.getElementById("calcLiveRange");
+          if (liveRange) liveRange.value = amt;
+          updateGiftCalculator(amt);
         });
       });
+
+      const calcLiveRange = document.getElementById("calcLiveRange");
+      if (calcLiveRange) {
+        calcLiveRange.addEventListener("input", function (e) {
+          const val = Number(e.target.value);
+          presetBtns.forEach(function (b) {
+            b.classList.toggle("is-selected", Number(b.getAttribute("data-amount")) === val);
+          });
+          updateGiftCalculator(val);
+        });
+      }
+
+      /* ==============================================================
+       * 3B. PALABRA ROTATIVA EN HERO, FILTROS DE CATÁLOGO, TIMELINE AUTO-CICLO, RIPPLE Y TOAST
+       * ============================================================== */
+      const dynamicHeroWord = document.getElementById("dynamicHeroWord");
+      const heroPhrases = [
+        "sofás y chaise longue",
+        "sillones y alfombras",
+        "colchones y sillas",
+        "tapicería de yates y coches"
+      ];
+      let phraseIdx = 0;
+
+      if (dynamicHeroWord && !prefersReducedMotion) {
+        setInterval(function () {
+          dynamicHeroWord.classList.add("is-switching");
+          setTimeout(function () {
+            phraseIdx = (phraseIdx + 1) % heroPhrases.length;
+            dynamicHeroWord.textContent = heroPhrases[phraseIdx];
+            dynamicHeroWord.classList.remove("is-switching");
+          }, 300);
+        }, 2900);
+      }
+
+      /* Filtros interactivos de catálogo */
+      const filterChips = document.querySelectorAll(".filter-chip");
+      const catalogCards = document.querySelectorAll(".service-card[data-category]");
+      filterChips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          filterChips.forEach(function (c) { c.classList.remove("is-active"); });
+          chip.classList.add("is-active");
+          const filterVal = chip.getAttribute("data-filter");
+          catalogCards.forEach(function (card) {
+            const matches = filterVal === "all" || card.getAttribute("data-category") === filterVal;
+            card.classList.toggle("is-filtered-out", !matches);
+            if (matches) {
+              card.classList.remove("pop-anim");
+              void card.offsetWidth;
+              card.classList.add("pop-anim");
+            }
+          });
+        });
+      });
+
+      /* Timeline de 4 pasos con ciclo interactivo automático */
+      const timelineSteps = document.querySelectorAll(".timeline-step-card");
+      let activeStepIdx = 0;
+      let timelinePausedByUser = false;
+
+      function setTimelineStep(idx) {
+        timelineSteps.forEach(function (card, i) {
+          card.classList.toggle("is-active-step", i === idx);
+        });
+      }
+
+      timelineSteps.forEach(function (card, idx) {
+        card.addEventListener("click", function () {
+          timelinePausedByUser = true;
+          activeStepIdx = idx;
+          setTimelineStep(idx);
+        });
+      });
+
+      if (timelineSteps.length > 0 && !prefersReducedMotion) {
+        setInterval(function () {
+          if (timelinePausedByUser) return;
+          activeStepIdx = (activeStepIdx + 1) % timelineSteps.length;
+          setTimelineStep(activeStepIdx);
+        }, 3200);
+      }
+
+      /* Onda táctil (Touch Ripple) en todos los botones */
+      document.querySelectorAll(".btn").forEach(function (btn) {
+        btn.addEventListener("pointerdown", function (e) {
+          if (prefersReducedMotion) return;
+          const rect = btn.getBoundingClientRect();
+          const ripple = document.createElement("span");
+          ripple.className = "touch-ripple";
+          ripple.style.left = (e.clientX - rect.left) + "px";
+          ripple.style.top = (e.clientY - rect.top) + "px";
+          btn.appendChild(ripple);
+          setTimeout(function () {
+            if (ripple.parentNode) ripple.parentNode.removeChild(ripple);
+          }, 560);
+        });
+      });
+
+      /* Scrollspy activo en la barra móvil rápida */
+      const quickPills = document.querySelectorAll(".quick-nav-pill");
+      const trackedSections = ["regalos", "servicios", "pasos", "metodo", "presupuesto"];
+      window.addEventListener("scroll", function () {
+        const scrollPos = window.scrollY + 180;
+        let currentSec = "";
+        trackedSections.forEach(function (id) {
+          const el = document.getElementById(id);
+          if (el && el.offsetTop <= scrollPos) {
+            currentSec = "#" + id;
+          }
+        });
+        quickPills.forEach(function (pill) {
+          pill.classList.toggle("is-active", pill.getAttribute("href") === currentSec);
+        });
+      }, { passive: true });
+
+      /* Toast flotante rotativo de ventajas y servicio en Valencia */
+      const liveToast = document.getElementById("liveActivityToast");
+      const liveToastText = document.getElementById("liveToastText");
+      const closeToastBtn = document.getElementById("closeToastBtn");
+      let toastClosed = false;
+
+      const toastMessages = [
+        {
+          title: "🎁 Ventaja activa en Valencia",
+          sub: "Pedidos > 50 € incluyen limpieza + 2 sillas de regalo"
+        },
+        {
+          title: "🎁 Nivel Superior (> 100 €)",
+          sub: "1 sillón de regalo o 1 mini-alfombra gratis en tu visita"
+        },
+        {
+          title: "📍 Equipo operativo hoy (08:00 - 21:00 h)",
+          sub: "Valencia, Xirivella, Torrent, Mislata y Paterna"
+        },
+        {
+          title: "★★★★★ 27 Reseñas verificadas (5.0)",
+          sub: "Envía 1 foto por WhatsApp al +34 642 480 593"
+        }
+      ];
+      let toastIdx = 0;
+
+      if (closeToastBtn && liveToast) {
+        closeToastBtn.addEventListener("click", function () {
+          toastClosed = true;
+          liveToast.classList.remove("is-shown");
+        });
+      }
+
+      if (liveToast && liveToastText && !prefersReducedMotion) {
+        setTimeout(function () {
+          if (toastClosed) return;
+          // Mostrar solo si el banner de cookies ya está cerrado
+          const cookieModalOpen = cookieBannerModal && !cookieBannerModal.hasAttribute("hidden");
+          if (!cookieModalOpen) {
+            liveToast.classList.add("is-shown");
+          }
+          setInterval(function () {
+            if (toastClosed) return;
+            const isCookieVisible = cookieBannerModal && !cookieBannerModal.hasAttribute("hidden");
+            if (isCookieVisible) {
+              liveToast.classList.remove("is-shown");
+              return;
+            }
+            liveToast.classList.remove("is-shown");
+            setTimeout(function () {
+              if (toastClosed) return;
+              toastIdx = (toastIdx + 1) % toastMessages.length;
+              liveToastText.innerHTML =
+                "<strong>" + toastMessages[toastIdx].title + "</strong>" +
+                "<span>" + toastMessages[toastIdx].sub + "</span>";
+              liveToast.classList.add("is-shown");
+            }, 600);
+          }, 7500);
+        }, 4500);
+      }
 
       /* Preselección de servicio desde el catálogo */
       document.querySelectorAll("[data-select-service]").forEach(function (link) {
