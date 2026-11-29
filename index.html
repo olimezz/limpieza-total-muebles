@@ -3,37 +3,39 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Limpieza Total Muebles | Limpieza que se ve, limpieza que se siente · Valencia</title>
-  <meta name="description" content="¡Agenda tu servicio hoy en Valencia! Limpieza y desinfección profunda de sofás, alfombras, colchones y tapicería a domicilio. Resultados que sí se notan. WhatsApp +34 642 480 593." />
+  <title>Limpieza Total Muebles | Limpieza y Desinfección de Tapicería a Domicilio en Valencia</title>
+  <meta name="description" content="Servicio corporativo de limpieza e higienización profunda de sofás, sillones, sillas, colchones y alfombras a domicilio en Valencia. Regalos exclusivos en pedidos superiores a 50 € y 100 €. Solicita presupuesto al +34 642 480 593." />
   <link rel="canonical" href="https://limpiezatotalmuebles.es/" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;0,900;1,800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      /* Palette extraída directamente de las 3 imágenes de Instagram */
-      --ig-navy-dark: #041434;
-      --ig-navy: #072152;
-      --ig-royal: #0047BA;
-      --ig-blue-bright: #0A66FF;
-      --ig-cyan: #38B6FF;
-      --ig-ice-bg: #E6F4FF;
-      --ig-ice-mid: #CCE8FF;
-      --ig-yellow: #FFD400;
-      --ig-yellow-dark: #F5B800;
-      --ig-lime: #76FF03;
-      --ig-green-wa: #25D366;
-      --ig-green-dark: #128C4B;
-      --ig-white: #FFFFFF;
-      --text-dark: #061A40;
-      --text-body: #253B63;
-      --radius-card: 22px;
-      --radius-pill: 999px;
-      --shadow-blue: 0 14px 34px -6px rgba(4, 20, 52, 0.22);
-      --shadow-glow: 0 0 22px rgba(56, 182, 255, 0.45);
-      --max-w: 1140px;
+      /* Corporate Design System - Marine Turquoise & Corporate Gold */
+      --primary: #1B6B7A;
+      --primary-dark: #114652;
+      --primary-subtle: #E8F2F4;
+      --bg-page: #F7FAFB;
+      --bg-surface: #FFFFFF;
+      --border-light: #D8E4E8;
+      --gold: #C59B38;
+      --gold-border: #C8A24A;
+      --gold-subtle: #FBF8F1;
+      --text-main: #132A30;
+      --text-muted: #4A656D;
+      --text-on-dark: #FFFFFF;
+      --text-on-dark-muted: #D0E3E7;
+      --whatsapp: #157A46;
+      --whatsapp-hover: #106036;
+      --danger: #B91C1C;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --shadow-sm: 0 2px 10px rgba(17, 70, 82, 0.05);
+      --shadow-md: 0 12px 30px -6px rgba(17, 70, 82, 0.09);
+      --max-w: 1200px;
     }
 
     * {
@@ -44,18 +46,24 @@
 
     html {
       scroll-behavior: smooth;
-      font-size: 16.5px;
+      font-size: 16px;
       overflow-x: hidden;
     }
 
     body {
-      font-family: "Montserrat", -apple-system, BlinkMacSystemFont, sans-serif;
-      background: linear-gradient(180deg, #D8EEFF 0%, #F2F9FF 45%, #E3F2FF 100%);
-      color: var(--text-dark);
-      line-height: 1.45;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
-      padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+      padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px));
       overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
     }
 
     img {
@@ -67,500 +75,394 @@
     a {
       color: inherit;
       text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 2px;
     }
 
     .container {
       width: 100%;
       max-width: var(--max-w);
       margin: 0 auto;
-      padding: 0 0.95rem;
+      padding: 0 1.1rem;
     }
 
-    .script-font {
-      font-family: "Kaushan Script", cursive;
-      font-weight: 400;
+    /* SCROLL REVEAL (60fps GPU-accelerated) */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
     }
 
-    /* BURBUJAS Y DESTELLOS DECORATIVOS ESTILO INSTAGRAM */
-    .bubble-bg {
-      position: relative;
-      overflow: hidden;
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
     }
 
-    .bubble {
-      position: absolute;
-      border-radius: 50%;
-      background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.85), rgba(56, 182, 255, 0.25) 60%, rgba(10, 102, 255, 0.4) 100%);
-      box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.8), 0 4px 12px rgba(0, 71, 186, 0.12);
-      pointer-events: none;
-      z-index: 1;
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
     }
 
-    /* TOPBAR NAVY CON ESLOGAN INSTAGRAM */
-    .ig-topbar {
-      background: linear-gradient(90deg, var(--ig-navy-dark) 0%, var(--ig-royal) 50%, var(--ig-navy-dark) 100%);
-      color: #FFFFFF;
-      padding: 0.45rem 0;
-      text-align: center;
-      font-size: 0.8rem;
-      font-weight: 700;
-      border-bottom: 2px solid var(--ig-cyan);
-    }
-
-    .ig-topbar span.script-font {
-      color: var(--ig-cyan);
-      font-size: 1.05rem;
-      margin-left: 0.3rem;
-    }
-
-    /* 1. HEADER COMPACTO CON LOGO OFICIAL Y BOTÓN WHATSAPP */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(7, 33, 82, 0.96);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 2px solid rgba(56, 182, 255, 0.35);
-      padding: 0.55rem 0;
-      box-shadow: 0 6px 20px rgba(4, 20, 52, 0.25);
-    }
-
-    .header-inner {
-      display: flex;
+    /* TOUCH TARGETS >= 44x44px & BUTTONS */
+    .btn {
+      display: inline-flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-    }
-
-    .brand-logo-wrap {
-      display: flex;
-      align-items: center;
+      justify-content: center;
       gap: 0.55rem;
-    }
-
-    .header-logo {
-      height: 42px;
-      width: auto;
-      max-width: 150px;
-      object-fit: contain;
-      filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.3));
-    }
-
-    .desktop-nav {
-      display: none;
-      list-style: none;
-      gap: 1.4rem;
-    }
-
-    .desktop-nav a {
-      color: #E2F1FF;
-      font-size: 0.88rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-    }
-
-    .desktop-nav a:hover {
-      color: var(--ig-yellow);
-    }
-
-    .header-wa-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      background: linear-gradient(135deg, #25D366 0%, #128C4B 100%);
-      color: #FFFFFF;
-      font-weight: 900;
-      font-size: 0.82rem;
-      padding: 0.5rem 0.9rem;
-      border-radius: var(--radius-pill);
-      border: 2px solid #FFFFFF;
-      box-shadow: 0 4px 14px rgba(37, 211, 102, 0.45);
-      text-transform: uppercase;
-    }
-
-    /* 2. HERO ESTILO POST 1 DE INSTAGRAM ("¡Esta semana Aprovecha!") */
-    .ig-hero {
-      position: relative;
-      padding: 1.25rem 0 2rem;
-      background:
-        radial-gradient(circle at 85% 15%, rgba(255, 255, 255, 0.95) 0%, transparent 45%),
-        linear-gradient(160deg, #00379B 0%, #0A66FF 42%, #BCE0FF 100%);
-      border-bottom: 4px solid var(--ig-yellow);
-      overflow: hidden;
-    }
-
-    .hero-grid {
-      position: relative;
-      z-index: 2;
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1.25rem;
-      align-items: center;
-    }
-
-    /* Cabecera estilo brush "Esta semana Aprovecha!" */
-    .promo-header-box {
+      min-height: 48px;
+      padding: 0.75rem 1.4rem;
+      border-radius: var(--radius-sm);
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
       text-align: center;
-      color: #FFFFFF;
+      line-height: 1.25;
     }
 
-    .location-ribbon {
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: var(--text-on-dark);
+      box-shadow: 0 6px 18px rgba(27, 107, 122, 0.22);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-dark);
+    }
+
+    .btn-gold {
+      background-color: var(--gold);
+      color: #FFFFFF;
+      box-shadow: 0 6px 18px rgba(197, 155, 56, 0.24);
+    }
+
+    .btn-gold:hover {
+      background-color: #B0882C;
+    }
+
+    .btn-whatsapp {
+      background-color: var(--whatsapp);
+      color: #FFFFFF;
+      box-shadow: 0 6px 18px rgba(21, 122, 70, 0.22);
+    }
+
+    .btn-whatsapp:hover {
+      background-color: var(--whatsapp-hover);
+    }
+
+    .btn-outline {
+      background-color: var(--bg-surface);
+      color: var(--text-main);
+      border-color: var(--border-light);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background-color: var(--primary-subtle);
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      color: var(--text-on-dark);
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-outline-light:hover {
+      background-color: rgba(255, 255, 255, 0.1);
+      border-color: #FFFFFF;
+    }
+
+    .icon-svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+
+    /* 1. HEADER / NAVBAR CORPORATIVA (#1B6B7A) */
+    .topbar-gift {
+      background-color: var(--primary-dark);
+      color: var(--text-on-dark);
+      font-size: 0.82rem;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid rgba(200, 162, 74, 0.35);
+    }
+
+    .topbar-gift-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      text-align: center;
+      flex-wrap: wrap;
+    }
+
+    .gold-pill {
       display: inline-flex;
       align-items: center;
-      gap: 0.35rem;
-      background-color: rgba(4, 20, 52, 0.78);
-      border: 1.5px solid var(--ig-cyan);
-      color: #FFFFFF;
-      font-size: 0.75rem;
-      font-weight: 800;
-      padding: 0.28rem 0.85rem;
-      border-radius: var(--radius-pill);
-      margin-bottom: 0.55rem;
+      gap: 0.3rem;
+      background-color: rgba(197, 155, 56, 0.2);
+      border: 1px solid var(--gold-border);
+      color: #FDE68A;
+      font-weight: 700;
+      font-size: 0.74rem;
+      padding: 0.15rem 0.6rem;
+      border-radius: 999px;
       text-transform: uppercase;
       letter-spacing: 0.04em;
     }
 
-    .script-kicker {
-      font-family: "Kaushan Script", cursive;
-      font-size: clamp(1.75rem, 7vw, 2.5rem);
-      color: #FFFFFF;
-      text-shadow: 0 3px 10px rgba(4, 20, 52, 0.45);
-      line-height: 1.1;
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: var(--primary);
+      color: var(--text-on-dark);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 4px 16px rgba(17, 70, 82, 0.14);
     }
 
-    .brush-banner {
-      display: inline-block;
-      background: linear-gradient(90deg, #041B4D 0%, #0047BA 85%, #FFD400 100%);
-      color: #FFFFFF;
-      font-family: "Kaushan Script", cursive;
-      font-size: clamp(1.9rem, 7.5vw, 2.75rem);
-      padding: 0.15rem 1.4rem 0.3rem;
-      border-radius: 16px 4px 16px 4px;
-      transform: rotate(-2deg);
-      box-shadow: 0 6px 0 var(--ig-yellow), 0 12px 24px rgba(4, 20, 52, 0.35);
-      margin: 0.25rem 0 0.7rem;
-    }
-
-    .hero-main-title {
-      font-size: clamp(1.35rem, 5.4vw, 2.2rem);
-      font-weight: 900;
-      text-transform: uppercase;
-      color: #FFFFFF;
-      text-shadow: 0 3px 12px rgba(4, 20, 52, 0.5);
-      line-height: 1.15;
-      letter-spacing: -0.01em;
-    }
-
-    .hero-main-title span {
-      display: block;
-      color: var(--ig-yellow);
-      font-size: clamp(1.6rem, 6.5vw, 2.65rem);
-    }
-
-    /* BLOQUE 3D DESCUENTO + TARJETA BLANCA DE 4 ICONOS (Exacto a Foto 1 y 2) */
-    .hero-promo-composition {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 0.9rem;
-      margin-top: 0.85rem;
-    }
-
-    .discount-3d-badge {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      background: radial-gradient(circle at 50% 20%, #0A66FF, #041B4D);
-      border: 3px solid #FFFFFF;
-      border-radius: 24px;
-      padding: 0.75rem 1.1rem;
-      box-shadow: var(--shadow-blue);
-      position: relative;
-    }
-
-    .big-percent {
-      font-size: clamp(2.8rem, 12vw, 4.2rem);
-      font-weight: 900;
-      color: #FFFFFF;
-      line-height: 0.95;
-      letter-spacing: -0.04em;
-      text-shadow:
-        0 4px 0 #00379B,
-        0 8px 16px rgba(0, 0, 0, 0.45);
-    }
-
-    .discount-right {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 0.25rem;
-    }
-
-    .yellow-tag-tilted {
-      background: linear-gradient(180deg, #FFE135 0%, #F5B800 100%);
-      color: var(--ig-navy-dark);
-      font-weight: 900;
-      font-size: 0.95rem;
-      padding: 0.25rem 0.75rem;
-      border-radius: 8px;
-      transform: rotate(-2deg);
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
-      text-transform: uppercase;
-      letter-spacing: 0.02em;
-    }
-
-    .discount-note {
-      color: #E2F1FF;
-      font-size: 0.76rem;
-      font-weight: 700;
-    }
-
-    /* TARJETA BLANCA CON 4 ICONOS REDONDOS AZULES (Idéntica a Foto 1 y 2) */
-    .ig-white-feature-card {
-      background: rgba(255, 255, 255, 0.96);
-      border: 2px solid #FFFFFF;
-      border-radius: 22px;
-      padding: 0.75rem 0.95rem;
-      box-shadow: var(--shadow-blue);
-    }
-
-    .ig-feature-row {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      padding: 0.52rem 0;
-      border-bottom: 1.5px solid #E2EEFF;
-    }
-
-    .ig-feature-row:last-child {
-      border-bottom: 0;
-    }
-
-    .ig-blue-circle-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      background: radial-gradient(circle at 30% 30%, #2684FF 0%, #003A9B 100%);
-      border: 2px solid #80C2FF;
-      box-shadow: 0 4px 10px rgba(0, 71, 186, 0.28);
-      color: #FFFFFF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.15rem;
-      flex-shrink: 0;
-    }
-
-    .ig-feature-text strong {
-      display: block;
-      font-size: 0.86rem;
-      font-weight: 900;
-      color: var(--ig-navy-dark);
-      text-transform: uppercase;
-      letter-spacing: 0.01em;
-    }
-
-    .ig-feature-text span {
-      display: block;
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--text-body);
-    }
-
-    /* SELLO VERDE "¡RESULTADOS QUE SÍ SE NOTAN!" (Foto 1) */
-    .results-sticker-bar {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.55rem;
-      margin-top: 0.25rem;
-    }
-
-    .green-check-orb {
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background: radial-gradient(circle at 35% 30%, #A3FF33 0%, #2E9E00 100%);
-      border: 2.5px solid #FFFFFF;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
-      color: #FFFFFF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.2rem;
-      font-weight: 900;
-      flex-shrink: 0;
-    }
-
-    .results-navy-pill {
-      background: linear-gradient(180deg, #0D3580 0%, #041434 100%);
-      border: 2px solid #52A8FF;
-      border-bottom: 3.5px solid var(--ig-lime);
-      color: #FFFFFF;
-      padding: 0.4rem 1rem;
-      border-radius: 14px;
-      font-weight: 900;
-      font-size: 0.84rem;
-      text-transform: uppercase;
-      box-shadow: 0 6px 16px rgba(4, 20, 52, 0.35);
-      transform: rotate(-1deg);
-    }
-
-    /* BARRA CTA ESTILO INSTAGRAM ("¡AGENDA TU SERVICIO! + WhatsApp Orb") */
-    .ig-cta-banner {
-      display: flex;
-      align-items: center;
-      background: linear-gradient(90deg, #FFFFFF 0%, #F0F7FF 100%);
-      border: 3px solid var(--ig-blue-bright);
-      border-radius: var(--radius-pill);
-      padding: 0.35rem 0.5rem 0.35rem 0.35rem;
-      box-shadow: 0 10px 26px rgba(4, 20, 52, 0.28);
-      gap: 0.65rem;
-      margin-top: 0.4rem;
-      transition: transform 0.15s ease;
-    }
-
-    .ig-cta-banner:active {
-      transform: scale(0.98);
-    }
-
-    .wa-big-orb {
-      width: 54px;
-      height: 54px;
-      border-radius: 50%;
-      background: radial-gradient(circle at 30% 30%, #47F07E 0%, #159942 100%);
-      border: 3px solid #FFFFFF;
-      box-shadow: 0 4px 12px rgba(21, 153, 66, 0.45);
-      color: #FFFFFF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .wa-big-orb svg {
-      width: 30px;
-      height: 30px;
-    }
-
-    .ig-cta-texts {
-      flex: 1;
-      text-align: left;
-    }
-
-    .ig-cta-texts strong {
-      display: block;
-      font-size: 0.95rem;
-      font-weight: 900;
-      color: var(--ig-navy-dark);
-      text-transform: uppercase;
-      line-height: 1.15;
-    }
-
-    .ig-cta-texts span {
-      display: inline-block;
-      background-color: var(--ig-blue-bright);
-      color: #FFFFFF;
-      font-size: 0.74rem;
-      font-weight: 800;
-      padding: 0.12rem 0.6rem;
-      border-radius: 999px;
-      margin-top: 0.18rem;
-      font-style: italic;
-    }
-
-    .ig-cta-arrow {
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      background-color: var(--ig-yellow);
-      color: var(--ig-navy-dark);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 900;
-      font-size: 1.1rem;
-      flex-shrink: 0;
-    }
-
-    /* 3. BLOQUE COMPARADOR "ANTES / DESPUÉS" IDÉNTICO AL POST 3 DE INSTAGRAM */
-    .ig-post-comparator {
-      background: #FFFFFF;
-      border-radius: 26px;
-      overflow: hidden;
-      box-shadow: 0 18px 42px rgba(4, 20, 52, 0.3);
-      border: 3px solid #FFFFFF;
-    }
-
-    .post3-top-header {
-      background: linear-gradient(180deg, #F0F7FF 0%, #D9ECFF 100%);
-      padding: 0.75rem 0.75rem 0.6rem;
+    .navbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 0.4rem;
-      border-bottom: 2px solid #BCE0FF;
+      min-height: 70px;
+      gap: 0.75rem;
     }
 
-    .pill-antes {
-      background-color: var(--ig-navy);
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+    }
+
+    .brand-logo {
+      height: 44px;
+      width: auto;
+      max-width: 155px;
+      object-fit: contain;
+    }
+
+    .nav-links {
+      display: none;
+      list-style: none;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .nav-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-on-dark-muted);
+    }
+
+    .nav-links a:hover {
       color: #FFFFFF;
-      font-weight: 900;
-      font-size: 0.85rem;
-      padding: 0.38rem 1rem;
-      border-radius: var(--radius-pill);
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-      box-shadow: 0 4px 10px rgba(7, 33, 82, 0.3);
     }
 
-    .pill-despues {
-      background: linear-gradient(135deg, #1E88E5 0%, #0047BA 100%);
-      color: #FFFFFF;
-      font-weight: 900;
-      font-size: 0.85rem;
-      padding: 0.38rem 1rem;
-      border-radius: var(--radius-pill);
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-      box-shadow: 0 4px 10px rgba(10, 102, 255, 0.35);
-    }
-
-    .comp-switch-pills {
+    .header-cta-group {
       display: flex;
-      gap: 0.3rem;
+      align-items: center;
+      gap: 0.5rem;
     }
 
-    .comp-switch-btn {
-      border: 1.5px solid var(--ig-royal);
+    .header-btn {
+      min-height: 44px;
+      padding: 0.55rem 1rem;
+      font-size: 0.88rem;
       background-color: #FFFFFF;
-      color: var(--ig-navy);
-      font-family: inherit;
-      font-size: 0.72rem;
-      font-weight: 800;
-      padding: 0.28rem 0.6rem;
+      color: var(--primary-dark);
+      border-color: var(--gold-border);
+      font-weight: 700;
+    }
+
+    .header-btn:hover {
+      background-color: var(--gold-subtle);
+    }
+
+    /* 2. HERO SECTION */
+    .hero-section {
+      background: linear-gradient(165deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: var(--text-on-dark);
+      padding: 2.5rem 0 3.25rem;
+      border-bottom: 2px solid var(--gold-border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+      align-items: center;
+    }
+
+    .eyebrow-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background-color: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(200, 162, 74, 0.55);
+      color: #FFFFFF;
+      padding: 0.35rem 0.85rem;
       border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .hero-title {
+      font-size: clamp(1.75rem, 5.2vw, 2.85rem);
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 1rem;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(0.98rem, 2.2vw, 1.12rem);
+      color: var(--text-on-dark-muted);
+      margin-bottom: 1.5rem;
+      max-width: 58ch;
+    }
+
+    /* Reglas de Regalo en Hero (Cero descuentos) */
+    .hero-gifts-panel {
+      background-color: rgba(17, 70, 82, 0.65);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-md);
+      padding: 1.1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-gifts-header {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #FDE68A;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-gifts-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.65rem;
+    }
+
+    .hero-gift-item {
+      background-color: rgba(255, 255, 255, 0.07);
+      border-left: 3px solid var(--gold);
+      border-radius: 8px;
+      padding: 0.65rem 0.85rem;
+      font-size: 0.9rem;
+    }
+
+    .hero-gift-item strong {
+      color: #FFFFFF;
+      display: block;
+      font-size: 0.94rem;
+    }
+
+    .hero-gift-item span {
+      color: var(--text-on-dark-muted);
+    }
+
+    .hero-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+    }
+
+    /* Comparador Antes y Después Corporativo */
+    .comparator-card {
+      background-color: var(--bg-surface);
+      color: var(--text-main);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-lg);
+      padding: 1rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    .comparator-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .comp-tabs {
+      display: flex;
+      gap: 0.35rem;
+      background-color: var(--bg-page);
+      padding: 0.25rem;
+      border-radius: 10px;
+      border: 1px solid var(--border-light);
+    }
+
+    .comp-tab {
+      min-height: 38px;
+      padding: 0.35rem 0.75rem;
+      border: 0;
+      border-radius: 7px;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
       cursor: pointer;
     }
 
-    .comp-switch-btn.is-active {
-      background-color: var(--ig-royal);
+    .comp-tab.is-active {
+      background-color: var(--primary);
       color: #FFFFFF;
     }
 
-    .ba-stage {
+    .comp-hint {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .ba-viewport {
       position: relative;
       width: 100%;
       aspect-ratio: 4 / 3.9;
       max-height: 410px;
+      border-radius: var(--radius-md);
       overflow: hidden;
       user-select: none;
       -webkit-user-select: none;
       touch-action: pan-y;
       cursor: ew-resize;
-      background-color: var(--ig-navy-dark);
+      background-color: var(--primary-dark);
+      border: 1px solid var(--border-light);
     }
 
     .ba-layer {
@@ -586,49 +488,57 @@
       z-index: 1;
     }
 
-    /* Flecha curva azul estilo Post 3 */
-    .ig-curved-arrow {
+    .ba-badge {
       position: absolute;
       top: 12px;
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 6;
-      background-color: rgba(4, 20, 52, 0.82);
-      color: #FFFFFF;
-      border: 1.5px solid var(--ig-cyan);
-      padding: 0.22rem 0.7rem;
+      z-index: 4;
+      padding: 0.3rem 0.75rem;
       border-radius: 999px;
-      font-size: 0.7rem;
-      font-weight: 800;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
       pointer-events: none;
-      white-space: nowrap;
     }
 
-    .ba-line {
+    .ba-badge-before {
+      left: 12px;
+      background-color: rgba(19, 42, 48, 0.85);
+      color: #FFFFFF;
+    }
+
+    .ba-badge-after {
+      right: 12px;
+      background-color: var(--primary);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .ba-divider {
       position: absolute;
       top: 0;
       bottom: 0;
       left: var(--pos, 50%);
-      width: 3.5px;
+      width: 2.5px;
       background-color: #FFFFFF;
-      box-shadow: 0 0 14px rgba(0, 0, 0, 0.7);
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
       transform: translateX(-50%);
       z-index: 5;
       pointer-events: none;
     }
 
-    .ba-knob {
+    .ba-handle {
       position: absolute;
       top: 50%;
       left: var(--pos, 50%);
       transform: translate(-50%, -50%);
-      width: 50px;
-      height: 50px;
+      width: 46px;
+      height: 46px;
       border-radius: 50%;
-      background: radial-gradient(circle at 30% 30%, #2684FF 0%, #003A9B 100%);
-      color: #FFFFFF;
-      border: 3px solid #FFFFFF;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+      background-color: #FFFFFF;
+      color: var(--primary-dark);
+      border: 2.5px solid var(--primary);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -636,726 +546,727 @@
       pointer-events: none;
     }
 
-    /* Faldón Navy inferior idéntico al Post 3: "DEJAMOS TU SOFÁ COMO NUEVO ✨" */
-    .post3-navy-footer {
-      background: linear-gradient(180deg, #072152 0%, #041434 100%);
-      color: #FFFFFF;
-      padding: 0.95rem 0.85rem 1.05rem;
-      border-top: 3px solid var(--ig-cyan);
-    }
-
-    .post3-headline {
-      text-align: center;
-      font-size: clamp(1.02rem, 4.2vw, 1.35rem);
-      font-weight: 900;
-      text-transform: uppercase;
-      letter-spacing: 0.02em;
-      margin-bottom: 0.75rem;
-    }
-
-    .post3-headline span {
-      color: var(--ig-cyan);
-    }
-
-    .post3-3cols {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 0.45rem;
-    }
-
-    .post3-mini-col {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      gap: 0.3rem;
-    }
-
-    .post3-mini-orb {
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background: radial-gradient(circle at 30% 30%, #38B6FF 0%, #0047BA 100%);
-      border: 1.5px solid #80D4FF;
-      box-shadow: var(--shadow-glow);
+    .ba-controls {
+      margin-top: 0.75rem;
       display: flex;
       align-items: center;
-      justify-content: center;
-      font-size: 0.95rem;
-    }
-
-    .post3-mini-col strong {
-      font-size: 0.7rem;
-      font-weight: 900;
-      color: #FFFFFF;
-      text-transform: uppercase;
-      line-height: 1.15;
-    }
-
-    .post3-mini-col span {
-      font-size: 0.66rem;
-      color: #BCE0FF;
-      line-height: 1.2;
-    }
-
-    .ba-range-wrap {
-      margin-top: 0.7rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
+      gap: 0.75rem;
     }
 
     .ba-range {
       flex: 1;
-      accent-color: var(--ig-cyan);
+      accent-color: var(--primary);
       height: 6px;
+      cursor: pointer;
     }
 
     /* SECCIONES GENERALES */
-    .ig-section {
-      padding: 2.2rem 0;
+    .section-block {
+      padding: 3.5rem 0;
     }
 
-    .ig-sec-header {
+    .section-block-alt {
+      background-color: var(--bg-surface);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .section-block-teal {
+      background-color: var(--primary);
+      color: var(--text-on-dark);
+      border-top: 1px solid var(--gold-border);
+      border-bottom: 1px solid var(--gold-border);
+    }
+
+    .section-header {
+      max-width: 720px;
+      margin: 0 auto 2.25rem;
       text-align: center;
-      margin-bottom: 1.35rem;
     }
 
-    .ig-pill-kicker {
+    .section-kicker {
       display: inline-block;
-      background-color: #167A2E;
-      color: #FFFFFF;
-      font-size: 0.74rem;
-      font-weight: 900;
-      padding: 0.25rem 0.85rem;
-      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
-      margin-bottom: 0.35rem;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+      background-color: var(--primary-subtle);
+      border: 1px solid var(--border-light);
+      padding: 0.28rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 0.65rem;
     }
 
-    .ig-sec-title {
-      font-size: clamp(1.45rem, 5.5vw, 2.25rem);
-      font-weight: 900;
-      color: var(--ig-navy-dark);
-      text-transform: uppercase;
-      line-height: 1.12;
-    }
-
-    .ig-sec-title span {
-      color: var(--ig-royal);
-    }
-
-    .ig-sec-script {
-      font-family: "Kaushan Script", cursive;
-      font-size: 1.35rem;
-      color: var(--ig-navy);
-      margin-top: 0.15rem;
-    }
-
-    /* 4. CARRUSEL DE POSTS DE INSTAGRAM (TRABAJOS REALES EN VALENCIA) */
-    .ig-feed-carousel {
-      display: flex;
-      gap: 0.9rem;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      padding: 0.25rem 0 0.85rem;
-      scrollbar-width: none;
-    }
-
-    .ig-feed-carousel::-webkit-scrollbar {
-      display: none;
-    }
-
-    .ig-post-card {
-      flex: 0 0 85%;
-      max-width: 350px;
-      scroll-snap-align: start;
-      background: #FFFFFF;
-      border-radius: 22px;
-      border: 2.5px solid #FFFFFF;
-      box-shadow: var(--shadow-blue);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .ig-post-top {
-      background: linear-gradient(90deg, var(--ig-navy-dark) 0%, var(--ig-royal) 100%);
-      color: #FFFFFF;
-      padding: 0.55rem 0.85rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 0.76rem;
+    .section-title {
+      font-size: clamp(1.5rem, 3.8vw, 2.25rem);
       font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 0.65rem;
     }
 
-    .ig-post-top span.yellow-pill {
-      background-color: var(--ig-yellow);
-      color: var(--ig-navy-dark);
-      padding: 0.15rem 0.55rem;
-      border-radius: 999px;
-      font-weight: 900;
-      font-size: 0.7rem;
-    }
-
-    .ig-post-img {
-      position: relative;
-      aspect-ratio: 4 / 3.4;
-      background-color: var(--ig-navy);
-      overflow: hidden;
-    }
-
-    .ig-post-img img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .ig-post-body {
-      padding: 0.95rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      flex: 1;
-      gap: 0.75rem;
-      background: linear-gradient(180deg, #FFFFFF 0%, #F0F8FF 100%);
-    }
-
-    .ig-post-body h3 {
+    .section-desc {
       font-size: 1rem;
-      font-weight: 900;
-      color: var(--ig-navy-dark);
-      text-transform: uppercase;
-      margin-bottom: 0.25rem;
+      color: var(--text-muted);
     }
 
-    .ig-post-body p {
-      font-size: 0.83rem;
-      font-weight: 600;
-      color: var(--text-body);
-    }
-
-    .ig-post-btn {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: linear-gradient(90deg, var(--ig-royal) 0%, var(--ig-blue-bright) 100%);
-      color: #FFFFFF;
-      font-weight: 900;
-      font-size: 0.82rem;
-      padding: 0.6rem 0.9rem;
-      border-radius: 999px;
-      text-transform: uppercase;
-    }
-
-    /* 5. SECCIÓN ESTILO POST 2 ("DEJA TODO LIMPIO, BRILLANTE Y CON UN AROMA INCREÍBLE ✨") */
-    .ig-services-section {
-      background: linear-gradient(165deg, #041434 0%, #072152 55%, #003A9B 100%);
-      color: #FFFFFF;
-      padding: 2.35rem 0;
-      border-top: 4px solid var(--ig-cyan);
-      border-bottom: 4px solid var(--ig-yellow);
-    }
-
-    .ig-dark-badge-box {
-      background: rgba(4, 20, 52, 0.75);
-      border: 2px solid var(--ig-cyan);
-      border-radius: 24px;
-      padding: 1.15rem;
-      text-align: center;
-      box-shadow: var(--shadow-glow);
-      margin-bottom: 1.35rem;
-    }
-
-    .ig-dark-badge-box .top-line {
-      font-size: 0.95rem;
-      font-weight: 900;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .ig-dark-badge-box .lime-script {
-      font-family: "Kaushan Script", cursive;
-      font-size: clamp(2.1rem, 8vw, 3rem);
-      color: var(--ig-lime);
-      line-height: 1.05;
-      margin: 0.1rem 0 0.25rem;
-      text-shadow: 0 4px 14px rgba(118, 255, 3, 0.35);
-    }
-
-    .ig-dark-badge-box .bottom-line {
-      font-size: 0.92rem;
-      font-weight: 900;
-      text-transform: uppercase;
-    }
-
-    .ig-dark-badge-box .bottom-line span {
-      color: var(--ig-lime);
-    }
-
-    .ig-services-grid {
+    /* 3. SECCIÓN VENTAJAS Y CALCULADORA INTERACTIVA DE REGALOS (>50€ y >100€) */
+    .gifts-layout {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 0.85rem;
+      gap: 1.5rem;
+      align-items: stretch;
     }
 
-    .ig-service-card {
-      background: #FFFFFF;
-      color: var(--ig-navy-dark);
-      border-radius: 20px;
-      padding: 1rem;
-      display: grid;
-      grid-template-columns: 54px 1fr auto;
-      align-items: center;
-      gap: 0.8rem;
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
-      border: 2px solid var(--ig-cyan);
-    }
-
-    .ig-srv-orb {
-      width: 54px;
-      height: 54px;
-      border-radius: 50%;
-      background: radial-gradient(circle at 30% 30%, #2684FF 0%, #003A9B 100%);
-      border: 2px solid #80C2FF;
-      color: #FFFFFF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.5rem;
-      flex-shrink: 0;
-    }
-
-    .ig-srv-info h3 {
-      font-size: 0.96rem;
-      font-weight: 900;
-      text-transform: uppercase;
-      color: var(--ig-navy-dark);
-      margin-bottom: 0.15rem;
-    }
-
-    .ig-srv-info p {
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--text-body);
-      line-height: 1.3;
-    }
-
-    .ig-srv-go {
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      background-color: var(--ig-green-wa);
-      color: #FFFFFF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 900;
-      font-size: 1.05rem;
-    }
-
-    /* Bloque Maquinaria Real dentro de la sección Navy */
-    .ig-machine-highlight {
-      margin-top: 1.15rem;
-      background: linear-gradient(135deg, #0A66FF 0%, #00379B 100%);
-      border: 2px solid #FFFFFF;
-      border-radius: 22px;
-      padding: 1rem;
-      display: grid;
-      grid-template-columns: 84px 1fr;
-      gap: 0.9rem;
-      align-items: center;
-    }
-
-    .ig-machine-box {
-      background: #FFFFFF;
-      border-radius: 16px;
-      padding: 0.4rem;
-      width: 84px;
-      height: 84px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .ig-machine-box img {
-      max-height: 72px;
-      width: auto;
-      object-fit: contain;
-    }
-
-    /* 6. RESEÑAS VERIFICADAS DE GOOGLE */
-    .ig-review-card {
-      flex: 0 0 84%;
-      max-width: 340px;
-      scroll-snap-align: start;
-      background: #FFFFFF;
-      border: 2px solid #BCE0FF;
-      border-radius: 22px;
-      padding: 1.05rem;
-      box-shadow: var(--shadow-blue);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 0.75rem;
-    }
-
-    .rev-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-    }
-
-    .rev-user {
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-    }
-
-    .rev-orb {
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--ig-blue-bright), var(--ig-navy));
-      color: #FFFFFF;
-      font-weight: 900;
-      font-size: 0.82rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .rev-stars {
-      color: #FFB800;
-      font-size: 0.95rem;
-      letter-spacing: 1px;
-    }
-
-    .rev-quote {
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--text-body);
-      line-height: 1.45;
-    }
-
-    .rev-quote strong {
-      color: var(--ig-navy-dark);
-      background-color: #FFF4B8;
-      padding: 0 0.2rem;
-      border-radius: 4px;
-    }
-
-    .rev-badge {
-      align-self: flex-start;
-      background-color: #E6F9ED;
-      color: var(--ig-green-dark);
-      border: 1px solid #A3E8BC;
-      font-size: 0.72rem;
-      font-weight: 900;
-      padding: 0.22rem 0.65rem;
-      border-radius: 999px;
-      text-transform: uppercase;
-    }
-
-    /* 7. PREGUNTAS RÁPIDAS Y MAPA VALENCIA */
-    .ig-faq-stack {
-      display: grid;
-      gap: 0.6rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .ig-faq-item {
-      background: #FFFFFF;
-      border: 2px solid #BCE0FF;
-      border-radius: 18px;
-      overflow: hidden;
-      box-shadow: 0 6px 16px rgba(0, 71, 186, 0.08);
-    }
-
-    .ig-faq-item summary {
-      list-style: none;
-      padding: 0.9rem 1rem;
-      font-size: 0.88rem;
-      font-weight: 900;
-      color: var(--ig-navy-dark);
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.7rem;
-      text-transform: uppercase;
-    }
-
-    .ig-faq-item summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .ig-faq-icon {
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      background-color: var(--ig-royal);
-      color: #FFFFFF;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 900;
-      flex-shrink: 0;
-    }
-
-    .ig-faq-ans {
-      padding: 0 1rem 0.95rem;
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--text-body);
-      border-top: 1px solid #E6F4FF;
-      padding-top: 0.65rem;
-    }
-
-    /* BANNER CONTACTO ESTILO FOOTER INSTAGRAM (Foto 2 y 3) */
-    .ig-contact-box {
-      background: linear-gradient(135deg, #072152 0%, #0047BA 100%);
-      border: 3px solid #FFFFFF;
-      border-radius: 26px;
-      padding: 1.25rem;
-      color: #FFFFFF;
-      box-shadow: var(--shadow-blue);
+    .gift-tiers-col {
       display: grid;
       grid-template-columns: 1fr;
       gap: 1rem;
     }
 
-    .phone-white-pill {
-      background-color: #FFFFFF;
-      color: var(--ig-navy-dark);
-      font-size: clamp(1.25rem, 5.5vw, 1.65rem);
-      font-weight: 900;
-      padding: 0.55rem 1.2rem;
-      border-radius: var(--radius-pill);
-      display: inline-flex;
+    .gift-tier-card {
+      background-color: var(--bg-surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.35rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .gift-tier-card.is-highlighted {
+      border-color: var(--gold-border);
+      background-color: var(--gold-subtle);
+      box-shadow: var(--shadow-md);
+    }
+
+    .tier-icon-box {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      background-color: var(--primary-subtle);
+      color: var(--primary);
+      border: 1px solid var(--gold-border);
+      display: flex;
       align-items: center;
       justify-content: center;
-      gap: 0.5rem;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
-    }
-
-    .zone-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.35rem;
-      margin-top: 0.5rem;
-    }
-
-    .zone-chip {
-      background-color: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.3);
-      color: #FFFFFF;
-      font-size: 0.74rem;
+      flex-shrink: 0;
       font-weight: 800;
-      padding: 0.22rem 0.65rem;
+      font-size: 1rem;
+    }
+
+    .tier-tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--gold);
+      margin-bottom: 0.2rem;
+    }
+
+    .gift-tier-card h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 0.3rem;
+    }
+
+    .gift-tier-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    /* Calculadora interactiva de Umbral de Regalo */
+    .calculator-card {
+      background-color: var(--bg-surface);
+      border: 1.5px solid var(--gold-border);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.15rem;
+    }
+
+    .calc-title {
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .calc-presets {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0.45rem;
+    }
+
+    .preset-btn {
+      min-height: 44px;
+      border: 1.5px solid var(--border-light);
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .preset-btn:hover {
+      border-color: var(--primary);
+    }
+
+    .preset-btn.is-selected {
+      background-color: var(--primary);
+      color: #FFFFFF;
+      border-color: var(--primary);
+    }
+
+    .calc-progress-wrap {
+      background-color: var(--bg-page);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 1rem;
+    }
+
+    .calc-amount-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.5rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .calc-amount-val {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background-color: #E2ECEF;
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 0.5rem 0;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--primary) 0%, var(--gold) 100%);
+      width: 60%;
+      transition: width 0.25s ease;
+    }
+
+    .calc-result-box {
+      background-color: var(--primary-subtle);
+      border-left: 4px solid var(--primary);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+      font-size: 0.92rem;
+    }
+
+    .calc-result-box.has-gold {
+      background-color: var(--gold-subtle);
+      border-left-color: var(--gold);
+    }
+
+    .calc-result-box strong {
+      display: block;
+      color: var(--text-main);
+      font-size: 0.98rem;
+      margin-bottom: 0.15rem;
+    }
+
+    /* 4. SERVICIOS / CATÁLOGO DE LIMPIEZA */
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .service-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold-border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .service-photo {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      background-color: var(--primary-dark);
+      overflow: hidden;
+    }
+
+    .service-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .service-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background-color: rgba(17, 70, 82, 0.9);
+      color: #FFFFFF;
+      border: 1px solid rgba(200, 162, 74, 0.6);
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
       border-radius: 999px;
     }
 
-    .map-frame-wrap {
-      border-radius: 18px;
-      overflow: hidden;
-      border: 2px solid var(--ig-cyan);
-      background: #FFFFFF;
+    .service-body {
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+      gap: 1rem;
     }
 
-    .map-frame-wrap iframe {
+    .service-body h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 0.4rem;
+    }
+
+    .service-body p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 0.85rem;
+    }
+
+    .service-specs {
+      list-style: none;
+      display: grid;
+      gap: 0.35rem;
+      border-top: 1px solid var(--border-light);
+      padding-top: 0.75rem;
+      font-size: 0.85rem;
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    /* 5. IDENTIDAD VISUAL, MÉTODO E INSTAGRAM OFICIAL */
+    .identity-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+      align-items: center;
+    }
+
+    .machine-showcase {
+      background-color: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(200, 162, 74, 0.5);
+      border-radius: var(--radius-md);
+      padding: 1.35rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      align-items: center;
+    }
+
+    .machine-img-box {
+      background-color: #FFFFFF;
+      border-radius: var(--radius-sm);
+      padding: 1rem;
+      max-width: 220px;
+      margin: 0 auto;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      margin-top: 1.75rem;
+    }
+
+    .review-box {
+      background-color: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+    }
+
+    .review-stars {
+      color: #FDE68A;
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+      margin-bottom: 0.4rem;
+    }
+
+    .review-box p {
+      font-size: 0.9rem;
+      color: var(--text-on-dark-muted);
+      margin-bottom: 0.65rem;
+    }
+
+    .review-author {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    /* 6. FORMULARIO DE PRESUPUESTO PROTEGIDO (SECURITY BY DESIGN) */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+      align-items: start;
+    }
+
+    .form-card {
+      background-color: var(--bg-surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    .form-group {
+      margin-bottom: 1.1rem;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 0.35rem;
+    }
+
+    .form-control {
+      width: 100%;
+      min-height: 46px;
+      padding: 0.65rem 0.85rem;
+      border: 1.5px solid var(--border-light);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--text-main);
+      background-color: var(--bg-page);
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .form-control:focus {
+      border-color: var(--primary);
+      background-color: #FFFFFF;
+      outline: none;
+    }
+
+    /* Honeypot invisible para bots */
+    .hp-field {
+      position: absolute !important;
+      left: -9999px !important;
+      width: 1px !important;
+      height: 1px !important;
+      overflow: hidden !important;
+    }
+
+    .privacy-consent-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      margin: 1rem 0 1.25rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .privacy-consent-row input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      accent-color: var(--primary);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .text-link {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: underline;
+      background: none;
+      border: 0;
+      font-family: inherit;
+      font-size: inherit;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .form-feedback {
+      margin-top: 0.85rem;
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: none;
+    }
+
+    .form-feedback.is-error {
+      display: block;
+      background-color: #FEF2F2;
+      color: var(--danger);
+      border: 1px solid #FECACA;
+    }
+
+    .form-feedback.is-success {
+      display: block;
+      background-color: #ECFDF5;
+      color: #065F46;
+      border: 1px solid #A7F3D0;
+    }
+
+    .info-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .map-container {
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+      background-color: var(--primary-subtle);
+      min-height: 230px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .map-container iframe {
       width: 100%;
       height: 230px;
       border: 0;
       display: block;
     }
 
-    /* FOOTER */
-    .ig-footer {
-      background-color: var(--ig-navy-dark);
-      color: #BCE0FF;
-      padding: 1.8rem 0;
-      font-size: 0.8rem;
+    .map-consent-placeholder {
+      padding: 1.5rem;
       text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      min-height: 230px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
     }
 
-    .ig-footer-logo {
-      height: 44px;
-      width: auto;
-      margin: 0 auto 0.5rem;
+    /* 7. FOOTER CORPORATIVO */
+    .site-footer {
+      background-color: var(--primary-dark);
+      color: var(--text-on-dark-muted);
+      padding: 2.75rem 0 2.25rem;
+      font-size: 0.88rem;
+      border-top: 2px solid var(--gold-border);
     }
 
-    /* BARRA FIJA INFERIOR IDÉNTICA AL FALDÓN DEL POST 3 DE INSTAGRAM */
-    .ig-sticky-bottom {
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .footer-bottom {
+      padding-top: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      font-size: 0.82rem;
+    }
+
+    .footer-legal-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-legal-btn {
+      background: none;
+      border: 0;
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: underline;
+      cursor: pointer;
+      min-height: 36px;
+    }
+
+    /* BARRA INFERIOR MOBILE COMPACTA */
+    .mobile-conversion-bar {
       position: fixed;
       bottom: 0;
       left: 0;
       right: 0;
-      z-index: 98;
-      background: linear-gradient(90deg, #041434 0%, #003A9B 100%);
-      border-top: 2.5px solid var(--ig-cyan);
-      padding: 0.45rem 0.75rem calc(0.45rem + env(safe-area-inset-bottom, 0px));
-      box-shadow: 0 -10px 28px rgba(4, 20, 52, 0.45);
+      z-index: 90;
+      background-color: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border-light);
+      padding: 0.55rem 0.9rem calc(0.55rem + env(safe-area-inset-bottom, 0px));
+      box-shadow: 0 -6px 20px rgba(17, 70, 82, 0.1);
     }
 
-    .ig-sticky-pill {
+    .mobile-bar-inner {
       display: flex;
       align-items: center;
-      justify-content: space-between;
+      gap: 0.55rem;
       max-width: 540px;
       margin: 0 auto;
-      background: linear-gradient(90deg, #0047BA 0%, #0A66FF 100%);
-      border: 2px solid var(--ig-cyan);
-      border-radius: var(--radius-pill);
-      padding: 0.25rem 0.35rem 0.25rem 0.25rem;
-      gap: 0.5rem;
     }
 
-    .ig-sticky-left {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
+    .mobile-bar-inner .btn {
+      flex: 1;
+      min-height: 46px;
+      padding: 0.65rem 0.9rem;
+      font-size: 0.9rem;
     }
 
-    .ig-sticky-wa {
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      background: radial-gradient(circle at 30% 30%, #47F07E 0%, #159942 100%);
-      border: 2px solid #FFFFFF;
-      color: #FFFFFF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .ig-sticky-wa svg {
-      width: 24px;
-      height: 24px;
-    }
-
-    .ig-sticky-text strong {
-      display: block;
-      font-size: 0.76rem;
-      font-weight: 900;
-      color: #FFFFFF;
-      text-transform: uppercase;
-      line-height: 1.1;
-    }
-
-    .ig-sticky-text span {
-      display: block;
-      font-size: 0.7rem;
-      font-weight: 800;
-      color: var(--ig-cyan);
-      text-transform: uppercase;
-    }
-
-    .ig-sticky-number {
-      background-color: #FFFFFF;
-      color: var(--ig-navy-dark);
-      font-weight: 900;
-      font-size: 0.88rem;
-      padding: 0.48rem 0.85rem;
-      border-radius: var(--radius-pill);
-      white-space: nowrap;
-      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
-    }
-
-    /* BANNER COOKIES */
-    .cookie-overlay {
+    /* COOKIE BANNER GDPR (3 BOTONES PARITARIOS) & MODALES LEGALES */
+    .modal-backdrop {
       position: fixed;
       inset: 0;
-      background-color: rgba(4, 20, 52, 0.78);
-      backdrop-filter: blur(4px);
+      background-color: rgba(17, 70, 82, 0.72);
+      backdrop-filter: blur(3px);
       z-index: 999;
       display: flex;
       align-items: flex-end;
       justify-content: center;
-      padding: 0.75rem;
+      padding: 0.85rem;
     }
 
-    .cookie-overlay[hidden] {
+    .modal-backdrop[hidden] {
       display: none !important;
     }
 
-    .cookie-card {
-      background: #FFFFFF;
-      border: 3px solid var(--ig-blue-bright);
-      border-radius: 22px;
-      max-width: 600px;
+    .cookie-banner-box,
+    .legal-modal-box {
+      background-color: var(--bg-surface);
+      color: var(--text-main);
+      border: 1.5px solid var(--primary);
+      border-radius: var(--radius-md);
+      max-width: 680px;
       width: 100%;
-      padding: 1.15rem;
-      box-shadow: var(--shadow-blue);
+      padding: 1.35rem;
+      box-shadow: var(--shadow-md);
+      max-height: 88vh;
+      overflow-y: auto;
     }
 
-    .cookie-btns {
+    .cookie-prefs-panel {
+      background-color: var(--bg-page);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 0.9rem;
+      margin: 0.85rem 0;
+      display: none;
+    }
+
+    .cookie-prefs-panel.is-open {
+      display: block;
+    }
+
+    .cookie-pref-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid var(--border-light);
+      font-size: 0.86rem;
+    }
+
+    .cookie-pref-row:last-child {
+      border-bottom: 0;
+    }
+
+    /* 3 botones con igual jerarquía visual según normativa GDPR */
+    .cookie-equal-actions {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.45rem;
-      margin-top: 0.8rem;
+      grid-template-columns: 1fr;
+      gap: 0.55rem;
+      margin-top: 1rem;
     }
 
-    .btn-cookie-accept {
-      grid-column: span 2;
-      background: linear-gradient(90deg, #159942, #25D366);
+    .btn-cookie-equal {
+      min-height: 44px;
+      padding: 0.65rem 1rem;
+      border-radius: 8px;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border: 1.5px solid var(--primary);
+      background-color: var(--bg-surface);
+      color: var(--primary-dark);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-cookie-equal:hover {
+      background-color: var(--primary);
       color: #FFFFFF;
-      border: 0;
-      padding: 0.75rem;
-      border-radius: 999px;
-      font-family: inherit;
-      font-weight: 900;
-      font-size: 0.9rem;
-      text-transform: uppercase;
-      cursor: pointer;
     }
 
-    .btn-cookie-sec {
-      background: #E6F4FF;
-      color: var(--ig-navy-dark);
-      border: 1.5px solid #BCE0FF;
-      padding: 0.55rem;
-      border-radius: 999px;
-      font-family: inherit;
-      font-weight: 800;
-      font-size: 0.78rem;
-      cursor: pointer;
-    }
-
-    /* DESKTOP BREAKPOINTS */
-    @media (min-width: 760px) {
-      .hero-promo-composition {
-        grid-template-columns: 0.85fr 1.15fr;
-        align-items: stretch;
+    /* BREAKPOINTS RESPONSIVE (375px -> 768px -> 1024px+) */
+    @media (min-width: 720px) {
+      .hero-gifts-grid {
+        grid-template-columns: repeat(2, 1fr);
       }
 
-      .discount-3d-badge {
-        flex-direction: column;
-        text-align: center;
+      .hero-actions {
+        grid-template-columns: auto auto;
+        justify-content: start;
       }
 
-      .discount-right {
-        align-items: center;
+      .catalog-grid {
+        grid-template-columns: repeat(2, 1fr);
       }
 
-      .ig-services-grid {
+      .reviews-grid {
         grid-template-columns: repeat(3, 1fr);
       }
 
-      .ig-service-card {
-        grid-template-columns: 1fr;
-        text-align: center;
-        justify-items: center;
+      .cookie-equal-actions {
+        grid-template-columns: repeat(3, 1fr);
       }
 
-      .ig-contact-box {
-        grid-template-columns: 1.1fr 0.9fr;
+      .footer-grid {
+        grid-template-columns: 1.3fr 1fr 1fr;
+      }
+
+      .footer-bottom {
+        flex-direction: row;
         align-items: center;
+        justify-content: space-between;
       }
     }
 
@@ -1364,222 +1275,175 @@
         padding-bottom: 0;
       }
 
-      .ig-sticky-bottom {
+      .mobile-conversion-bar {
         display: none;
       }
 
-      .desktop-nav {
+      .nav-links {
         display: flex;
       }
 
-      .header-logo {
+      .brand-logo {
         height: 52px;
         max-width: none;
       }
 
-      .ig-hero {
-        padding: 2.25rem 0 3rem;
+      .hero-section {
+        padding: 3.75rem 0 4.5rem;
       }
 
       .hero-grid {
+        grid-template-columns: 1.08fr 0.92fr;
+        gap: 3rem;
+      }
+
+      .gifts-layout {
         grid-template-columns: 1.05fr 0.95fr;
-        gap: 2.25rem;
       }
 
-      .promo-header-box {
-        text-align: left;
-      }
-
-      .ig-feed-carousel {
-        display: grid;
+      .catalog-grid {
         grid-template-columns: repeat(3, 1fr);
-        overflow: visible;
       }
 
-      .ig-post-card,
-      .ig-review-card {
-        max-width: none;
+      .machine-showcase {
+        grid-template-columns: 200px 1fr;
+      }
+
+      .contact-layout {
+        grid-template-columns: 1.15fr 0.85fr;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- TOPBAR ESLOGAN INSTAGRAM -->
-  <div class="ig-topbar">
-    <div class="container">
-      ✨ LIMPIEZA TOTAL VALENCIA · <span class="script-font">Limpieza que se ve, limpieza que se siente</span>
+  <!-- TOPBAR DE VENTAJAS POR PEDIDO (CERO DESCUENTOS) -->
+  <div class="topbar-gift">
+    <div class="container topbar-gift-inner">
+      <span class="gold-pill">Ventajas Exclusivas</span>
+      <span>Pedidos &gt; 50 €: <strong>Limpieza + 2 sillas de regalo</strong> · Pedidos &gt; 100 €: <strong>1 sillón o 1 mini-alfombra de regalo</strong></span>
     </div>
   </div>
 
-  <!-- 1. HEADER -->
+  <!-- 1. HEADER / NAVBAR CORPORATIVA (#1B6B7A) -->
   <header class="site-header">
-    <div class="container header-inner">
-      <a href="#inicio" class="brand-logo-wrap" aria-label="Limpieza Total Muebles">
+    <div class="container navbar">
+      <a href="#inicio" class="brand-link" aria-label="Limpieza Total Muebles - Inicio">
         <img
           src="assets/logo01.png"
           alt="Limpieza Total Muebles Valencia"
-          class="header-logo"
+          class="brand-logo"
           width="190"
           height="72"
         />
       </a>
 
       <nav aria-label="Navegación principal">
-        <ul class="desktop-nav">
-          <li><a href="#antes-despues">Antes y Después</a></li>
-          <li><a href="#trabajos">Resultados</a></li>
+        <ul class="nav-links">
+          <li><a href="#regalos">Regalos por Pedido</a></li>
           <li><a href="#servicios">Servicios</a></li>
-          <li><a href="#opiniones">Reseñas</a></li>
-          <li><a href="#contacto">Valencia</a></li>
+          <li><a href="#metodo">Cómo Trabajamos</a></li>
+          <li><a href="#presupuesto">Solicitar Presupuesto</a></li>
         </ul>
       </nav>
 
-      <a
-        href="https://wa.me/34642480593?text=Hola%21%20Quiero%20aprovechar%20la%20oferta%20y%20pedir%20presupuesto%20para%20limpiar%20mi%20sof%C3%A1%20en%20Valencia.%20Os%20mando%20foto%3A"
-        class="header-wa-pill"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <span>💬 ¡Agenda hoy!</span>
-      </a>
+      <div class="header-cta-group">
+        <a href="#presupuesto" class="btn header-btn">
+          Pedir Presupuesto
+        </a>
+      </div>
     </div>
   </header>
 
   <main id="inicio">
-    <!-- 2. HERO ESTILO POST 1 DE INSTAGRAM + COMPARADOR POST 3 -->
-    <section class="ig-hero bubble-bg" aria-labelledby="hero-title">
-      <!-- Burbujas decorativas como en los posts de Instagram -->
-      <div class="bubble" style="width: 64px; height: 64px; top: 18px; left: -16px;"></div>
-      <div class="bubble" style="width: 42px; height: 42px; top: 140px; right: 12px;"></div>
-      <div class="bubble" style="width: 52px; height: 52px; bottom: 40px; left: 10%;"></div>
-
+    <!-- 2. HERO SECTION -->
+    <section class="hero-section" aria-labelledby="hero-heading">
       <div class="container hero-grid">
-        <!-- COLUMNA 1: COMPOSICIÓN PROMOCIONAL ESTILO POST 1 DE INSTAGRAM -->
-        <div>
-          <div class="promo-header-box">
-            <div class="location-ribbon">
-              📍 Servicio a Domicilio en Valencia y Alrededores
-            </div>
-            <div class="script-kicker">¡Esta semana</div>
-            <div class="brush-banner">Aprovecha!</div>
-            <h1 class="hero-main-title" id="hero-title">
-              En lavado y desinfección de
-              <span>Sofás, Colchones y Alfombras</span>
-            </h1>
+        <div class="reveal is-visible">
+          <div class="eyebrow-badge">
+            <span>★★★★★ 5.0 en Google · Servicio Profesional a Domicilio en Valencia</span>
           </div>
 
-          <div class="hero-promo-composition">
-            <!-- Badge 3D Descuento estilo Post 1 -->
-            <div class="discount-3d-badge">
-              <div class="big-percent">15%</div>
-              <div class="discount-right">
-                <span class="yellow-tag-tilted">DESCUENTO</span>
-                <span class="discount-note">En tu 1er servicio · Precio cerrado por foto en 5 min</span>
-              </div>
+          <h1 class="hero-title" id="hero-heading">
+            Limpieza e higienización profunda de sofás, sillones y alfombras en tu propio hogar
+          </h1>
+
+          <p class="hero-subtitle">
+            Devolvemos la higiene, frescura y apariencia original a tus tejidos mediante maquinaria de inyección-extracción profunda y productos biodegradables seguros para niños y mascotas.
+          </p>
+
+          <!-- Panel de Regalos por Umbral de Pedido (Sustituye cualquier descuento) -->
+          <div class="hero-gifts-panel" aria-label="Regalos incluidos según el importe de tu servicio">
+            <div class="hero-gifts-header">
+              <span>🎁 Beneficios incluidos en tu reserva</span>
             </div>
-
-            <!-- Tarjeta Blanca con 4 Iconos Redondos Azules (Exacta a Foto 1 y 2) -->
-            <div class="ig-white-feature-card">
-              <div class="ig-feature-row">
-                <div class="ig-blue-circle-icon" aria-hidden="true">✨</div>
-                <div class="ig-feature-text">
-                  <strong>Limpieza Profunda</strong>
-                  <span>Elimina manchas, grasa y ácaros.</span>
-                </div>
+            <div class="hero-gifts-grid">
+              <div class="hero-gift-item">
+                <strong>Pedidos superiores a 50 €</strong>
+                <span>Limpieza + 2 sillas de regalo incluidas.</span>
               </div>
-
-              <div class="ig-feature-row">
-                <div class="ig-blue-circle-icon" aria-hidden="true">♨️</div>
-                <div class="ig-feature-text">
-                  <strong>Aroma Fresco</strong>
-                  <span>Adiós olor a mascotas y humedad.</span>
-                </div>
-              </div>
-
-              <div class="ig-feature-row">
-                <div class="ig-blue-circle-icon" aria-hidden="true">🛡️</div>
-                <div class="ig-feature-text">
-                  <strong>Cuida tus Muebles</strong>
-                  <span>Sin empapar · Secado en 2-4 horas.</span>
-                </div>
-              </div>
-
-              <div class="ig-feature-row">
-                <div class="ig-blue-circle-icon" aria-hidden="true">🏠</div>
-                <div class="ig-feature-text">
-                  <strong>Hogar más Saludable</strong>
-                  <span>100% ecológico para niños y mascotas.</span>
-                </div>
+              <div class="hero-gift-item">
+                <strong>Pedidos superiores a 100 €</strong>
+                <span>Limpieza de 1 sillón de regalo o una mini-alfombra.</span>
               </div>
             </div>
           </div>
 
-          <!-- Sello Verde "¡RESULTADOS QUE SÍ SE NOTAN!" -->
-          <div class="results-sticker-bar">
-            <div class="green-check-orb" aria-hidden="true">✓</div>
-            <div class="results-navy-pill">¡Resultados que sí se notan!</div>
+          <div class="hero-actions">
+            <a href="#presupuesto" class="btn btn-gold">
+              Solicitar Presupuesto Cerrado
+            </a>
+            <a
+              href="https://wa.me/34642480593?text=Hola%2C%20quisiera%20solicitar%20presupuesto%20para%20limpieza%20de%20tapicer%C3%ADa%20en%20Valencia.%20Les%20env%C3%ADo%20foto%3A"
+              class="btn btn-outline-light"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp Directo (+34 642 480 593)
+            </a>
           </div>
-
-          <!-- Barra CTA WhatsApp idéntica a la parte inferior del Post 1 -->
-          <a
-            href="https://wa.me/34642480593?text=Hola%21%20Quiero%20aprovechar%20el%20descuento%20y%20saber%20precio%20para%20limpiar%20mi%20sof%C3%A1%20en%20Valencia.%20Os%20mando%20foto%3A"
-            class="ig-cta-banner"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div class="wa-big-orb" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2Z"/>
-              </svg>
-            </div>
-            <div class="ig-cta-texts">
-              <strong>¡Agenda tu servicio!</strong>
-              <span>Manda 1 foto · No dejes pasar esta oferta</span>
-            </div>
-            <div class="ig-cta-arrow" aria-hidden="true">➔</div>
-          </a>
         </div>
 
-        <!-- COLUMNA 2: COMPARADOR INTERACTIVO CON EL DISEÑO EXACTO DEL POST 3 ("ANTES / DESPUÉS") -->
-        <div class="ig-post-comparator" id="antes-despues">
-          <div class="post3-top-header">
-            <span class="pill-antes">ANTES</span>
-            <div class="comp-switch-pills" role="tablist">
+        <!-- Comparador Interactivo Antes / Después con Fotos Reales -->
+        <div class="comparator-card reveal is-visible">
+          <div class="comparator-top">
+            <div class="comp-tabs" role="tablist" aria-label="Seleccionar trabajo real">
               <button
                 type="button"
-                class="comp-switch-btn is-active"
+                class="comp-tab is-active"
                 data-before="assets/sofa-antes.jpg"
                 data-after="assets/sofa-despues.jpg"
-                data-headline="DEJAMOS TU SOFÁ <span>COMO NUEVO ✨</span>"
+                data-alt-before="Antes: Sofá chaise longue gris con manchas y roces"
+                data-alt-after="Después: Sofá chaise longue gris higienizado y sin manchas"
               >
-                🛋️ Sofá
+                Sofá Chaise Longue
               </button>
               <button
                 type="button"
-                class="comp-switch-btn"
+                class="comp-tab"
                 data-before="assets/colchon-antes.jpg"
                 data-after="assets/colchon-despues.jpg"
-                data-headline="DEJAMOS TU COLCHÓN <span>COMO NUEVO ✨</span>"
+                data-alt-before="Antes: Colchón con cercos de uso"
+                data-alt-after="Después: Colchón desinfectado y limpio"
               >
-                🛏️ Colchón
+                Colchón Matrimonio
               </button>
             </div>
-            <span class="pill-despues">DESPUÉS</span>
+            <span class="comp-hint">↔ Desliza para comparar</span>
           </div>
 
           <div
-            class="ba-stage"
+            class="ba-viewport"
             id="baSlider"
             style="--pos: 50%;"
             role="group"
-            aria-label="Deslizador interactivo Antes y Después"
+            aria-label="Comparador interactivo Antes y Después"
           >
             <div class="ba-layer ba-after">
               <img
                 id="baImgAfter"
                 src="assets/sofa-despues.jpg"
-                alt="Después: Sofá limpio, desinfectado y como nuevo"
+                alt="Después: Sofá chaise longue gris higienizado y sin manchas"
               />
             </div>
 
@@ -1587,500 +1451,587 @@
               <img
                 id="baImgBefore"
                 src="assets/sofa-antes.jpg"
-                alt="Antes: Sofá con manchas y suciedad acumulada"
+                alt="Antes: Sofá chaise longue gris con manchas y roces"
               />
             </div>
 
-            <div class="ig-curved-arrow">↔ Desliza con el dedo</div>
+            <span class="ba-badge ba-badge-before">Antes</span>
+            <span class="ba-badge ba-badge-after">Después</span>
 
-            <div class="ba-line" aria-hidden="true"></div>
-            <div class="ba-knob" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <div class="ba-divider" aria-hidden="true"></div>
+            <div class="ba-handle" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                 <polyline points="15 18 9 12 15 6" transform="translate(-4, 0)"></polyline>
                 <polyline points="9 18 15 12 9 6" transform="translate(4, 0)"></polyline>
               </svg>
             </div>
           </div>
 
-          <!-- Faldón Navy idéntico a la Foto 3 de Instagram -->
-          <div class="post3-navy-footer">
-            <div class="post3-headline" id="baHeadlineText">
-              DEJAMOS TU SOFÁ <span>COMO NUEVO ✨</span>
-            </div>
-
-            <div class="post3-3cols">
-              <div class="post3-mini-col">
-                <div class="post3-mini-orb" aria-hidden="true">✨</div>
-                <strong>Eliminamos</strong>
-                <span>manchas, grasa y ácaros a fondo.</span>
-              </div>
-
-              <div class="post3-mini-col">
-                <div class="post3-mini-orb" aria-hidden="true">🛡️</div>
-                <strong>Sin Olores</strong>
-                <span>y casi seco al terminar en casa.</span>
-              </div>
-
-              <div class="post3-mini-col">
-                <div class="post3-mini-orb" aria-hidden="true">👍</div>
-                <strong>Como Nuevo</strong>
-                <span>y mayor vida útil para tu tapicería.</span>
-              </div>
-            </div>
-
-            <div class="ba-range-wrap">
-              <input
-                type="range"
-                id="baRange"
-                class="ba-range"
-                min="0"
-                max="100"
-                value="50"
-                aria-label="Mover línea antes y después"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. CARRUSEL DE POSTS DE TRABAJOS REALES EN VALENCIA -->
-    <section id="trabajos" class="ig-section" aria-labelledby="trabajos-title">
-      <div class="container">
-        <div class="ig-sec-header">
-          <span class="ig-pill-kicker">Poderosa Limpieza a Domicilio</span>
-          <h2 class="ig-sec-title" id="trabajos-title">
-            Trabajos Reales <span>en Valencia</span>
-          </h2>
-          <div class="ig-sec-script">Frescura que se siente en tu salón ✨</div>
-        </div>
-
-        <div class="ig-feed-carousel">
-          <!-- Post Card 1 -->
-          <article class="ig-post-card">
-            <div class="ig-post-top">
-              <span>📍 VALENCIA · SALÓN</span>
-              <span class="yellow-pill">ANTES / DESPUÉS</span>
-            </div>
-            <div class="ig-post-img">
-              <img
-                src="assets/sofa-beige-comparativa.png"
-                alt="Limpieza de sofá beige en Valencia"
-                loading="lazy"
-              />
-            </div>
-            <div class="ig-post-body">
-              <div>
-                <h3>Sofá 3 plazas como nuevo ✨</h3>
-                <p>Eliminamos manchas oscuras en respaldo y asientos protegiendo el suelo de tu casa.</p>
-              </div>
-              <a
-                href="https://wa.me/34642480593?text=Hola%21%20He%20visto%20el%20sof%C3%A1%20beige%20y%20quiero%20pedir%20precio%20para%20el%20m%C3%ADo%20en%20Valencia.%20Os%20mando%20foto%3A"
-                class="ig-post-btn"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span>¡Cotizar mi sofá!</span>
-                <span>WhatsApp ➔</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Post Card 2 -->
-          <article class="ig-post-card">
-            <div class="ig-post-top">
-              <span>📍 TAPICERÍA Y SILLONES</span>
-              <span class="yellow-pill">SIN MANCHAS</span>
-            </div>
-            <div class="ig-post-img">
-              <img
-                src="assets/sillon-antes-despues.png"
-                alt="Sillón amarillo antes y después"
-                loading="lazy"
-              />
-            </div>
-            <div class="ig-post-body">
-              <div>
-                <h3>Adiós cercos y roces difíciles ✨</h3>
-                <p>Recuperamos el color vivo original en brazos y cojines sin dañar la tela.</p>
-              </div>
-              <a
-                href="https://wa.me/34642480593?text=Hola%21%20Necesito%20quitar%20manchas%20de%20un%20sill%C3%B3n%20o%20sof%C3%A1%20en%20Valencia.%20Os%20mando%20foto%3A"
-                class="ig-post-btn"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span>¡Quitar manchas hoy!</span>
-                <span>WhatsApp ➔</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Post Card 3 -->
-          <article class="ig-post-card">
-            <div class="ig-post-top">
-              <span>📍 SILLAS Y COMEDOR</span>
-              <span class="yellow-pill">SECADO RÁPIDO</span>
-            </div>
-            <div class="ig-post-img">
-              <img
-                src="assets/sillas-amarillas.png"
-                alt="Comparativa sillas tapizadas antes y después"
-                loading="lazy"
-              />
-            </div>
-            <div class="ig-post-body">
-              <div>
-                <h3>Diferencia que se ve al instante ✨</h3>
-                <p>Izquierda sucia vs. derecha recién limpia y desinfectada sin exceso de agua.</p>
-              </div>
-              <a
-                href="https://wa.me/34642480593?text=Hola%21%20Quiero%20pedir%20presupuesto%20para%20limpiar%20sillas%20tapizadas%20en%20Valencia."
-                class="ig-post-btn"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span>¡Pedir pack sillas!</span>
-                <span>WhatsApp ➔</span>
-              </a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. SECCIÓN NAVY ESTILO POST 2 ("DEJA TODO LIMPIO, BRILLANTE Y CON UN AROMA INCREÍBLE ✨") -->
-    <section id="servicios" class="ig-services-section" aria-labelledby="servicios-title">
-      <div class="container">
-        <!-- Sello Navy + Verde Lima exacto a la Foto 2 -->
-        <div class="ig-dark-badge-box">
-          <div class="top-line">✨ Deja tu sofá y tus muebles</div>
-          <div class="lime-script" id="servicios-title">limpios,</div>
-          <div class="bottom-line">
-            desinfectados y con un aroma <span>✨ INCREÍBLE ✨</span>
-          </div>
-        </div>
-
-        <div class="ig-services-grid">
-          <!-- Servicio 1 -->
-          <a
-            href="https://wa.me/34642480593?text=Hola%21%20Quiero%20agendar%20limpieza%20de%20sof%C3%A1%2C%20colch%C3%B3n%20o%20alfombra%20en%20Valencia.%20Os%20mando%20foto%3A"
-            class="ig-service-card"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div class="ig-srv-orb" aria-hidden="true">🛋️</div>
-            <div class="ig-srv-info">
-              <h3>Sofás, Colchones y Alfombras</h3>
-              <p>Eliminamos manchas, ácaros y pis u olor de mascotas en tu propio salón.</p>
-            </div>
-            <div class="ig-srv-go" aria-hidden="true">➔</div>
-          </a>
-
-          <!-- Servicio 2 -->
-          <a
-            href="https://wa.me/34642480593?text=Hola%21%20Quiero%20presupuesto%20para%20sillas%20de%20comedor%20o%20tapicer%C3%ADa%20de%20oficina%20en%20Valencia."
-            class="ig-service-card"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div class="ig-srv-orb" aria-hidden="true">🪑</div>
-            <div class="ig-srv-info">
-              <h3>Sillas, Locales y Oficinas</h3>
-              <p>Packs con descuento para sillas tapizadas, clínicas, restaurantes y negocios.</p>
-            </div>
-            <div class="ig-srv-go" aria-hidden="true">➔</div>
-          </a>
-
-          <!-- Servicio 3 -->
-          <a
-            href="https://wa.me/34642480593?text=Hola%21%20Quiero%20presupuesto%20para%20tapicer%C3%ADa%20de%20coche%2C%20caravana%20o%20yate%20en%20Valencia."
-            class="ig-service-card"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div class="ig-srv-orb" aria-hidden="true">⛵</div>
-            <div class="ig-srv-info">
-              <h3>Coches, Caravanas y Yates</h3>
-              <p>Asientos de tela o piel e interiores náuticos impecables como el primer día.</p>
-            </div>
-            <div class="ig-srv-go" aria-hidden="true">➔</div>
-          </a>
-        </div>
-
-        <!-- Maquinaria Profesional Real -->
-        <div class="ig-machine-highlight">
-          <div class="ig-machine-box">
-            <img
-              src="assets/006_3.png"
-              alt="Máquina profesional de inyección y extracción"
-              loading="lazy"
+          <div class="ba-controls">
+            <input
+              type="range"
+              id="baRange"
+              class="ba-range"
+              min="0"
+              max="100"
+              value="50"
+              aria-label="Ajustar comparativa antes y después"
             />
           </div>
-          <div>
-            <strong style="font-size: 0.92rem; text-transform: uppercase; color: var(--ig-yellow); display: block;">
-              ⚡ Maquinaria de Inyección-Extracción · 0€ Sorpresa
-            </strong>
-            <p style="font-size: 0.8rem; color: #E2F1FF; margin-top: 0.15rem;">
-              Mandas 1 foto por WhatsApp, te damos <strong>precio cerrado en 5 minutos</strong> y extraemos el 90% de la humedad para que seque rápido en casa.
-            </p>
-          </div>
         </div>
       </div>
     </section>
 
-    <!-- 5. RESEÑAS VERIFICADAS DE GOOGLE -->
-    <section id="opiniones" class="ig-section" aria-labelledby="opiniones-title">
+    <!-- 3. SECCIÓN VENTAJAS Y CALCULADORA INTERACTIVA DE REGALOS -->
+    <section id="regalos" class="section-block section-block-alt" aria-labelledby="regalos-title">
       <div class="container">
-        <div class="ig-sec-header">
-          <span class="ig-pill-kicker">★★★★★ 5.0 en Google Reviews</span>
-          <h2 class="ig-sec-title" id="opiniones-title">
-            Clientes Felices <span>en Valencia</span>
+        <div class="section-header reveal">
+          <span class="section-kicker">Valor Añadido en tu Servicio</span>
+          <h2 class="section-title" id="regalos-title">
+            Regalos garantizados según el importe de tu pedido
           </h2>
-          <div class="ig-sec-script">Aleksandr y equipo · Puntualidad y orden garantizados</div>
+          <p class="section-desc">
+            Premiamos tu confianza añadiendo piezas adicionales sin coste en tu misma visita a domicilio en Valencia.
+          </p>
         </div>
 
-        <div class="ig-feed-carousel">
-          <!-- Reseña 1 -->
-          <article class="ig-review-card">
-            <div>
-              <div class="rev-top">
-                <div class="rev-user">
-                  <div class="rev-orb" aria-hidden="true">АП</div>
-                  <div>
-                    <strong style="font-size: 0.88rem; display: block;">Арсентий Пономаренко</strong>
-                    <span style="font-size: 0.72rem; color: var(--ig-green-dark); font-weight: 800;">✓ Verificado en Google</span>
-                  </div>
-                </div>
-                <span class="rev-stars" aria-hidden="true">★★★★★</span>
+        <div class="gifts-layout">
+          <div class="gift-tiers-col reveal">
+            <!-- Umbral 1: > 50 € -->
+            <article class="gift-tier-card" id="tierCard50">
+              <div class="tier-icon-box" aria-hidden="true">&gt;50€</div>
+              <div>
+                <span class="tier-tag">Primer Nivel de Regalo</span>
+                <h3>Pedidos superiores a 50 €</h3>
+                <p>
+                  Incluye <strong>limpieza + 2 sillas de regalo</strong> (sillas tapizadas de comedor o escritorio) higienizadas en la misma visita.
+                </p>
               </div>
-              <p class="rev-quote" style="margin-top: 0.65rem;">
-                “Mi perro lo había estropeado mucho y tenía un olor horrible. <strong>El olor desapareció y el sofá parece nuevo.</strong> En la casa quedó todo limpio y apenas hubo agua.”
+            </article>
+
+            <!-- Umbral 2: > 100 € -->
+            <article class="gift-tier-card is-highlighted" id="tierCard100">
+              <div class="tier-icon-box" aria-hidden="true">&gt;100€</div>
+              <div>
+                <span class="tier-tag">Nivel Superior de Regalo</span>
+                <h3>Pedidos superiores a 100 €</h3>
+                <p>
+                  Incluye la <strong>limpieza de 1 sillón de regalo o una mini-alfombra</strong> a tu elección, totalmente gratis.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Calculadora Interactiva de Umbral de Regalo -->
+          <div class="calculator-card reveal" aria-labelledby="calc-heading">
+            <div>
+              <span class="tier-tag">Simulador Interactivo</span>
+              <h3 class="calc-title" id="calc-heading">
+                Comprueba qué regalo desbloquea tu servicio
+              </h3>
+              <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.2rem;">
+                Selecciona el importe aproximado de tu limpieza:
               </p>
             </div>
-            <span class="rev-badge">✅ Olor de mascota eliminado</span>
+
+            <div class="calc-presets" role="group" aria-label="Importe estimado del pedido">
+              <button type="button" class="preset-btn" data-amount="35">35 €</button>
+              <button type="button" class="preset-btn" data-amount="55">55 €</button>
+              <button type="button" class="preset-btn is-selected" data-amount="80">80 €</button>
+              <button type="button" class="preset-btn" data-amount="110">110 €</button>
+              <button type="button" class="preset-btn" data-amount="150">150 €</button>
+            </div>
+
+            <div class="calc-progress-wrap">
+              <div class="calc-amount-row">
+                <span>Importe estimado seleccionado:</span>
+                <span class="calc-amount-val" id="calcAmountDisplay">80 €</span>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <div class="progress-fill" id="calcProgressFill" style="width: 65%;"></div>
+              </div>
+              <div class="calc-result-box has-gold" id="calcResultBox" aria-live="polite">
+                <strong id="calcResultTitle">🎁 Regalo desbloqueado (&gt; 50 €): Limpieza + 2 sillas de regalo</strong>
+                <span id="calcResultSub">Si añades 21 € más a tu servicio (&gt; 100 €), desbloqueas la limpieza de 1 sillón de regalo o una mini-alfombra.</span>
+              </div>
+            </div>
+
+            <a href="#presupuesto" class="btn btn-primary" id="calcApplyBtn">
+              Solicitar presupuesto con este regalo incluido
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SERVICIOS / CATÁLOGO DE LIMPIEZA -->
+    <section id="servicios" class="section-block" aria-labelledby="servicios-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Catálogo Profesional</span>
+          <h2 class="section-title" id="servicios-title">
+            Especialistas en tapicería del hogar y empresas
+          </h2>
+          <p class="section-desc">
+            Trabajos reales documentados en domicilios de Valencia. Cuidamos cada fibra con extracción controlada sin empapar el relleno.
+          </p>
+        </div>
+
+        <div class="catalog-grid">
+          <!-- Servicio 1 -->
+          <article class="service-card reveal">
+            <div class="service-photo">
+              <img
+                src="assets/sofa-beige-comparativa.png"
+                alt="Limpieza profesional de sofá en salón de Valencia"
+                loading="lazy"
+              />
+              <span class="service-tag">Sofás y Chaise Longue</span>
+            </div>
+            <div class="service-body">
+              <div>
+                <h3>Sofás y Sillones en Salón</h3>
+                <p>
+                  Extracción profunda de manchas orgánicas, cercos de líquidos, grasa corporal y olores de mascotas sin desmontar ni trasladar tu sofá.
+                </p>
+                <ul class="service-specs">
+                  <li>✓ Protección impermeable del suelo y parquet</li>
+                  <li>✓ Secado rápido entre 2 y 4 horas</li>
+                  <li>✓ Pedido &gt; 50 € incluye 2 sillas de regalo</li>
+                </ul>
+              </div>
+              <a href="#presupuesto" class="btn btn-outline" data-select-service="Sofá / Chaise Longue">
+                Solicitar presupuesto sofá
+              </a>
+            </div>
           </article>
 
-          <!-- Reseña 2 -->
-          <article class="ig-review-card">
-            <div>
-              <div class="rev-top">
-                <div class="rev-user">
-                  <div class="rev-orb" aria-hidden="true">ИШ</div>
-                  <div>
-                    <strong style="font-size: 0.88rem; display: block;">Игор Шовгеля</strong>
-                    <span style="font-size: 0.72rem; color: var(--ig-green-dark); font-weight: 800;">✓ Verificado en Google</span>
-                  </div>
-                </div>
-                <span class="rev-stars" aria-hidden="true">★★★★★</span>
-              </div>
-              <p class="rev-quote" style="margin-top: 0.65rem;">
-                “Muchísimas gracias a Aleksandr y a su equipo. Ya es la segunda vez que los llamo. <strong>La casa queda limpia y el sofá parece nuevo.</strong> Le dieron una segunda vida.”
-              </p>
+          <!-- Servicio 2 -->
+          <article class="service-card reveal">
+            <div class="service-photo">
+              <img
+                src="assets/sillon-antes-despues.png"
+                alt="Antes y después de sillón tapizado"
+                loading="lazy"
+              />
+              <span class="service-tag">Sillones y Butacas</span>
             </div>
-            <span class="rev-badge">✅ Casa limpia y sofá nuevo</span>
+            <div class="service-body">
+              <div>
+                <h3>Sillones, Butacas y Alfombras</h3>
+                <p>
+                  Recuperación del tono original en reposabrazos, respaldos y tejidos delicados, eliminando ácaros y polvo acumulado en profundidad.
+                </p>
+                <ul class="service-specs">
+                  <li>✓ Tratamiento específico anti-manchas</li>
+                  <li>✓ Desinfección hipoalergénica sin residuos</li>
+                  <li>✓ Pedido &gt; 100 € incluye 1 sillón o mini-alfombra gratis</li>
+                </ul>
+              </div>
+              <a href="#presupuesto" class="btn btn-outline" data-select-service="Sillones y Alfombras">
+                Solicitar presupuesto sillón/alfombra
+              </a>
+            </div>
           </article>
 
-          <!-- Reseña 3 -->
-          <article class="ig-review-card">
-            <div>
-              <div class="rev-top">
-                <div class="rev-user">
-                  <div class="rev-orb" aria-hidden="true">NV</div>
-                  <div>
-                    <strong style="font-size: 0.88rem; display: block;">Nunzia Vino</strong>
-                    <span style="font-size: 0.72rem; color: var(--ig-green-dark); font-weight: 800;">✓ Verificada en Google</span>
-                  </div>
-                </div>
-                <span class="rev-stars" aria-hidden="true">★★★★★</span>
-              </div>
-              <p class="rev-quote" style="margin-top: 0.65rem;">
-                “Súper eficientes. Contacté por un imprevisto, <strong>me contestaron con rapidez y pronto me dieron cita.</strong> ¡Precio correcto y óptimo servicio!”
-              </p>
+          <!-- Servicio 3 -->
+          <article class="service-card reveal">
+            <div class="service-photo">
+              <img
+                src="assets/sillas-amarillas.png"
+                alt="Comparativa real de sillas de comedor tapizadas"
+                loading="lazy"
+              />
+              <span class="service-tag">Sillas y Colchones</span>
             </div>
-            <span class="rev-badge">✅ Cita rápida y precio justo</span>
-          </article>
-
-          <!-- Reseña 4 -->
-          <article class="ig-review-card">
-            <div>
-              <div class="rev-top">
-                <div class="rev-user">
-                  <div class="rev-orb" aria-hidden="true">CL</div>
-                  <div>
-                    <strong style="font-size: 0.88rem; display: block;">Coral Lavara Rodriguez</strong>
-                    <span style="font-size: 0.72rem; color: var(--ig-green-dark); font-weight: 800;">✓ Verificada en Google</span>
-                  </div>
-                </div>
-                <span class="rev-stars" aria-hidden="true">★★★★★</span>
+            <div class="service-body">
+              <div>
+                <h3>Sillas de Comedor, Colchones y Negocios</h3>
+                <p>
+                  Higienización integral de sillas tapizadas, colchones de matrimonio o individuales, oficinas, clínicas y embarcaciones en Valencia.
+                </p>
+                <ul class="service-specs">
+                  <li>✓ Neutralización enzimática de olores</li>
+                  <li>✓ Eliminación del 99% de ácaros y bacterias</li>
+                  <li>✓ Atención flexible para hogares y locales</li>
+                </ul>
               </div>
-              <p class="rev-quote" style="margin-top: 0.65rem;">
-                “Muy buen servicio, <strong>mi sofá quedó impecable y como nuevo.</strong> ¡Muchas gracias!”
-              </p>
+              <a href="#presupuesto" class="btn btn-outline" data-select-service="Colchones y Sillas">
+                Solicitar presupuesto colchón/sillas
+              </a>
             </div>
-            <span class="rev-badge">✅ Resultado impecable</span>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 6. PREGUNTAS RÁPIDAS + CONTACTO ESTILO BANNER INSTAGRAM -->
-    <section id="contacto" class="ig-section" style="padding-top: 0.5rem;" aria-labelledby="contacto-title">
+    <!-- 5. IDENTIDAD VISUAL, MÉTODO E INSTAGRAM OFICIAL (#1B6B7A) -->
+    <section id="metodo" class="section-block section-block-teal" aria-labelledby="metodo-title">
       <div class="container">
-        <div class="ig-faq-stack">
-          <details class="ig-faq-item">
-            <summary>
-              <span>¿El precio por foto de WhatsApp es cerrado?</span>
-              <span class="ig-faq-icon">+</span>
-            </summary>
-            <div class="ig-faq-ans">
-              <strong>Sí, 100% definitivo.</strong> Viendo la foto de tu sofá o alfombra te damos el precio exacto con desplazamiento incluido en Valencia. Sin sorpresas al llegar.
+        <div class="identity-grid reveal">
+          <div class="machine-showcase">
+            <div class="machine-img-box">
+              <img
+                src="assets/006_3.png"
+                alt="Equipo profesional de inyección-extracción de Limpieza Total Muebles"
+                loading="lazy"
+              />
             </div>
-          </details>
-
-          <details class="ig-faq-item">
-            <summary>
-              <span>¿Cuánto tarda en secarse el sofá?</span>
-              <span class="ig-faq-icon">+</span>
-            </summary>
-            <div class="ig-faq-ans">
-              Entre <strong>2 y 4 horas</strong>. Nuestra máquina profesional aspira al instante el 90% de la humedad junto con la suciedad.
-            </div>
-          </details>
-
-          <details class="ig-faq-item">
-            <summary>
-              <span>¿Tengo que mover el sofá o cubrir el suelo?</span>
-              <span class="ig-faq-icon">+</span>
-            </summary>
-            <div class="ig-faq-ans">
-              <strong>Nosotros nos ocupamos de todo.</strong> Colocamos manta impermeable bajo el sofá y dejamos tu salón limpio y ordenado al terminar.
-            </div>
-          </details>
-        </div>
-
-        <!-- Banner final estilo faldón de Instagram -->
-        <div class="ig-contact-box">
-          <div>
-            <span class="yellow-tag-tilted" style="display: inline-block; margin-bottom: 0.55rem;">
-              ¡PIDE EL TUYO HOY!
-            </span>
-            <h2 id="contacto-title" style="font-size: clamp(1.35rem, 5vw, 1.9rem); font-weight: 900; text-transform: uppercase; line-height: 1.15;">
-              Vamos a tu casa en <span style="color: var(--ig-cyan);">Valencia y alrededores</span>
-            </h2>
-            <div class="script-font" style="font-size: 1.35rem; color: var(--ig-lime); margin: 0.2rem 0 0.75rem;">
-              Mándanos 1 foto y recibe precio en 5 minutos
-            </div>
-
-            <a
-              href="https://wa.me/34642480593?text=Hola%21%20Quiero%20agendar%20una%20limpieza%20a%20domicilio%20en%20Valencia.%20Os%20mando%20foto%3A"
-              class="phone-white-pill"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span>💬</span>
-              <span>+34 642 480 593</span>
-            </a>
-
-            <div class="zone-chips">
-              <span class="zone-chip">📍 Valencia Capital</span>
-              <span class="zone-chip">📍 Xirivella</span>
-              <span class="zone-chip">📍 Mislata</span>
-              <span class="zone-chip">📍 Torrent</span>
-              <span class="zone-chip">📍 Paterna</span>
-              <span class="zone-chip">📍 Alboraya</span>
+            <div>
+              <span class="gold-pill" style="margin-bottom: 0.5rem;">Estándar Corporativo</span>
+              <h2 class="section-title" id="metodo-title" style="color: #FFFFFF; margin-bottom: 0.5rem;">
+                Inyección-extracción profesional y trato directo en Valencia
+              </h2>
+              <p style="color: var(--text-on-dark-muted); font-size: 0.95rem; margin-bottom: 1rem;">
+                Nuestro equipo fijo liderado por Aleksandr acude puntualmente a tu domicilio con maquinaria industrial que inyecta solución ecológica y aspira el 90% de la humedad junto con la suciedad interna.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+                <a
+                  href="https://www.instagram.com/pluma.dorada.es/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline-light"
+                >
+                  Ver trabajos reales en Instagram ↗
+                </a>
+                <a
+                  href="https://maps.app.goo.gl/DXBi4efDQigNRE5PA"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline-light"
+                >
+                  Ficha Oficial Google Maps ↗
+                </a>
+              </div>
             </div>
           </div>
+        </div>
 
-          <div class="map-frame-wrap">
-            <iframe
-              title="Ubicación en Google Maps Valencia"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3080.320498705353!2d-0.3705368!3d39.4623722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd604924c803f773%3A0xc3f6089f28a49c90!2sPluma%20Dorada%20Cleaning%20Services!5e0!3m2!1ses!2ses!4v1741130000000!5m2!1ses!2ses"
-              allowfullscreen=""
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-            ></iframe>
+        <!-- Reseñas reales verificadas -->
+        <div class="reviews-grid reveal">
+          <article class="review-box">
+            <div class="review-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p>
+              “Mi perro lo había estropeado mucho y tenía mal olor. El olor desapareció, el sofá parece nuevo y en casa quedó todo limpio y en orden, apenas hubo agua.”
+            </p>
+            <div class="review-author">Арсентий Пономаренко · Reseña de Google</div>
+          </article>
+
+          <article class="review-box">
+            <div class="review-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p>
+              “Muchísimas gracias a Aleksandr y a todo su equipo. Ya es la segunda vez que recurro a vosotros. La casa queda limpia y el sofá parece nuevo.”
+            </p>
+            <div class="review-author">Игор Шовгеля · Reseña de Google</div>
+          </article>
+
+          <article class="review-box">
+            <div class="review-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p>
+              “Súper eficientes. Contacté con ellos por un imprevisto, me contestaron con rapidez y pronto me dieron una cita. Precio correcto y óptimo servicio.”
+            </p>
+            <div class="review-author">Nunzia Vino · Reseña de Google</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FORMULARIO DE PRESUPUESTO PROTEGIDO + CONTACTO DIRECTO -->
+    <section id="presupuesto" class="section-block" aria-labelledby="presupuesto-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Atención Rápida en Valencia</span>
+          <h2 class="section-title" id="presupuesto-title">
+            Solicita tu presupuesto cerrado y reserva tu regalo
+          </h2>
+          <p class="section-desc">
+            Completa el formulario o envíanos directamente una foto por WhatsApp al +34 642 480 593 para recibir el precio exacto en minutos.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Formulario con Validación Estricta, Sanitización, Honeypot y Rate-Limiting -->
+          <div class="form-card reveal">
+            <form id="quoteForm" novalidate>
+              <!-- Campo Honeypot anti-bots -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="hpWebsite">No rellenar este campo</label>
+                <input type="text" id="hpWebsite" name="hpWebsite" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="clientName">Nombre y apellidos *</label>
+                <input
+                  type="text"
+                  id="clientName"
+                  name="clientName"
+                  class="form-control"
+                  placeholder="Ej. María García"
+                  required
+                  minlength="2"
+                  maxlength="80"
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="clientPhone">Teléfono / WhatsApp *</label>
+                <input
+                  type="tel"
+                  id="clientPhone"
+                  name="clientPhone"
+                  class="form-control"
+                  placeholder="Ej. +34 600 000 000"
+                  required
+                  pattern="^[+0-9\s\-]{9,18}$"
+                  autocomplete="tel"
+                />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="serviceType">Servicio y tramo de regalo *</label>
+                <select id="serviceType" name="serviceType" class="form-control" required>
+                  <option value="Sofá / Chaise Longue (Pedido > 50 €: +2 sillas de regalo)">
+                    Sofá / Chaise Longue (Pedido &gt; 50 €: +2 sillas de regalo)
+                  </option>
+                  <option value="Pack Completo Salón / Sofá Grande (Pedido > 100 €: +1 sillón o mini-alfombra de regalo)">
+                    Pack Salón / Sofá Grande (Pedido &gt; 100 €: +1 sillón o mini-alfombra de regalo)
+                  </option>
+                  <option value="Sillones, Butacas y Alfombras">
+                    Sillones, Butacas y Alfombras
+                  </option>
+                  <option value="Colchones y Sillas de Comedor">
+                    Colchones y Sillas de Comedor
+                  </option>
+                  <option value="Tapicería de Vehículos, Caravanas o Yates">
+                    Tapicería de Vehículos, Caravanas o Yates
+                  </option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="clientMessage">Zona en Valencia y detalles (opcional)</label>
+                <textarea
+                  id="clientMessage"
+                  name="clientMessage"
+                  class="form-control"
+                  rows="3"
+                  maxlength="400"
+                  placeholder="Indica tu zona (ej. Valencia centro, Xirivella, Torrent) y número de plazas del sofá..."
+                ></textarea>
+              </div>
+
+              <!-- Checkbox de Privacidad NO pre-marcada (Obligatorio RGPD) -->
+              <div class="privacy-consent-row">
+                <input type="checkbox" id="privacyConsent" name="privacyConsent" required />
+                <label for="privacyConsent">
+                  He leído y acepto la <button type="button" class="text-link" data-open-modal="privacyModal">Política de Privacidad</button> para el tratamiento de mis datos con el fin de gestionar mi presupuesto. *
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                Enviar solicitud y abrir confirmación en WhatsApp
+              </button>
+
+              <div class="form-feedback" id="formFeedback" role="alert"></div>
+            </form>
+          </div>
+
+          <!-- Panel de Contacto Directo y Mapa con Bloqueo Preventivo GDPR -->
+          <div class="info-card reveal">
+            <div>
+              <span class="tier-tag">Atención Inmediata</span>
+              <h3 style="font-size: 1.2rem; font-weight: 800; margin-bottom: 0.4rem;">
+                WhatsApp Directo y Zona de Cobertura
+              </h3>
+              <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1rem;">
+                Si prefieres enviarnos directamente una foto de tu sofá o mueble por WhatsApp, te respondemos en menos de 5 minutos con precio cerrado:
+              </p>
+
+              <a
+                href="https://wa.me/34642480593?text=Hola%2C%20quisiera%20pedir%20presupuesto%20para%20limpieza%20a%20domicilio%20en%20Valencia.%20Les%20env%C3%ADo%20foto%3A"
+                class="btn btn-whatsapp"
+                style="width: 100%; margin-bottom: 1rem;"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp: +34 642 480 593
+              </a>
+
+              <div style="font-size: 0.86rem; color: var(--text-muted);">
+                <strong style="color: var(--text-main);">Cobertura a domicilio:</strong> Valencia Capital, Xirivella, Mislata, Torrent, Paterna, Alboraya, Aldaia y Burjassot.
+              </div>
+            </div>
+
+            <!-- Mapa de Google Maps (Se carga solo tras consentimiento de cookies externas) -->
+            <div class="map-container" id="mapContainer">
+              <div class="map-consent-placeholder" id="mapPlaceholder">
+                <strong>📍 Mapa interactivo de Google Maps (Valencia)</strong>
+                <span>Para proteger tu privacidad (RGPD), el mapa externo se carga al aceptar las cookies.</span>
+                <button type="button" class="btn btn-outline" id="enableMapBtn" style="min-height: 40px; padding: 0.45rem 0.95rem; font-size: 0.84rem;">
+                  Cargar mapa de ubicación
+                </button>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- FOOTER -->
-  <footer class="ig-footer">
+  <!-- 7. FOOTER CORPORATIVO -->
+  <footer class="site-footer">
     <div class="container">
-      <img
-        src="assets/logo01.png"
-        alt="Limpieza Total Muebles"
-        class="ig-footer-logo"
-        width="170"
-        height="64"
-      />
-      <div class="script-font" style="color: var(--ig-cyan); font-size: 1.15rem; margin-bottom: 0.4rem;">
-        Limpieza que se ve, limpieza que se siente ✨
+      <div class="footer-grid">
+        <div>
+          <img
+            src="assets/logo01.png"
+            alt="Limpieza Total Muebles"
+            style="height: 44px; width: auto; margin-bottom: 0.65rem;"
+            width="180"
+            height="68"
+          />
+          <p style="max-width: 38ch;">
+            Servicio especializado en limpieza y desinfección a domicilio de sofás, sillones, sillas, colchones y alfombras en Valencia.
+          </p>
+        </div>
+
+        <div>
+          <strong style="color: #FFFFFF; display: block; margin-bottom: 0.5rem;">Ventajas por Pedido</strong>
+          <p style="font-size: 0.84rem; margin-bottom: 0.35rem;">
+            • Pedidos &gt; 50 €: Limpieza + 2 sillas de regalo.
+          </p>
+          <p style="font-size: 0.84rem;">
+            • Pedidos &gt; 100 €: Limpieza de 1 sillón de regalo o una mini-alfombra.
+          </p>
+        </div>
+
+        <div>
+          <strong style="color: #FFFFFF; display: block; margin-bottom: 0.5rem;">Contacto Oficial</strong>
+          <p style="font-size: 0.85rem;">WhatsApp / Tel: <a href="https://wa.me/34642480593" style="color: #FFFFFF; text-decoration: underline;">+34 642 480 593</a></p>
+          <p style="font-size: 0.85rem;">Email: <a href="mailto:agencynewfuture@gmail.com" style="color: #FFFFFF; text-decoration: underline;">agencynewfuture@gmail.com</a></p>
+          <p style="font-size: 0.85rem;">Web: <a href="https://limpiezatotalmuebles.es/" target="_blank" rel="noopener noreferrer" style="color: #FFFFFF; text-decoration: underline;">limpiezatotalmuebles.es</a></p>
+        </div>
       </div>
-      <p style="margin-bottom: 0.65rem;">
-        © Limpieza Total Muebles · Valencia · <a href="https://limpiezatotalmuebles.es/" target="_blank" rel="noopener noreferrer" style="color: #FFFFFF; text-decoration: underline;">limpiezatotalmuebles.es</a>
-      </p>
-      <button
-        type="button"
-        id="reopenCookiesBtn"
-        style="background: rgba(255,255,255,0.1); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.25); padding: 0.35rem 0.8rem; border-radius: 999px; font-family: inherit; font-size: 0.75rem; font-weight: 700; cursor: pointer;"
-      >
-        🍪 Configurar Cookies
-      </button>
+
+      <div class="footer-bottom">
+        <span>© Limpieza Total Muebles · Valencia, España. Todos los derechos reservados.</span>
+        <div class="footer-legal-links">
+          <button type="button" class="footer-legal-btn" data-open-modal="privacyModal">
+            Política de Privacidad
+          </button>
+          <button type="button" class="footer-legal-btn" data-open-modal="cookiePolicyModal">
+            Política de Cookies
+          </button>
+          <button type="button" class="footer-legal-btn" id="reopenCookiesBtn">
+            Gestionar preferencias de cookies
+          </button>
+        </div>
+      </div>
     </div>
   </footer>
 
-  <!-- BARRA FIJA INFERIOR IDÉNTICA AL FALDÓN DEL POST 3 ("¡AGENDA TU LIMPIEZA HOY! + PÍLDORA BLANCA CON NÚMERO") -->
-  <div class="ig-sticky-bottom">
-    <a
-      href="https://wa.me/34642480593?text=Hola%21%20Quiero%20agendar%20mi%20limpieza%20en%20Valencia.%20Os%20mando%20foto%20del%20sof%C3%A1%3A"
-      class="ig-sticky-pill"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      <div class="ig-sticky-left">
-        <div class="ig-sticky-wa" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2Z"/>
-          </svg>
-        </div>
-        <div class="ig-sticky-text">
-          <strong>¡Agenda tu</strong>
-          <span>limpieza hoy!</span>
-        </div>
-      </div>
-      <div class="ig-sticky-number">642 480 593</div>
-    </a>
+  <!-- BARRA DE CONVERSIÓN RÁPIDA EN MÓVIL -->
+  <div class="mobile-conversion-bar">
+    <div class="mobile-bar-inner">
+      <a href="#presupuesto" class="btn btn-primary">
+        Presupuesto
+      </a>
+      <a
+        href="https://wa.me/34642480593?text=Hola%2C%20quisiera%20solicitar%20presupuesto%20para%20limpieza%20de%20tapicer%C3%ADa%20en%20Valencia.%20Les%20env%C3%ADo%20foto%3A"
+        class="btn btn-whatsapp"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        WhatsApp (+34 642 480 593)
+      </a>
+    </div>
   </div>
 
-  <!-- BANNER DE COOKIES -->
+  <!-- COOKIE BANNER REAL GDPR (3 ACCIONES PARITARIAS: ACEPTAR TODAS, RECHAZAR TODAS, PERSONALIZAR) -->
   <div
-    class="cookie-overlay"
-    id="cookieModal"
+    class="modal-backdrop"
+    id="cookieBannerModal"
     role="dialog"
     aria-modal="true"
-    aria-labelledby="cookieTitle"
+    aria-labelledby="cookieBannerTitle"
     hidden
   >
-    <div class="cookie-card">
-      <h2 id="cookieTitle" style="font-size: 1rem; font-weight: 900; text-transform: uppercase;">
-        🍪 Privacidad y Cookies
+    <div class="cookie-banner-box">
+      <h2 id="cookieBannerTitle" style="font-size: 1.12rem; font-weight: 800; margin-bottom: 0.4rem;">
+        Configuración de Cookies y Privacidad (RGPD)
       </h2>
-      <p style="font-size: 0.82rem; color: var(--text-body); margin-top: 0.3rem;">
-        Usamos cookies técnicas necesarias y, con tu permiso, analíticas y Google Maps para ofrecerte el mejor servicio en Valencia.
+      <p style="font-size: 0.88rem; color: var(--text-muted);">
+        Utilizamos cookies técnicas necesarias para el funcionamiento del sitio y, solo si nos das tu consentimiento explícito, recursos externos como Google Maps. Puedes aceptar todas, rechazar todas las no necesarias o personalizar tus preferencias.
       </p>
-      <div class="cookie-btns">
-        <button type="button" class="btn-cookie-accept" id="btnAcceptAllCookies">
-          ✓ Aceptar cookies
+
+      <div class="cookie-prefs-panel" id="cookiePrefsPanel">
+        <div class="cookie-pref-row">
+          <div>
+            <strong>Cookies técnicas necesarias (Siempre activas)</strong>
+            <div style="font-size: 0.78rem; color: var(--text-muted);">Imprescindibles para recordar tu elección de privacidad y seguridad.</div>
+          </div>
+          <input type="checkbox" checked disabled aria-label="Cookies técnicas necesarias" />
+        </div>
+        <div class="cookie-pref-row">
+          <div>
+            <label for="chkCookieExternal"><strong>Mapa interactivo y servicios externos (Google Maps)</strong></label>
+            <div style="font-size: 0.78rem; color: var(--text-muted);">Permite cargar el mapa de cobertura en Valencia.</div>
+          </div>
+          <input type="checkbox" id="chkCookieExternal" />
+        </div>
+        <div class="cookie-pref-row">
+          <div>
+            <label for="chkCookieAnalytics"><strong>Cookies analíticas</strong></label>
+            <div style="font-size: 0.78rem; color: var(--text-muted);">Medición estadística anónima de visitas.</div>
+          </div>
+          <input type="checkbox" id="chkCookieAnalytics" />
+        </div>
+      </div>
+
+      <!-- 3 botones con idéntica jerarquía visual -->
+      <div class="cookie-equal-actions">
+        <button type="button" class="btn-cookie-equal" id="btnCookieAcceptAll">
+          Aceptar todas
         </button>
-        <button type="button" class="btn-cookie-sec" id="btnNecessaryCookies">
-          Solo necesarias
+        <button type="button" class="btn-cookie-equal" id="btnCookieRejectAll">
+          Rechazar todas
         </button>
-        <button type="button" class="btn-cookie-sec" id="btnConfigCookies">
-          Guardar selección
+        <button type="button" class="btn-cookie-equal" id="btnCookieCustomize">
+          Personalizar preferencias
         </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL POLÍTICA DE PRIVACIDAD -->
+  <div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle" hidden>
+    <div class="legal-modal-box">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
+        <h2 id="privacyModalTitle" style="font-size: 1.15rem; font-weight: 800;">Política de Privacidad (RGPD)</h2>
+        <button type="button" class="btn btn-outline" data-close-modal="privacyModal" style="min-height: 38px; padding: 0.35rem 0.8rem;">Cerrar</button>
+      </div>
+      <div style="font-size: 0.86rem; color: var(--text-muted); display: grid; gap: 0.65rem;">
+        <p><strong>Responsable del tratamiento:</strong> Limpieza Total Muebles (Pluma Dorada Cleaning Services · Valencia).</p>
+        <p><strong>Contacto y ejercicio de derechos:</strong> agencynewfuture@gmail.com · Teléfono / WhatsApp: +34 642 480 593 · Área de servicio: Valencia / Xirivella, España.</p>
+        <p><strong>Finalidad:</strong> Atender las solicitudes de presupuesto y reservas de limpieza de tapicería a domicilio enviadas a través del formulario o WhatsApp.</p>
+        <p><strong>Legitimación:</strong> Consentimiento expreso del interesado al marcar la casilla correspondiente antes del envío.</p>
+        <p><strong>Conservación y destinatarios:</strong> Los datos se conservarán únicamente durante el tiempo necesario para gestionar el servicio solicitado y no se cederán a terceros salvo obligación legal.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL POLÍTICA DE COOKIES -->
+  <div class="modal-backdrop" id="cookiePolicyModal" role="dialog" aria-modal="true" aria-labelledby="cookiePolicyModalTitle" hidden>
+    <div class="legal-modal-box">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
+        <h2 id="cookiePolicyModalTitle" style="font-size: 1.15rem; font-weight: 800;">Política de Cookies</h2>
+        <button type="button" class="btn btn-outline" data-close-modal="cookiePolicyModal" style="min-height: 38px; padding: 0.35rem 0.8rem;">Cerrar</button>
+      </div>
+      <div style="font-size: 0.86rem; color: var(--text-muted); display: grid; gap: 0.65rem;">
+        <p>Este sitio web utiliza almacenamiento local técnico (<code>ltm_corporate_consent_v1</code>) estrictamente necesario para recordar la preferencia de privacidad del usuario conforme al RGPD y la LSSI.</p>
+        <p>Los recursos de terceros (como el mapa interactivo de Google Maps) permanecen bloqueados preventivamente hasta que el usuario pulsa "Aceptar todas" o los activa en "Personalizar preferencias".</p>
+        <p>El usuario puede modificar o revocar su consentimiento en cualquier momento desde el enlace "Gestionar preferencias de cookies" situado en el pie de página.</p>
       </div>
     </div>
   </div>
@@ -2089,26 +2040,45 @@
     (function () {
       "use strict";
 
-      /* 1. SLIDER INTERACTIVO ANTES / DESPUÉS */
+      /* ==============================================================
+       * 1. ANIMACIONES DE ENTRADA AL SCROLL (IntersectionObserver)
+       * ============================================================== */
+      const revealEls = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window) {
+        const io = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealEls.forEach(function (el) { io.observe(el); });
+      } else {
+        revealEls.forEach(function (el) { el.classList.add("is-visible"); });
+      }
+
+      /* ==============================================================
+       * 2. COMPARADOR INTERACTIVO ANTES / DESPUÉS
+       * ============================================================== */
       const baSlider = document.getElementById("baSlider");
       const baRange = document.getElementById("baRange");
       const baImgBefore = document.getElementById("baImgBefore");
       const baImgAfter = document.getElementById("baImgAfter");
-      const baHeadlineText = document.getElementById("baHeadlineText");
-      const switchBtns = document.querySelectorAll(".comp-switch-btn");
+      const compTabs = document.querySelectorAll(".comp-tab");
       let isDragging = false;
 
-      function setPos(pct) {
+      function setSliderPos(pct) {
         const clamped = Math.max(0, Math.min(100, Number(pct)));
         if (baSlider) baSlider.style.setProperty("--pos", clamped + "%");
         if (baRange) baRange.value = Math.round(clamped);
       }
 
-      function updateFromX(clientX) {
+      function updateFromClientX(clientX) {
         if (!baSlider) return;
         const rect = baSlider.getBoundingClientRect();
         if (rect.width <= 0) return;
-        setPos(((clientX - rect.left) / rect.width) * 100);
+        setSliderPos(((clientX - rect.left) / rect.width) * 100);
       }
 
       if (baSlider) {
@@ -2117,73 +2087,322 @@
           if (baSlider.setPointerCapture) {
             try { baSlider.setPointerCapture(e.pointerId); } catch (_) {}
           }
-          updateFromX(e.clientX);
+          updateFromClientX(e.clientX);
         });
-
         baSlider.addEventListener("pointermove", function (e) {
           if (!isDragging) return;
-          updateFromX(e.clientX);
+          updateFromClientX(e.clientX);
         });
-
-        const stop = function () { isDragging = false; };
-        baSlider.addEventListener("pointerup", stop);
-        baSlider.addEventListener("pointercancel", stop);
-
+        const stopDrag = function () { isDragging = false; };
+        baSlider.addEventListener("pointerup", stopDrag);
+        baSlider.addEventListener("pointercancel", stopDrag);
         baSlider.addEventListener("touchmove", function (e) {
-          if (e.touches && e.touches[0]) updateFromX(e.touches[0].clientX);
+          if (e.touches && e.touches[0]) updateFromClientX(e.touches[0].clientX);
         }, { passive: true });
       }
 
       if (baRange) {
         baRange.addEventListener("input", function (e) {
-          setPos(e.target.value);
+          setSliderPos(e.target.value);
         });
       }
 
-      switchBtns.forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          switchBtns.forEach(function (b) { b.classList.remove("is-active"); });
-          btn.classList.add("is-active");
+      compTabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          compTabs.forEach(function (t) { t.classList.remove("is-active"); });
+          tab.classList.add("is-active");
           if (baImgBefore && baImgAfter) {
-            baImgBefore.src = btn.getAttribute("data-before");
-            baImgAfter.src = btn.getAttribute("data-after");
-            if (baHeadlineText) {
-              baHeadlineText.innerHTML = btn.getAttribute("data-headline");
-            }
-            setPos(50);
+            baImgBefore.src = tab.getAttribute("data-before");
+            baImgAfter.src = tab.getAttribute("data-after");
+            baImgBefore.alt = tab.getAttribute("data-alt-before") || "Antes";
+            baImgAfter.alt = tab.getAttribute("data-alt-after") || "Después";
+            setSliderPos(50);
           }
         });
       });
 
-      /* 2. GESTIÓN DE COOKIES */
-      const STORAGE_KEY = "ltm_valencia_ig_consent_v1";
-      const cookieModal = document.getElementById("cookieModal");
-      const btnAccept = document.getElementById("btnAcceptAllCookies");
-      const btnNec = document.getElementById("btnNecessaryCookies");
-      const btnCfg = document.getElementById("btnConfigCookies");
-      const reopenBtn = document.getElementById("reopenCookiesBtn");
+      /* ==============================================================
+       * 3. CALCULADORA INTERACTIVA DE UMBRAL DE REGALO (>50€ y >100€)
+       * ============================================================== */
+      const presetBtns = document.querySelectorAll(".preset-btn");
+      const amountDisplay = document.getElementById("calcAmountDisplay");
+      const progressFill = document.getElementById("calcProgressFill");
+      const resultBox = document.getElementById("calcResultBox");
+      const resultTitle = document.getElementById("calcResultTitle");
+      const resultSub = document.getElementById("calcResultSub");
+      const tierCard50 = document.getElementById("tierCard50");
+      const tierCard100 = document.getElementById("tierCard100");
+      const serviceSelect = document.getElementById("serviceType");
 
-      function saveConsent(mode) {
-        try {
-          localStorage.setItem(STORAGE_KEY, JSON.stringify({ mode: mode, ts: Date.now() }));
-        } catch (_) {}
-        if (cookieModal) cookieModal.setAttribute("hidden", "");
+      function updateGiftCalculator(amount) {
+        const val = Number(amount);
+        if (amountDisplay) amountDisplay.textContent = val + " €";
+        const pct = Math.min(100, Math.round((val / 120) * 100));
+        if (progressFill) progressFill.style.width = pct + "%";
+
+        if (tierCard50) tierCard50.classList.toggle("is-highlighted", val > 50 && val <= 100);
+        if (tierCard100) tierCard100.classList.toggle("is-highlighted", val > 100);
+
+        if (val > 100) {
+          if (resultBox) resultBox.classList.add("has-gold");
+          if (resultTitle) {
+            resultTitle.textContent = "🎁 Regalo Superior desbloqueado (> 100 €): Limpieza de 1 sillón de regalo o una mini-alfombra";
+          }
+          if (resultSub) {
+            resultSub.textContent = "Elige entre la limpieza de 1 sillón o 1 mini-alfombra totalmente gratis en tu misma visita.";
+          }
+          if (serviceSelect) serviceSelect.selectedIndex = 1;
+        } else if (val > 50) {
+          if (resultBox) resultBox.classList.add("has-gold");
+          if (resultTitle) {
+            resultTitle.textContent = "🎁 Regalo desbloqueado (> 50 €): Limpieza + 2 sillas de regalo";
+          }
+          if (resultSub) {
+            const diff = 101 - val;
+            resultSub.textContent = "Añadiendo " + diff + " € más a tu pedido (> 100 €) desbloqueas 1 sillón de regalo o una mini-alfombra.";
+          }
+          if (serviceSelect) serviceSelect.selectedIndex = 0;
+        } else {
+          if (resultBox) resultBox.classList.remove("has-gold");
+          if (resultTitle) {
+            resultTitle.textContent = "Pedido estándar (hasta 50 €)";
+          }
+          if (resultSub) {
+            const diff50 = 51 - val;
+            resultSub.textContent = "Con solo " + diff50 + " € más (> 50 €) obtienes la limpieza + 2 sillas de regalo.";
+          }
+        }
       }
 
-      try {
-        if (!localStorage.getItem(STORAGE_KEY) && cookieModal) {
-          cookieModal.removeAttribute("hidden");
-        }
-      } catch (_) {}
+      presetBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          presetBtns.forEach(function (b) { b.classList.remove("is-selected"); });
+          btn.classList.add("is-selected");
+          updateGiftCalculator(btn.getAttribute("data-amount"));
+        });
+      });
 
-      if (btnAccept) btnAccept.addEventListener("click", function () { saveConsent("all"); });
-      if (btnNec) btnNec.addEventListener("click", function () { saveConsent("necessary"); });
-      if (btnCfg) btnCfg.addEventListener("click", function () { saveConsent("custom"); });
-      if (reopenBtn && cookieModal) {
-        reopenBtn.addEventListener("click", function () {
-          cookieModal.removeAttribute("hidden");
+      /* Preselección de servicio desde el catálogo */
+      document.querySelectorAll("[data-select-service]").forEach(function (link) {
+        link.addEventListener("click", function () {
+          const targetText = link.getAttribute("data-select-service");
+          if (!serviceSelect || !targetText) return;
+          for (let i = 0; i < serviceSelect.options.length; i++) {
+            if (serviceSelect.options[i].value.indexOf(targetText) !== -1) {
+              serviceSelect.selectedIndex = i;
+              break;
+            }
+          }
+        });
+      });
+
+      /* ==============================================================
+       * 4. SEGURIDAD EN FORMULARIO (Sanitización XSS, Honeypot, Tiempo mínimo y Rate-limit)
+       * ============================================================== */
+      const quoteForm = document.getElementById("quoteForm");
+      const formFeedback = document.getElementById("formFeedback");
+      const pageLoadTimestamp = Date.now();
+      let lastSubmitTimestamp = 0;
+
+      function sanitizeInput(str) {
+        return String(str || "")
+          .replace(/[<>'"`&]/g, "")
+          .replace(/\s+/g, " ")
+          .trim();
+      }
+
+      function showFeedback(msg, isError) {
+        if (!formFeedback) return;
+        formFeedback.textContent = msg;
+        formFeedback.className = "form-feedback " + (isError ? "is-error" : "is-success");
+      }
+
+      if (quoteForm) {
+        quoteForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const now = Date.now();
+          const hpVal = document.getElementById("hpWebsite").value;
+          if (hpVal) {
+            // Bot detectado silenciosamente
+            return;
+          }
+
+          if (now - pageLoadTimestamp < 1800) {
+            showFeedback("Por favor, revisa los datos antes de enviar.", true);
+            return;
+          }
+
+          if (now - lastSubmitTimestamp < 8000) {
+            showFeedback("Solicitud ya procesada. Espera unos segundos antes de volver a enviar.", true);
+            return;
+          }
+
+          const rawName = document.getElementById("clientName").value;
+          const rawPhone = document.getElementById("clientPhone").value;
+          const rawService = document.getElementById("serviceType").value;
+          const rawMsg = document.getElementById("clientMessage").value;
+          const consentChecked = document.getElementById("privacyConsent").checked;
+
+          const name = sanitizeInput(rawName);
+          const phone = sanitizeInput(rawPhone);
+          const service = sanitizeInput(rawService);
+          const message = sanitizeInput(rawMsg);
+
+          if (name.length < 2) {
+            showFeedback("Por favor, introduce tu nombre válido.", true);
+            return;
+          }
+
+          if (!/^[+0-9\s\-]{9,18}$/.test(phone)) {
+            showFeedback("Por favor, introduce un teléfono o WhatsApp válido (mínimo 9 dígitos).", true);
+            return;
+          }
+
+          if (!consentChecked) {
+            showFeedback("Debes aceptar la Política de Privacidad para continuar.", true);
+            return;
+          }
+
+          lastSubmitTimestamp = now;
+          showFeedback("✓ Datos validados correctamente. Abriendo WhatsApp con tu solicitud...", false);
+
+          const waText =
+            "Hola Limpieza Total Muebles, solicito presupuesto:\n" +
+            "• Nombre: " + name + "\n" +
+            "• Teléfono: " + phone + "\n" +
+            "• Servicio: " + service + "\n" +
+            (message ? "• Detalles/Zona: " + message : "");
+
+          const waUrl = "https://wa.me/34642480593?text=" + encodeURIComponent(waText);
+          window.open(waUrl, "_blank", "noopener,noreferrer");
         });
       }
+
+      /* ==============================================================
+       * 5. COOKIE BANNER GDPR Y BLOQUEO PREVENTIVO DE TERCEROS (Google Maps)
+       * ============================================================== */
+      const CONSENT_KEY = "ltm_corporate_consent_v1";
+      const cookieBannerModal = document.getElementById("cookieBannerModal");
+      const cookiePrefsPanel = document.getElementById("cookiePrefsPanel");
+      const btnAcceptAll = document.getElementById("btnCookieAcceptAll");
+      const btnRejectAll = document.getElementById("btnCookieRejectAll");
+      const btnCustomize = document.getElementById("btnCookieCustomize");
+      const reopenCookiesBtn = document.getElementById("reopenCookiesBtn");
+      const chkExternal = document.getElementById("chkCookieExternal");
+      const chkAnalytics = document.getElementById("chkCookieAnalytics");
+      const mapContainer = document.getElementById("mapContainer");
+      const enableMapBtn = document.getElementById("enableMapBtn");
+
+      const MAP_EMBED_URL =
+        "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3080.320498705353!2d-0.3705368!3d39.4623722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd604924c803f773%3A0xc3f6089f28a49c90!2sPluma%20Dorada%20Cleaning%20Services!5e0!3m2!1ses!2ses!4v1741130000000!5m2!1ses!2ses";
+
+      function loadGoogleMap() {
+        if (!mapContainer || mapContainer.querySelector("iframe")) return;
+        const iframe = document.createElement("iframe");
+        iframe.src = MAP_EMBED_URL;
+        iframe.title = "Mapa de cobertura de Limpieza Total Muebles en Valencia";
+        iframe.loading = "lazy";
+        iframe.referrerPolicy = "no-referrer-when-downgrade";
+        iframe.allowFullscreen = true;
+        mapContainer.innerHTML = "";
+        mapContainer.appendChild(iframe);
+      }
+
+      function getConsent() {
+        try {
+          const raw = localStorage.getItem(CONSENT_KEY);
+          return raw ? JSON.parse(raw) : null;
+        } catch (_) {
+          return null;
+        }
+      }
+
+      function saveConsent(prefs) {
+        const payload = {
+          necessary: true,
+          external: Boolean(prefs.external),
+          analytics: Boolean(prefs.analytics),
+          updatedAt: new Date().toISOString()
+        };
+        try {
+          localStorage.setItem(CONSENT_KEY, JSON.stringify(payload));
+        } catch (_) {}
+        if (payload.external) {
+          loadGoogleMap();
+        }
+        if (cookieBannerModal) cookieBannerModal.setAttribute("hidden", "");
+      }
+
+      const existingConsent = getConsent();
+      if (!existingConsent) {
+        if (cookieBannerModal) cookieBannerModal.removeAttribute("hidden");
+      } else {
+        if (chkExternal) chkExternal.checked = Boolean(existingConsent.external);
+        if (chkAnalytics) chkAnalytics.checked = Boolean(existingConsent.analytics);
+        if (existingConsent.external) loadGoogleMap();
+      }
+
+      if (btnAcceptAll) {
+        btnAcceptAll.addEventListener("click", function () {
+          saveConsent({ external: true, analytics: true });
+        });
+      }
+
+      if (btnRejectAll) {
+        btnRejectAll.addEventListener("click", function () {
+          saveConsent({ external: false, analytics: false });
+        });
+      }
+
+      if (btnCustomize && cookiePrefsPanel) {
+        btnCustomize.addEventListener("click", function () {
+          const isOpen = cookiePrefsPanel.classList.toggle("is-open");
+          if (isOpen) {
+            btnCustomize.textContent = "Guardar preferencias";
+          } else {
+            saveConsent({
+              external: chkExternal ? chkExternal.checked : false,
+              analytics: chkAnalytics ? chkAnalytics.checked : false
+            });
+            btnCustomize.textContent = "Personalizar preferencias";
+          }
+        });
+      }
+
+      if (reopenCookiesBtn && cookieBannerModal) {
+        reopenCookiesBtn.addEventListener("click", function () {
+          const saved = getConsent();
+          if (saved) {
+            if (chkExternal) chkExternal.checked = Boolean(saved.external);
+            if (chkAnalytics) chkAnalytics.checked = Boolean(saved.analytics);
+          }
+          cookieBannerModal.removeAttribute("hidden");
+        });
+      }
+
+      if (enableMapBtn) {
+        enableMapBtn.addEventListener("click", function () {
+          saveConsent({ external: true, analytics: existingConsent ? existingConsent.analytics : false });
+        });
+      }
+
+      /* Modales Legales (Privacidad y Cookies) */
+      document.querySelectorAll("[data-open-modal]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const targetId = btn.getAttribute("data-open-modal");
+          const modal = document.getElementById(targetId);
+          if (modal) modal.removeAttribute("hidden");
+        });
+      });
+
+      document.querySelectorAll("[data-close-modal]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const targetId = btn.getAttribute("data-close-modal");
+          const modal = document.getElementById(targetId);
+          if (modal) modal.setAttribute("hidden", "");
+        });
+      });
     })();
   </script>
 </body>
