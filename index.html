@@ -94,32 +94,159 @@
       padding: 0 1.1rem;
     }
 
-    /* SCROLL REVEAL (60fps GPU-accelerated) */
+    /* ==============================================================
+     * DYNAMIC ANIMATION SYSTEM (60fps GPU-Accelerated, Mobile-First)
+     * ============================================================== */
+    @keyframes floatSlow {
+      0%, 100% { transform: translate3d(0, 0, 0); }
+      50% { transform: translate3d(0, -7px, 0); }
+    }
+
+    @keyframes pulseRing {
+      0% { box-shadow: 0 0 0 0 rgba(197, 155, 56, 0.55); }
+      70% { box-shadow: 0 0 0 12px rgba(197, 155, 56, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(197, 155, 56, 0); }
+    }
+
+    @keyframes pulseWhatsapp {
+      0% { box-shadow: 0 0 0 0 rgba(21, 122, 70, 0.55); }
+      70% { box-shadow: 0 0 0 12px rgba(21, 122, 70, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(21, 122, 70, 0); }
+    }
+
+    @keyframes btnSheen {
+      0% { transform: translateX(-120%) skewX(-18deg); }
+      35%, 100% { transform: translateX(220%) skewX(-18deg); }
+    }
+
+    @keyframes popFeedback {
+      0% { transform: scale(0.97); opacity: 0.7; }
+      50% { transform: scale(1.02); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    /* Barra superior de progreso de lectura */
+    .scroll-progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 100%;
+      background: linear-gradient(90deg, var(--gold) 0%, #FDE68A 50%, var(--primary) 100%);
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+      z-index: 200;
+      pointer-events: none;
+      will-change: transform;
+    }
+
+    /* Variantes de entrada al scroll con cascada (Stagger) */
     .reveal {
       opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: translate3d(0, 26px, 0);
+      transition:
+        opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+      transition-delay: var(--delay, 0ms);
       will-change: opacity, transform;
+    }
+
+    .reveal-left {
+      transform: translate3d(-24px, 0, 0);
+    }
+
+    .reveal-right {
+      transform: translate3d(24px, 0, 0);
+    }
+
+    .reveal-scale {
+      transform: translate3d(0, 18px, 0) scale(0.95);
     }
 
     .reveal.is-visible {
       opacity: 1;
-      transform: translateY(0);
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    .float-anim {
+      animation: floatSlow 4.2s ease-in-out infinite;
+    }
+
+    .pop-anim {
+      animation: popFeedback 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Franja de contadores animados */
+    .stats-ribbon {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.65rem;
+      margin-top: 1.5rem;
+    }
+
+    .stat-pill-box {
+      background-color: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(200, 162, 74, 0.45);
+      border-radius: var(--radius-sm);
+      padding: 0.7rem 0.75rem;
+      text-align: center;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .stat-pill-box:hover {
+      transform: translateY(-2px);
+      border-color: #FDE68A;
+    }
+
+    .stat-number {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #FDE68A;
+      line-height: 1.1;
+      display: block;
+    }
+
+    .stat-caption {
+      font-size: 0.75rem;
+      color: var(--text-on-dark-muted);
+      font-weight: 600;
+      margin-top: 0.15rem;
+      display: block;
+    }
+
+    @media (min-width: 720px) {
+      .stats-ribbon {
+        grid-template-columns: repeat(4, 1fr);
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
       html {
         scroll-behavior: auto;
       }
-      .reveal {
+      .reveal,
+      .reveal-left,
+      .reveal-right,
+      .reveal-scale {
         opacity: 1 !important;
         transform: none !important;
         transition: none !important;
+      }
+      .float-anim,
+      .ba-handle,
+      .btn-gold::after,
+      .btn-whatsapp {
+        animation: none !important;
       }
     }
 
     /* TOUCH TARGETS >= 44x44px & BUTTONS */
     .btn {
+      position: relative;
+      overflow: hidden;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -132,13 +259,14 @@
       font-weight: 700;
       border: 1.5px solid transparent;
       cursor: pointer;
-      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease;
       text-align: center;
       line-height: 1.25;
+      -webkit-tap-highlight-color: transparent;
     }
 
     .btn:active {
-      transform: translateY(1px);
+      transform: scale(0.97);
     }
 
     .btn-primary {
@@ -149,26 +277,43 @@
 
     .btn-primary:hover {
       background-color: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(17, 70, 82, 0.3);
     }
 
     .btn-gold {
       background-color: var(--gold);
       color: #FFFFFF;
-      box-shadow: 0 6px 18px rgba(197, 155, 56, 0.24);
+      box-shadow: 0 6px 18px rgba(197, 155, 56, 0.28);
+    }
+
+    .btn-gold::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 45%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+      animation: btnSheen 4.5s infinite;
+      pointer-events: none;
     }
 
     .btn-gold:hover {
       background-color: #B0882C;
+      transform: translateY(-2px);
     }
 
     .btn-whatsapp {
       background-color: var(--whatsapp);
       color: #FFFFFF;
-      box-shadow: 0 6px 18px rgba(21, 122, 70, 0.22);
+      box-shadow: 0 6px 18px rgba(21, 122, 70, 0.25);
+      animation: pulseWhatsapp 2.8s infinite;
     }
 
     .btn-whatsapp:hover {
       background-color: var(--whatsapp-hover);
+      transform: translateY(-2px);
     }
 
     .btn-outline {
@@ -532,18 +677,24 @@
       top: 50%;
       left: var(--pos, 50%);
       transform: translate(-50%, -50%);
-      width: 46px;
-      height: 46px;
+      width: 48px;
+      height: 48px;
       border-radius: 50%;
       background-color: #FFFFFF;
       color: var(--primary-dark);
-      border: 2.5px solid var(--primary);
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+      border: 2.5px solid var(--gold);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
       display: flex;
       align-items: center;
       justify-content: center;
       z-index: 6;
       pointer-events: none;
+      animation: pulseRing 2.4s infinite;
+      transition: transform 0.15s ease;
+    }
+
+    .ba-viewport:active .ba-handle {
+      transform: translate(-50%, -50%) scale(1.12);
     }
 
     .ba-controls {
@@ -821,6 +972,12 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .service-card:hover .service-photo img,
+    .service-card:active .service-photo img {
+      transform: scale(1.04);
     }
 
     .service-tag {
@@ -1316,6 +1473,8 @@
   </style>
 </head>
 <body>
+  <!-- BARRA SUPERIOR DINÁMICA DE PROGRESO DE LECTURA -->
+  <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
 
   <!-- TOPBAR DE VENTAJAS POR PEDIDO (CERO DESCUENTOS) -->
   <div class="topbar-gift">
@@ -1401,6 +1560,26 @@
             >
               WhatsApp Directo (+34 642 480 593)
             </a>
+          </div>
+
+          <!-- Franja de contadores dinámicos animados -->
+          <div class="stats-ribbon" aria-label="Indicadores de calidad y resultados">
+            <div class="stat-pill-box">
+              <span class="stat-number" data-count-to="2020">2020</span>
+              <span class="stat-caption">En Valencia desde</span>
+            </div>
+            <div class="stat-pill-box">
+              <span class="stat-number"><span data-count-to="27">27</span> ★</span>
+              <span class="stat-caption">Reseñas 5.0 Google</span>
+            </div>
+            <div class="stat-pill-box">
+              <span class="stat-number"><span data-count-to="90">90</span>%</span>
+              <span class="stat-caption">Humedad extraída</span>
+            </div>
+            <div class="stat-pill-box">
+              <span class="stat-number"><span data-count-to="5">5</span> min</span>
+              <span class="stat-caption">Presupuesto por foto</span>
+            </div>
           </div>
         </div>
 
@@ -1670,7 +1849,7 @@
       <div class="container">
         <div class="identity-grid reveal">
           <div class="machine-showcase">
-            <div class="machine-img-box">
+            <div class="machine-img-box float-anim">
               <img
                 src="assets/006_3.png"
                 alt="Equipo profesional de inyección-extracción de Limpieza Total Muebles"
@@ -2097,10 +2276,36 @@
       "use strict";
 
       /* ==============================================================
-       * 1. ANIMACIONES DE ENTRADA AL SCROLL (IntersectionObserver)
+       * 1. BARRA DE PROGRESO, STAGGER REVEAL & CONTADORES ANIMADOS
        * ============================================================== */
+      const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const scrollProgressBar = document.getElementById("scrollProgressBar");
+
+      if (scrollProgressBar && !prefersReducedMotion) {
+        let ticking = false;
+        window.addEventListener("scroll", function () {
+          if (!ticking) {
+            window.requestAnimationFrame(function () {
+              const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+              const progress = docHeight > 0 ? Math.min(1, Math.max(0, window.scrollY / docHeight)) : 0;
+              scrollProgressBar.style.transform = "scaleX(" + progress + ")";
+              ticking = false;
+            });
+            ticking = true;
+          }
+        }, { passive: true });
+      }
+
+      /* Asignar retardos en cascada (stagger) a las tarjetas dentro de grids */
+      document.querySelectorAll(".catalog-grid, .reviews-grid, .gift-tiers-col").forEach(function (grid) {
+        Array.from(grid.children).forEach(function (child, idx) {
+          child.classList.add("reveal");
+          child.style.setProperty("--delay", (idx * 110) + "ms");
+        });
+      });
+
       const revealEls = document.querySelectorAll(".reveal");
-      if ("IntersectionObserver" in window) {
+      if ("IntersectionObserver" in window && !prefersReducedMotion) {
         const io = new IntersectionObserver(function (entries, observer) {
           entries.forEach(function (entry) {
             if (entry.isIntersecting) {
@@ -2114,8 +2319,45 @@
         revealEls.forEach(function (el) { el.classList.add("is-visible"); });
       }
 
+      /* Contadores numéricos animados a 60fps */
+      function animateCounter(el, targetValue, duration) {
+        if (prefersReducedMotion) {
+          el.textContent = targetValue;
+          return;
+        }
+        const startVal = targetValue > 1000 ? targetValue - 30 : 0;
+        const startTime = performance.now();
+        function step(now) {
+          const elapsed = now - startTime;
+          const t = Math.min(1, elapsed / duration);
+          const eased = 1 - Math.pow(1 - t, 3);
+          const current = Math.round(startVal + (targetValue - startVal) * eased);
+          el.textContent = current;
+          if (t < 1) {
+            requestAnimationFrame(step);
+          } else {
+            el.textContent = targetValue;
+          }
+        }
+        requestAnimationFrame(step);
+      }
+
+      const counterEls = document.querySelectorAll("[data-count-to]");
+      if ("IntersectionObserver" in window && !prefersReducedMotion) {
+        const counterObserver = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              const target = Number(entry.target.getAttribute("data-count-to"));
+              animateCounter(entry.target, target, 1100);
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.4 });
+        counterEls.forEach(function (el) { counterObserver.observe(el); });
+      }
+
       /* ==============================================================
-       * 2. COMPARADOR INTERACTIVO ANTES / DESPUÉS
+       * 2. COMPARADOR INTERACTIVO ANTES / DESPUÉS (+ DEMO AUTOMÁTICA)
        * ============================================================== */
       const baSlider = document.getElementById("baSlider");
       const baRange = document.getElementById("baRange");
@@ -2123,6 +2365,7 @@
       const baImgAfter = document.getElementById("baImgAfter");
       const compTabs = document.querySelectorAll(".comp-tab");
       let isDragging = false;
+      let userInteractedWithSlider = false;
 
       function setSliderPos(pct) {
         const clamped = Math.max(0, Math.min(100, Number(pct)));
@@ -2130,8 +2373,31 @@
         if (baRange) baRange.value = Math.round(clamped);
       }
 
+      /* Pequeño barrido de demostración al cargar en móvil para invitar a deslizar */
+      if (baSlider && !prefersReducedMotion) {
+        setTimeout(function () {
+          if (userInteractedWithSlider) return;
+          const start = performance.now();
+          const duration = 1350;
+          function introStep(now) {
+            if (userInteractedWithSlider) return;
+            const t = Math.min(1, (now - start) / duration);
+            // Oscila suavemente 50% -> 66% -> 36% -> 50%
+            const offset = Math.sin(t * Math.PI * 2) * 16 * (1 - t * 0.4);
+            setSliderPos(50 + offset);
+            if (t < 1) {
+              requestAnimationFrame(introStep);
+            } else {
+              setSliderPos(50);
+            }
+          }
+          requestAnimationFrame(introStep);
+        }, 650);
+      }
+
       function updateFromClientX(clientX) {
         if (!baSlider) return;
+        userInteractedWithSlider = true;
         const rect = baSlider.getBoundingClientRect();
         if (rect.width <= 0) return;
         setSliderPos(((clientX - rect.left) / rect.width) * 100);
@@ -2140,6 +2406,7 @@
       if (baSlider) {
         baSlider.addEventListener("pointerdown", function (e) {
           isDragging = true;
+          userInteractedWithSlider = true;
           if (baSlider.setPointerCapture) {
             try { baSlider.setPointerCapture(e.pointerId); } catch (_) {}
           }
@@ -2159,6 +2426,7 @@
 
       if (baRange) {
         baRange.addEventListener("input", function (e) {
+          userInteractedWithSlider = true;
           setSliderPos(e.target.value);
         });
       }
@@ -2198,6 +2466,12 @@
 
         if (tierCard50) tierCard50.classList.toggle("is-highlighted", val > 50 && val <= 100);
         if (tierCard100) tierCard100.classList.toggle("is-highlighted", val > 100);
+
+        if (resultBox) {
+          resultBox.classList.remove("pop-anim");
+          void resultBox.offsetWidth;
+          resultBox.classList.add("pop-anim");
+        }
 
         if (val > 100) {
           if (resultBox) resultBox.classList.add("has-gold");
